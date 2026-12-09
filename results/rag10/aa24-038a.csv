@@ -1,0 +1,269 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1584.004,Compromise Infrastructure,The U.S. authoring agencies have confirmed that Volt Typhoon has compromised the IT environments of multiple critical infrastructure organizations—,0,True,True
+T1683.001,Written Content,The U.S. authoring agencies assess that People’s Republic of China (PRC) state-sponsored cyber actors are seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United,0,True,False
+T1608.003,Install Digital Certificate,The U.S. authoring agencies have confirmed that Volt Typhoon has compromised the IT environments of multiple critical infrastructure organizations—,0,True,True
+T1588.004,Digital Certificates,The U.S. authoring agencies have confirmed that Volt Typhoon has compromised the IT environments of multiple critical infrastructure organizations—,0,True,True
+T1114.003,Email Forwarding Rule,The U.S. authoring agencies have confirmed that Volt Typhoon has compromised the IT environments of multiple critical infrastructure organizations—,0,True,True
+T1485,Data Destruction,The U.S. authoring agencies assess that People’s Republic of China (PRC) state-sponsored cyber actors are seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United,0,True,False
+T1596,Search Open Technical Databases,The U.S. authoring agencies have confirmed that Volt Typhoon has compromised the IT environments of multiple critical infrastructure organizations—,0,True,True
+T1584.003,Virtual Private Server,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584.008,Network Devices,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584,Compromise Infrastructure,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1496,Resource Hijacking,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584.004,Server,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584.003,Virtual Private Server,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584.008,Network Devices,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584,Compromise Infrastructure,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1496,Resource Hijacking,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584.004,Server,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584.003,Virtual Private Server,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584.008,Network Devices,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",1,True,True
+T1584.004,Server,Reconnaissance ........................................................................................................................... 9,2,True,True
+T1489,Service Stop,Execution ..................................................................................................................................... 9,2,True,True
+T1496.001,Compute Hijacking,Execution ..................................................................................................................................... 9,2,True,True
+T1485,Data Destruction,Collection and Exfiltration ........................................................................................................... 14,2,True,True
+T1578.003,Delete Cloud Instance,Collection and Exfiltration ........................................................................................................... 14,2,True,True
+T1070.007,Clear Network Connection History and Configurations,"The U.S. authoring agencies have primarily observed compromises linked to Volt Typhoon in Communications, Energy, Transportation Systems, and Water and Wastewater Systems sector organizations’ IT networks.",3,True,True
+T1070.009,Clear Persistence,"Volt Typhoon actors tailor their TTPs to the victim environment; however, the U.S. authoring agencies have observed the actors typically following the same pattern of behavior across identified intrusions.",3,True,True
+T1020,Automated Exfiltration,The U.S. authoring agencies assess with high confidence that Volt Typhoon actors are pre-positioning themselves on IT networks to enable the disruption of OT functions across multiple critical infrastructure sectors,3,True,True
+T1590.006,Network Security Appliances,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",4,True,True
+T1078,Valid Accounts,"In some cases, Volt Typhoon has obtained credentials insecurely stored on a public-facing network appliance.",4,True,True
+T1021,Remote Services,Volt Typhoon uses valid administrator credentials to move laterally to the domain controller (DC) and other devices via remote access services such as Remote Desktop Protocol (RDP).,4,True,True
+T1119,Automated Collection,"A key tactic includes using PowerShell to perform targeted queries on Windows event logs, focusing on specific users and periods.",4,True,True
+T1003.003,NTDS,Volt Typhoon achieves full domain compromise by extracting the Active Directory database (NTDS.dit) from the DC.,4,True,False
+T1587.004,Exploits,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",4,True,True
+T1003.003,NTDS,This process involves extracting the hashes from the NTDS.dit file and then applying various password cracking methods...,5,True,False
+T1110.002,Password Cracking,Volt Typhoon likely uses offline password cracking techniques to decipher these hashes.,5,True,False
+T1078.002,Domain Accounts,"Evidence of their meticulous approach is seen in instances where they repeatedly exfiltrate domain credentials, ensuring access to current and valid accounts.",5,True,True
+T1552,Unsecured Credentials,"In certain instances, they have possessed the capability to access OT systems whose credentials were compromised via NTDS.dit theft.",5,True,True
+T1021,Remote Services,Volt Typhoon actors have been observed testing access to domain-joint OT assets using default OT vendor credentials...,5,True,False
+T1482,Domain Trust Discovery,Volt Typhoon actors have been observed testing access to domain-joint OT assets using default OT vendor credentials...,5,True,False
+T1556.001,Domain Controller Authentication,"In one confirmed compromise, Volt Typhoon actors moved laterally to a control system and were positioned to move to a second control system.",5,True,True
+T1078,Valid Accounts,"After successfully gaining access to legitimate accounts, Volt Typhoon actors exhibit minimal activity within the compromised environment...",5,True,False
+T1201,Password Policy Discovery,This process involves extracting the hashes from the NTDS.dit file and then applying various password cracking methods...,5,True,False
+T1056.003,Web Portal Capture,None,5,True,False
+T1552,Unsecured Credentials,"In certain instances, they have possessed the capability to access OT systems whose credentials were compromised via NTDS.dit theft.",5,True,True
+T1003.003,NTDS,extracted NTDS.dit two times from a victim in a nine-month period.,6,True,True
+T1590.002,DNS,"To obtain initial access , Volt Typhoon actors commonly exploit vulnerabilities in networking appliances such as those using DNS",6,True,False
+T1590.006,Network Security Appliances,"To obtain initial access , Volt Typhoon actors commonly exploit vulnerabilities in networking appliances such as those",6,True,True
+T1590.003,Network Trust Dependencies,"In some instances, the U.S. authoring agencies have observed Volt Typhoon actors targeting the personal emails of key network and IT staff post compromise.",6,True,True
+T1592.003,Firmware,"Recently, Volt Typhoon actors used Cisco and NETGEAR end-of-life SOHO routers implanted with KV Botnet malware to support their operations.",6,True,False
+T1584.005,Botnet,"Recently, Volt Typhoon actors used Cisco and NETGEAR end-of-life SOHO routers implanted with KV Botnet malware to support their operations.",6,True,False
+T1596,Search Open Technical Databases,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,True,True
+T1592,Gather Victim Host Information,"This includes web searches —including victim-owned sites —for victim host , identity, and network information, especially for information on key network and IT administrators.",6,True,True
+T1590,Gather Victim Network Information,"This includes web searches —including victim-owned sites —for victim host , identity, and network information, especially for information on key network and IT administrators.",6,True,True
+T1001.001,Junk Data,"Their strong focus on stealth and operational security allows them to maintain long-term, undiscovered persistence. Further, Volt Typhoon’s operational security is enhanced by targeted log deletion to conceal their actions within the compromised environment.",6,True,True
+T1588.005,Exploits,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,7,True,False
+T1588.005,Exploits,"In one confirmed compromise, Volt Typhoon actors likely obtained initial access by exploiting CVE-2022-42475 in a network perimeter FortiGate 300D firewall that was not patched.",7,True,True
+T1584.004,Server,"They often use VPN sessions to securely connect to victim environments,",7,True,False
+T1584.004,Server,"They often use VPN sessions to securely connect to victim environments,",7,True,False
+T1584.004,Server,"This tactic not only provides a stable foothold in the network but also allows them to blend in with regular traffic, significantly reducing their chances of detection.",7,True,True
+T1584.004,Server,"This tactic not only provides a stable foothold in the network but also allows them to blend in with regular traffic, significantly reducing their chances of detection.",7,True,True
+T1584,Compromise Infrastructure,"In one confirmed compromise, Volt Typhoon actors likely obtained initial access by exploiting CVE-2022-42475 in a network perimeter FortiGate 300D firewall that was not patched.",7,True,True
+T1584,Compromise Infrastructure,"In one confirmed compromise, Volt Typhoon actors likely obtained initial access by exploiting CVE-2022-42475 in a network perimeter FortiGate 300D firewall that was not patched.",7,True,True
+T1584,Compromise Infrastructure,"In one confirmed compromise, actors downloaded an outdated version of comsvcs.dll on the DC in a non-standard folder.",7,True,True
+T1584,Compromise Infrastructure,"In one confirmed compromise, actors downloaded an outdated version of comsvcs.dll on the DC in a non-standard folder.",7,True,True
+T1557.003,DHCP Spoofing,There is evidence of a buffer overflow attack identified within the Secure Sockets Layer (SSL)-VPN crash logs.,7,True,True
+T1557.003,DHCP Spoofing,There is evidence of a buffer overflow attack identified within the Secure Sockets Layer (SSL)-VPN crash logs.,7,True,True
+T1583.004,Server,Typhoon actors have been observed using Magnet RAM Capture (MRC) version 1.20 on domain controllers.,8,True,True
+T1595.002,Vulnerability Scanning,Credential Access Volt Typhoon actors first obtain credentials from public-facing appliances after gaining initial access by exploiting privilege escalation vulnerabilities in the operating system or network services.,8,True,True
+T1078,Valid Accounts,Persistence Volt Typhoon primarily relies on valid credentials for persistence.,8,True,False
+T1587.001,Malware,"In one confirmed compromise, Volt Typhoon obfuscated FRP client files (BrightmetricAgent.exe and SMSvcService.exe) and the command-line port scanning utility ScanLine by packing the files with Ultimate Packer for Executables (UPX).",8,True,False
+T1056.003,Web Portal Capture,"In one instance, where Volt Typhoon likely exploited CVE-2022-42475 in an unpatched Fortinet device, Volt Typhoon actors compromised",8,True,True
+T1119,Automated Collection,Volt Typhoon actors likely used it to analyze in-memory data for sensitive information (such as credentials) and in-transit data not typically accessible on disk.,8,True,True
+T1001.001,Junk Data,"FRP client applications support encryption, compression, and easy token authentication and work across multiple protocols—including transmission control protocol (TCP), user datagram protocol (UDP), hypertext transfer protocol (HTTP), and hypertext transfer protocol secure (HTTPS).",8,True,True
+T1592.004,Client Configurations,"FRP client applications use the Kuai connection protocol (KCP) for error-checked and anonymous data stream delivery over UDP, with packet-level encryption support.",8,True,True
+T1592.003,Firmware,"In one instance, where Volt Typhoon likely exploited CVE-2022-42475 in an unpatched Fortinet device, Volt Typhoon actors compromised",8,True,True
+T1584.004,Server,Typhoon actors have been observed using Magnet RAM Capture (MRC) version 1.20 on domain controllers.,8,True,True
+T1584.004,Server,Typhoon actors have been observed using Magnet RAM Capture (MRC) version 1.20 on domain controllers.,8,True,True
+T1584.004,Server,Typhoon actors have been observed using Magnet RAM Capture (MRC) version 1.20 on domain controllers.,8,True,True
+T1003.003,NTDS,"NTDS.dit contains usernames, hashed passwords, and group memberships for all domain accounts, essentially allowing for full domain compromise if the hashes can be cracked offline.",9,True,True
+T1078.002,Domain Accounts,"NTDS.dit contains usernames, hashed passwords, and group memberships for all domain accounts, essentially allowing for full domain compromise if the hashes can be cracked offline.",9,True,True
+T1556.001,Domain Controller Authentication,1. Move laterally to the domain controller via an interactive RDP session using a compromised account with domain administrator privileges;,9,True,False
+T1078,Valid Accounts,"NTDS.dit contains usernames, hashed passwords, and group memberships for all domain accounts, essentially allowing for full domain compromise if the hashes can be cracked offline.",9,True,True
+T1003,OS Credential Dumping,"The U.S. authoring agencies have observed Volt Typhoon actors leveraging Mimikatz to harvest credentials, and industry partners have observed Volt Typhoon leveraging Impacket.",9,True,True
+T1110.002,Password Cracking,"NTDS.dit contains usernames, hashed passwords, and group memberships for all domain accounts, essentially allowing for full domain compromise if the hashes can be cracked offline.",9,True,True
+T1552.001,Credentials In Files,"NTDS.dit contains usernames, hashed passwords, and group memberships for all domain accounts, essentially allowing for full domain compromise if the hashes can be cracked offline.",9,True,True
+T1552,Unsecured Credentials,"NTDS.dit contains usernames, hashed passwords, and group memberships for all domain accounts, essentially allowing for full domain compromise if the hashes can be cracked offline.",9,True,True
+T1087,Account Discovery,Volt Typhoon actors have also been observed interacting with a PuTTY application by enumerating existing stored sessions.,9,True,False
+T1046,Network Service Discovery,"Discovery Volt Typhoon actors have been observed using commercial tools, LOTL utilities, and appliances already present on the system for system information , network service , group and user discovery.",10,True,True
+T1016,System Network Configuration Discovery,"Discovery Volt Typhoon actors have been observed using commercial tools, LOTL utilities, and appliances already present on the system for system information , network service , group and user discovery.",10,True,True
+T1049,System Network Connections Discovery,"Discovery Volt Typhoon actors have been observed using commercial tools, LOTL utilities, and appliances already present on the system for system information , network service , group and user discovery.",10,True,True
+T1039,Data from Network Shared Drive,"Some observed specific examples of discovery include: • Capturing successful logon events . o Specifically, in one incident, analysis of the PowerShell console history of a domain controller indicated that security event logs were directed to a file named user.dat, as evidenced by the executed",10,True,True
+T1057,Process Discovery,"• Executing tasklist /v to gather a detailed process listing , followed by executing taskkill /f /im rdpservice.exe (the function of this executable is not known).",10,True,True
+T1007,System Service Discovery,"Discovery Volt Typhoon actors have been observed using commercial tools, LOTL utilities, and appliances already present on the system for system information , network service , group and user discovery.",10,True,True
+T1654,Log Enumeration,This indicates the group's specific interest in capturing successful logon events (event ID 4624) to analyze user authentication patterns within the network.,10,True,True
+T1119,Automated Collection,The presence of these activities suggests a methodical approach by Volt Typhoon actors in collecting and then possibly removing traces of sensitive log information from the compromised system.,10,True,True
+T1558.003,Kerberoasting,This indicates the group's specific interest in capturing successful logon events (event ID 4624) to analyze user authentication patterns within the network.,10,True,True
+T1070.007,Clear Network Connection History and Configurations,The presence of these activities suggests a methodical approach by Volt Typhoon actors in collecting and then possibly removing traces of sensitive log information from the compromised system.,10,True,True
+T1592.004,Client Configurations,"The Local State file contains the Advanced Encryption Standard (AES) encryption key used to encrypt the passwords stored in the Chrome browser,",11,True,True
+T1592,Gather Victim Host Information,"Directory interaction was observed over the network to paths such as C:\
+Users\
+{redacted}\
+AppData\
+Local\
+Google\
+Chrome\
+User Data\
+ and C:\
+Users\
+{redacted}\
+AppData\
+Local\
+Microsoft\
+Edge\
+User Data\
+.",11,True,False
+T1590,Gather Victim Network Information,"In one confirmed compromise, Volt Typhoon actors attempted to use Advanced IP Scanner, which was on the network for admin use, to scan the network.",11,True,True
+T1595.002,Vulnerability Scanning,"In one confirmed compromise, Volt Typhoon actors attempted to use Advanced IP Scanner, which was on the network for admin use, to scan the network.",11,True,True
+T1557.002,ARP Cache Poisoning,None,11,True,False
+T1016.001,Internet Connection Discovery,Employing ping with various IP addresses to check network connectivity,11,True,True
+T1070.007,Clear Network Connection History and Configurations,"Shortly after accessing the history.zip file, the actors terminated RDP sessions.",11,True,True
+T1496.002,Bandwidth Hijacking,None,11,True,False
+T1584.004,Server,None,11,True,False
+T1595.001,Scanning IP Blocks,"In one confirmed compromise, Volt Typhoon actors attempted to use Advanced IP Scanner, which was on the network for admin use, to scan the network.",11,True,True
+T1021.001,Remote Desktop Protocol,"In one confirmed compromise of a Water and Wastewater Systems Sector entity, after obtaining initial access, Volt Typhoon actors connected to the network via a VPN with administrator credentials they obtained and opened an RDP session with the same credentials to move laterally.",12,True,True
+T1056.003,Web Portal Capture,"Volt Typhoon actors may have attempted to move laterally to a cloud environment in one victim’s network but direct attribution to the Volt Typhoon group was inconclusive. During the period of the their known network presence, there were anomalous login attempts to an Azure tenant potentially",12,True,True
+T1570,Lateral Tool Transfer,"Volt Typhoon actors have been observed using PSExec to execute remote processes, including the automated acceptance of the end-user license agreement (EULA) through an administrative account, signified by the accepteula command flag.",12,True,True
+T1563.002,RDP Hijacking,"In one confirmed compromise of a Water and Wastewater Systems Sector entity, after obtaining initial access, Volt Typhoon actors connected to the network via a VPN with administrator credentials they obtained and opened an RDP session with the same credentials to move laterally.",12,True,True
+T1098.001,Additional Cloud Credentials,"During the period of the their known network presence, there were anomalous login attempts to an Azure tenant potentially",12,True,True
+T1482,Domain Trust Discovery,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server",12,True,True
+T1003.003,NTDS,using credentials previously compromised from theft of NTDS.dit.,13,True,True
+T1048,Exfiltration Over Alternative Protocol,likely exfiltrated the files via Server Message Block (SMB),13,True,True
+T1039,Data from Network Shared Drive,collected sensitive information obtained from a file server,13,True,True
+T1074,Data Staged,They then compressed and archived the extracted ntds.dit and accompanying registry files by executing ronf.exe,13,True,True
+T1584.003,Virtual Private Server,Volt Typhoon actors have been observed leveraging compromised SOHO routers and virtual private servers (VPS) to proxy C2 traffic,13,True,True
+T1020,Automated Exfiltration,likely exfiltrated the files via Server Message Block (SMB),13,True,True
+T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,likely exfiltrated the files via Server Message Block (SMB),13,True,True
+T1025,Data from Removable Media,None,13,True,False
+T1056.003,Web Portal Capture,None,13,True,False
+T1078,Valid Accounts,using credentials previously compromised from theft of NTDS.dit,13,True,True
+T1039,Data from Network Shared Drive,collected sensitive information obtained from a file server,13,True,True
+T1020,Automated Exfiltration,likely exfiltrated the files via Server Message Block (SMB),13,True,True
+T1090.003,Multi-hop Proxy,"In the same compromise, Volt Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations.",14,True,True
+T1090.001,Internal Proxy,"This key alteration redirected specific port traffic to Volt Typhoon’s proxy infrastructure, effectively converting the PRTG’s server into a proxy for their C2 traffic",14,True,True
+T1557.003,DHCP Spoofing,None,14,True,False
+T1584.004,Server,"In the same compromise, Volt Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations",14,True,True
+T1592.004,Client Configurations,None,14,True,False
+T1595.002,Vulnerability Scanning,None,14,True,False
+T1665,Hide Infrastructure,None,14,True,False
+T1685.001,Disable or Modify Windows Event Log,Please note that incidents may not always have exact matches listed in the Event Detail column due to variations in event logging and TTPs.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1036.009,Break Process Trees,A change in the NTDS.dit database location is detected.,15,True,True
+T1021.001,Remote Desktop Protocol,Successful authentication to a Remote Desktop Services session.,16,True,True
+T1563.002,RDP Hijacking,Successful authentication to a Remote Desktop Services session.,16,True,True
+T1078.003,Local Accounts,User: {redacted}\{redacted},16,True,True
+T1078.003,Local Accounts,User: {redacted}\{redacted},16,True,True
+T1078.003,Local Accounts,User: {redacted}\{redacted},16,True,True
+T1078.003,Local Accounts,User: {redacted}\{redacted},16,True,True
+T1212,Exploitation for Credential Access,"This may imply lateral movement or unauthorized remote access, especially if the user or session is unexpected.",16,True,True
+T1090.001,Internal Proxy,Use gait to Detect Possible Network Proxy Activities Use gait[4] to detect network proxy activities.,17,True,True
+T1090.002,External Proxy,"Therefore, while gait can be helpful in identifying tactics similar to those used by Volt Typhoon, such as proxy networks and FRP clients for C2 communication,",17,True,True
+T1040,Network Sniffing,The gait extension can help enrich Zeek’s network connection monitoring and SSL logs by including additional metadata in the logs.,17,True,True
+T1595.001,Scanning IP Blocks,"Review Logins for Impossible Travel Examine VPN or other account logon times, frequency, duration, and locations.",17,True,True
+T1016.001,Internet Connection Discovery,"Review Logins for Impossible Travel Examine VPN or other account logon times, frequency, duration, and locations.",17,True,True
+T1557.003,DHCP Spoofing,"Review Logins for Impossible Travel Examine VPN or other account logon times, frequency, duration, and locations.",17,True,True
+T1020.001,Traffic Duplication,The gait extension can help enrich Zeek’s network connection monitoring and SSL logs by including additional metadata in the logs.,17,True,True
+T1590.006,Network Security Appliances,Configure intrusion detection systems (IDS) to create alarms for any ICS network traffic outside normal operations.,17,True,True
+T1665,Hide Infrastructure,"Review Logins for Impossible Travel Examine VPN or other account logon times, frequency, duration, and locations.",17,True,True
+T1078.002,Domain Accounts,Reset passwords for all domain users,18,True,True
+T1078.003,Local Accounts,Reset passwords for all local accounts,18,True,False
+T1558.003,Kerberoasting,The krbtgt account is responsible for handling Kerberos ticket requests as well as encrypting and signing them,18,True,True
+T1039,Data from Network Shared Drive,extracting the NTDS.dit from TLP:CLEAR Page 21 of 45 | Product ID: AA24-038A TLP:CLEAR the DCs,18,True,True
+T1070.007,Clear Network Connection History and Configurations,Sever the enterprise network from the internet,18,True,True
+T1485,Data Destruction,Reset credentials of privileged and non-privileged accounts,18,True,True
+T1548.005,Temporary Elevated Cloud Access,"Verify that all accounts with privileged role assignments are cloud native, not synced from Active Directory.",19,True,True
+T1556.004,Network Device Authentication,"Change all credentials being used to manage network devices, to include keys and strings used to secure network device functions (SNMP strings/user credentials, IPsec/IKE preshared keys, routing secrets, TACACS/RADIUS secrets, RSA keys/certificates, etc.).",19,True,True
+T1078.003,Local Accounts,"Change all credentials being used to manage network devices, to include keys and strings used to secure network device functions (SNMP strings/user credentials, IPsec/IKE preshared keys, routing secrets, TACACS/RADIUS secrets, RSA keys/certificates, etc.).",19,True,True
+T1556.009,Conditional Access Policies,Audit conditional access policies to ensure Global Administrators and other highly privileged service principals and accounts are not exempted.,19,True,True
+T1548,Abuse Elevation Control Mechanism,"Change all credentials being used to manage network devices, to include keys and strings used to secure network device functions (SNMP strings/user credentials, IPsec/IKE preshared keys, routing secrets, TACACS/RADIUS secrets, RSA keys/certificates, etc.).",19,True,True
+T1098,Account Manipulation,Reset the relevant account credentials or access keys if the investigation finds the threat actor’s access is limited to non-elevated permissions.,19,True,True
+T1136,Create Account,"Verify that all accounts with privileged role assignments are cloud native, not synced from Active Directory.",19,True,True
+T1003,OS Credential Dumping,"Change all credentials being used to manage network devices, to include keys and strings used to secure network device functions (SNMP strings/user credentials, IPsec/IKE preshared keys, routing secrets, TACACS/RADIUS secrets, RSA keys/certificates, etc.).",19,True,True
+T1531,Account Access Removal,"Change all credentials being used to manage network devices, to include keys and strings used to secure network device functions (SNMP strings/user credentials, IPsec/IKE preshared keys, routing secrets, TACACS/RADIUS secrets, RSA keys/certificates, etc.).",19,True,True
+T1078,Valid Accounts,"Verify that all accounts with privileged role assignments are cloud native, not synced from Active Directory.",19,True,True
+T1219,Remote Access Tools,use of remote access tools and protocols,20,True,True
+T1210,Exploitation of Remote Services,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",20,True,True
+T1590.006,Network Security Appliances,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",20,True,True
+T1133,External Remote Services,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",20,True,True
+T1046,Network Service Discovery,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",20,True,True
+T1584,Compromise Infrastructure,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",20,True,True
+T1583.004,Server,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",20,True,True
+T1552.006,Group Policy Preferences,Inventories of organizational assets should be leveraged in patch and configuration management as noted,21,True,True
+T1602,Data from Configuration Repository,Inventories of organizational assets should be leveraged in patch and configuration management as noted,21,True,True
+T1484,Domain or Tenant Policy Modification,"Where technology is beyond “end of life” or “end of support,” additional cybersecurity vigilance is necessary, and may warrant one or more of the following: o Supplemental support agreements; o Additional scanning and testing; o Configuration changes; o Isolation; o Segmentation; and o Development",21,True,True
+T1552.006,Group Policy Preferences,Configure Group Policy settings to prevent web browsers from saving passwords and disable autofill functions.,22,True,True
+T1078.001,Default Accounts,"Review account permissions for default/accounts for edge appliances/devices and remove domain administrator privileges, if identified.",22,True,True
+T1556.009,Conditional Access Policies,Implement phishing-resistant MFA for access to assets [CPG 2H].,22,True,True
+T1201,Password Policy Discovery,Change default passwords [CPG 2A] and ensure they meet the policy requirements for complexity.,22,True,True
+T1136,Create Account,Transition to Group Managed Service Accounts (gMSAs) where suitable for enhanced management and security of service account credentials.,22,True,True
+T1548.002,Bypass User Account Control,Consider using a privileged access management (PAM) solution to manage access to privileged accounts and resources [CPG 2L].,22,True,True
+T1003.002,Security Account Manager,Implement an Active Directory tiering model to segregate administrative accounts based on their access level and associated risk.,23,True,True
+T1136.003,Cloud Account,o Using cloud only administrators that are asynchronous with on-premises environments and ensuring on-premises administrators are asynchronous to the cloud.,23,True,True
+T1003.006,DCSync,Regularly roll NTLM hashes of accounts that support token-based authentication.,23,True,True
+T1136,Create Account,Disable all user accounts and access to organizational resources of employees on the day of their departure [CPG 2G],23,True,True
+T1098.003,Additional Cloud Roles,o Using cloud only administrators that are asynchronous with on-premises environments and ensuring on-premises administrators are asynchronous to the cloud.,23,True,True
+T1021.002,SMB/Windows Admin Shares,"Disable Server Message Block (SMB) protocol version 1 and upgrade to version 3 (SMBv3) after mitigating existing dependencies (on existing systems or applications), as they may break when disabled.",24,True,True
+T1021,Remote Services,Implement network segmentation to isolate federation servers from other systems and limit allowed traffic to systems and protocols that require access in accordance with Zero Trust principles.,24,True,True
+T1078,Valid Accounts,"Ensure that sensitive accounts use their administrator credentials only on hardened, secure computers.",24,True,True
+T1484.002,Trust Modification,Conduct comprehensive trust assessments to identify business-critical trusts and apply necessary controls to prevent unauthorized cross-forest/domain traversal.,24,True,True
+T1556.009,Conditional Access Policies,o Enforce this practice through the use of Conditional Access Policies.,25,True,True
+T1556.007,Hybrid Identity,None,25,True,False
+T1098.001,Additional Cloud Credentials,"Regularly monitor and audit privileged cloud-based accounts, including service accounts, which are frequently abused to enable broad cloud resource access and persistence.",25,True,True
+T1078,Valid Accounts,"Regularly monitor and audit privileged cloud-based accounts, including service accounts, which are frequently abused to enable broad cloud resource access and persistence.",25,True,True
+T1552.005,Cloud Instance Metadata API,None,25,True,False
+T1550,Use Alternate Authentication Material,None,25,True,False
+T1537,Transfer Data to Cloud Account,None,25,True,False
+T1021.007,Cloud Services,legacy authentication protocols across all cloud services and platforms.,25,True,True
+T1685.002,Disable or Modify Cloud Log,None,25,True,False
+T1548.005,Temporary Elevated Cloud Access,None,25,True,False
+T1201.001,Password Policy Discovery,"Require that passwords for all OT password-protected assets be at least 15 characters, when technically feasible.",26,False,True
+T1552.006,Group Policy Preferences,Change default passwords [CPG 2A] and ensure they meet the policy requirements for complexity.,26,True,True
+T1114.003,Email Forwarding Rule,"communicate that Volt Typhoon actors are known to target personal email accounts of IT staff, and encourage staff to protect their personal email accounts by using strong passwords and implementing MFA.",26,True,True
+T1110.003,Password Spraying,educate users about the risks associated with storing unprotected passwords.,26,True,True
+T1683.001,Written Content,"communicate that Volt Typhoon actors are known to target personal email accounts of IT staff, and encourage staff to protect their personal email accounts by using strong passwords and implementing MFA.",26,True,True
+T1584,Compromise Infrastructure,segment the device into separate enclaves and implement increased monitoring and logging.,26,True,True
+T1588.004,Digital Certificates,"Implement compensating controls for the device; for example, segment the device into separate enclaves and implement increased monitoring and logging.",26,True,True
+T1584.008,Network Devices,Implement integrity checks of controller process logic against a known good baseline.,27,True,True
+T1090.001,Internal Proxy,"IT and OT networks to pass through an intermediary, such as a properly configured firewall, bastion host, “jump box,” or a demilitarized zone (DMZ), which is closely monitored, captures network logs, and only allows connections from approved assets.",27,True,True
+T1593,Search Open Websites/Domains,Australian organizations: Visit cyber.gov.au or call 1300 292 371 (1300 CYBER 1) to report cybersecurity incidents and access alerts and advisories.,28,True,True
+T1596.002,WHOIS,Canadian organizations: Report incidents by emailing CCCS at contact@cyber.gc.ca.,28,True,True
+T1590.006,Network Security Appliances,"United Kingdom organizations: Report a significant cyber security incident: ncsc.gov.uk/report-an-incident (monitored 24 hours) or, for urgent assistance, call 03000 200 973.",28,True,False
+T1057,Process Discovery,PowerShell command extracts security log entries with the Event ID 4624 after a specified date.,29,True,True
+T1518.001,Security Software Discovery,PowerShell command extracts security log entries with the Event ID 4624 after a specified date.,29,True,True
+T1587.001,Malware,PowerShell command extracts security log entries with the Event ID 4624 after a specified date.,29,True,True
+T1592.002,Software,PowerShell command extracts security log entries with the Event ID 4624 after a specified date.,29,True,True
+T1059.001,PowerShell,Remove-Item .\Thumbs.db,30,True,True
+T1059.003,Windows Command Shell,cmd,30,True,True
+T1047,Windows Management Instrumentation,"wmic process get name,processid",30,True,True
+T1546.003,Windows Management Instrumentation Event Subscription,"wminc process get name,processid",30,True,True
+T1036.009,Break Process Trees,taskkill /f /im rdpservice.exe,30,True,True
+T1202,Indirect Command Execution,ping -n 1 {redacted IP address},30,True,True
+T1564.010,Process Argument Spoofing,del ??,30,True,True
+T1016,System Network Configuration Discovery,"ipconfig Retrieves network configuration details, helpful for discovery and mapping the victim's network.",31,True,True
+T1037.001,Logon Script (Windows),The script is designed for user logon discovery in a Windows Active Directory environment.,31,True,True
+T1037.003,Network Logon Script,The script is designed for user logon discovery in a Windows Active Directory environment.,31,True,True
+T1542.005,TFTP Boot,None,31,True,False
+T1602.002,Network Device Configuration Dump,None,31,True,False
+T1685.005,Clear Windows Event Logs,None,31,True,False
+T1070.003,Clear Command History,None,31,True,False
+T1037,Boot or Logon Initialization Scripts,None,31,True,False
+T1602,Network Device Configuration Dump,None,31,True,False
+T1685,Clear Windows Event Logs,None,31,True,False
+T1070.007,Clear Network Connection History and Configurations,None,31,True,False
+T1119,Automated Collection,The script is designed for user logon discovery in a Windows Active Directory environment.,31,True,True
+T1016,System Network Configuration Discovery,The file is an FRP that could be used to reveal servers situated behind a network firewall or obscured through Network Address Translation (NAT).,32,True,True
+T1592.002,Software,The file is an FRP that could be used to reveal servers situated behind a network firewall or obscured through Network Address Translation (NAT).,32,True,True
+T1590.002,DNS,The file is an FRP that could be used to reveal servers situated behind a network firewall or obscured through Network Address Translation (NAT).,32,True,True
+T1592.004,Client Configurations,The file is an FRP that could be used to reveal servers situated behind a network firewall or obscured through Network Address Translation (NAT).,32,True,True
+T1595.002,Vulnerability Scanning,The file is an FRP that could be used to reveal servers situated behind a network firewall or obscured through Network Address Translation (NAT).,32,True,True
+T1654,Log Enumeration,"it extracts and displays details including the logon type, date/time of logon, status, account name, and the workstation or IP address used for the logon.",32,True,True

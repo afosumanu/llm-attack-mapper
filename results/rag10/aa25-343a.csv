@@ -1,0 +1,45 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1590.006,Network Security Appliances,"FBI, CISA, National Security Agency (NSA), and the following partners—hereafter referred to as “the authoring organizations”—are releasing this joint advisory on the targeting of critical infrastructure by pro- Russia hacktivists:",0,True,True
+T1597.001,Threat Intel Vendors,"FBI, CISA, National Security Agency (NSA), and the following partners—hereafter referred to as “the authoring organizations”—are releasing this joint advisory on the targeting of critical infrastructure by pro- Russia hacktivists:",0,True,True
+T1596,Search Open Technical Databases,"FBI, CISA, National Security Agency (NSA), and the following partners—hereafter referred to as “the authoring organizations”—are releasing this joint advisory on the targeting of critical infrastructure by pro- Russia hacktivists:",0,True,True
+T1589.002,Email Addresses,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity; the name of the submitting company or organization; and a designated point of contact.",0,True,True
+T1590,Gather Victim Network Information,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity; the name of the submitting company or organization; and a designated point of contact.",0,True,True
+T1584.008,Network Devices,"These attacks use minimally secured, internet-facing virtual network computing (VNC) connections to infiltrate (or gain access to) OT control devices within critical infrastructure systems.",1,True,True
+T1587.001,Malware,"These attacks use minimally secured, internet-facing virtual network computing (VNC) connections to infiltrate (or gain access to) OT control devices within critical infrastructure systems.",1,True,True
+T1546.006,LC_LOAD_DYLIB Addition,The tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks,2,True,True
+T1027.008,Stripped Payloads,The tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks,2,True,True
+T1546.017,Udev Rules,The tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks,2,True,True
+T1558.004,AS-REP Roasting,The tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks,2,True,True
+T1098.006,Additional Container Cluster Roles,The tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks,2,True,True
+T1654,Log Enumeration,The tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks,2,True,True
+T1496.001,Resource Hijacking,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",3,True,True
+T1584.005,Botnet,"Active since March 2022, NoName057(16) has conducted frequent DDoS attacks against government and private sector entities in North Atlantic Treaty Organization (NATO) member states and other European countries perceived as hostile to Russian geopolitical interests.",3,True,True
+T1584.006,Web Services,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",3,True,True
+T1587.001,Malware,"Senior executives and employees within CISM developed and customized the NoName057(16) proprietary DDoS tool DDoSia,",3,True,True
+T1608.001,Upload Malware,"Senior executives and employees within CISM developed and customized the NoName057(16) proprietary DDoS tool DDoSia,",3,True,True
+T1683.001,Written Content,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,True,True
+T1659,Content Injection,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,True,True
+T1683,Generate Content,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,True,True
+T1583.004,Server,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",3,True,True
+T1102.001,Dead Drop Resolver,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",3,True,True
+T1587.001,Malware,"In March 2025, Z-Pentest posted evidence claiming OT device intrusions to their channel using a NoName057(16) cyberattack campaign hashtag.",4,True,True
+T1491.002,External Defacement,"Similarly, in April 2025, Z-Pentest shared a video purporting defacement of an HMI by changing system names to NoName057(16) and CARR references.",4,True,True
+T1090,Proxy,"Z-Pentest continues to create new alliances with other groups, like Sector16, to continue growing their subscriber base and incidentally propagate TTPs with new partners.",4,True,True
+T1584.004,Server,"Pro-Russia hacktivists use an opportunistic targeting methodology. They leverage superficial criteria, such as victim availability and existing vulnerabilities, rather than focusing on strategically significant entities.",5,True,True
+T1496,Resource Hijacking,"While system owners typically use VNC connections for legitimate remote system access functions, threat actors can maliciously use these connections to broadly target numerous platforms and services.",5,True,True
+T1587.004,Exploits,"As recently as April 2025, threat actors used the following unsophisticated TTPs to access networks and conduct SCADA intrusions:  Scan for vulnerable devices on the internet with",5,True,True
+T1595.002,Vulnerability Scanning,"As recently as April 2025, threat actors used the following unsophisticated TTPs to access networks and conduct SCADA intrusions:  Scan for vulnerable devices on the internet with",5,True,True
+T1584.005,Botnet,"Pro-Russia hacktivists have successfully targeted supervisory control and data acquisition (SCADA) networks using basic methods, and in some cases, performed simultaneous DDoS attacks against targeted networks to facilitate SCADA intrusions.",5,True,False
+T1496.001,Compute Hijacking,"While system owners typically use VNC connections for legitimate remote system access functions, threat actors can maliciously use these connections to broadly target numerous platforms and services.",5,True,True
+T1021.005,VNC,Use VNC software to access hosts,6,True,True
+T1584.008,Network Devices,Initiate temporary virtual private server (VPS) to execute password brute force software,6,True,True
+T1056.003,Web Portal Capture,"Using the HMI graphical interface, capture screen recordings or intermittent screenshots",6,True,False
+T1652,Device Driver Discovery,Modify usernames/passwords; Modify parameters; Modify device name; Modify instrument settings,6,True,False
+T1219.003,Remote Access Hardware,"Gain access to HMI devices, typically with default, weak, or no passwords",6,True,False
+T1584.003,Virtual Private Server,Initiate temporary virtual private server (VPS) to execute password brute force software,6,True,True
+T1563.001,SSH Hijacking,Use brute force password spraying tools to access devices via known default or otherwise weak credentials,6,True,True
+T1583.004,Server,Initiate temporary virtual private server (VPS) to execute password brute force software,6,True,True
+T1673,Virtual Machine Discovery,Modify usernames/passwords; Modify parameters; Modify device name; Modify instrument settings,6,True,False
+T1556.004,Network Device Authentication,Use brute force password spraying tools to access devices via known default or otherwise weak credentials,6,True,True
+T1491.001,Internal Defacement,"physical parameter and setpoint changes, or conduct defacement activities.",7,True,True
+T1586,Compromise Accounts,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,True,True

@@ -1,0 +1,41 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1592.002,Software,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",0,True,True
+T1025,Data from Removable Media,"Since June 2022, the Play (also known as Playcrypt) ransomware group has impacted a wide range of businesses and critical infrastructure in North America, South America, and Europe.",0,True,True
+T1587.001,Malware,Play ransomware was among the most active ransomware groups in 2024.,0,True,True
+T1556.006,Multi-Factor Authentication,"Enable multifactor authentication (MFA) for all services to the extent possible, particularly for webmail, VPN, and accounts that access critical systems.",1,True,True
+T1486,Data Encrypted for Impact,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,True,True
+T1621,Multi-Factor Authentication Request Generation,"Ransom notes do not include an initial ransom demand or payment instructions; rather, victims are instructed to contact the threat actors via email.",1,True,True
+T1568,Dynamic Resolution,Each victim receives a unique @gmx.de or @web[.]de email for communications.,1,True,True
+T1650,Acquire Access,A portion of victims are contacted via telephone and are threatened with the release of the stolen data and encouraged to pay the ransom.,1,True,True
+T1650,Acquire Access,"The Play ransomware group gains initial access to victim networks through the abuse of valid accounts, likely purchased on the dark web,",2,True,False
+T1583.004,Server,"exploitation of public-facing applications, specifically through known FortiOS (CVE-2018-13379 and CVE-2020-12812) and Microsoft Exchange (ProxyNotShell [CVE-2022-41040 and CVE-2022-41082]) vulnerabilities.",2,True,False
+T1587.001,Malware,Play ransomware actors have been observed using external-facing services such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN) for initial access.,2,True,True
+T1592.002,Software,"Play ransomware actors use tools like AdFind to run Active Directory queries and Grixba,1 an information-stealer, to enumerate network information and scan for anti-virus software.",2,True,False
+T1659,Content Injection,"Actors also use tools like GMER, IOBit, and PowerTool to disable anti-virus software and remove log files.",2,True,False
+T1587.004,Exploits,"Update June 4, 2025: Multiple ransomware groups, including initial access brokers with ties to Play ransomware operators, exploited CVE-2024-57727 in remote monitoring and management (RMM) tool SimpleHelp to conduct remote code execution at many U.S.-based entities following the vulnerabilities’",2,True,True
+T1592.004,Client Configurations,"In some instances, cybersecurity researchers have observed Play ransomware actors using PowerShell scripts to target Microsoft Defender.",2,True,True
+T1098.006,Additional Container Cluster Roles,"Once established on a network, the ransomware actors search for unsecured credentials and use the Mimikatz credential dumper to gain domain administrator access.",2,True,False
+T1654,Log Enumeration,"According to open source reporting,3 to further enumerate vulnerabilities, Play ransomware actors use Windows Privilege Escalation Awesome Scripts (WinPEAS) to search for additional privilege escalation paths.",2,True,True
+T1584.004,Server,Actors then distribute executables via Group Policy Objects.,2,True,False
+T1650,Acquire Access,The actors then use WinSCP to transfer data from a compromised network to actor-controlled accounts.,3,True,True
+T1025,Data from Removable Media,like WinRAR to compress files into .RAR format for exfiltration.,3,True,True
+T1560,Archive Collected Data,like WinRAR to compress files into .RAR format for exfiltration.,3,True,True
+T1560.001,Archive via Utility,like WinRAR to compress files into .RAR format for exfiltration.,3,True,True
+T1486,Data Encrypted for Impact,"files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,True,True
+T1680,Local Storage Discovery,The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/,3,True,False
+T1025,Data from Removable Media,"The ransomware binary supports command line arguments; however, if no command line arguments are passed, the malware powers off all VMs and encrypts files related to VMs using randomly generated per-file keys.",3,True,True
+T1675.001,ESXi Administration Command,"the ESXi variant must be recompiled for each campaign. Through command line flags, the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check",4,False,True
+T1059.012,Hypervisor CLI,"the ESXi variant must be recompiled for each campaign. Through command line flags, the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check",4,True,True
+T1553.003,SIP and Trust Provider Hijacking,None,4,True,False
+T1068,Exploitation for Privilege Escalation,WinPEAS Used to search for additional privilege escalation paths,4,True,True
+T1505.006,vSphere Installation Bundles,None,4,True,False
+T1218.007,Msiexec,None,4,True,False
+T1588.002,Tool,AdFind Used to query and retrieve information from Active Directory. Bloodhound Used to query and retrieve information from Active Directory. GMER A software tool intended to be used for detecting and removing rootkits. IOBit An anti-malware and anti-virus program for the Microsoft Windows operating,4,True,True
+T1218.005,Mshta,None,4,True,False
+T1127,Trusted Developer Utilities Proxy Execution,Cobalt Strike A penetration testing tool used by security professionals to test the security of networks and systems. Play ransomware actors have used it to assist with lateral movement and file execution,4,True,True
+T1680,Local Storage Discovery,None,4,True,False
+T1021.004,SSH,Plink Used to establish persistent SSH tunnels.,5,True,True
+T1218.008,Odbcconf,Microsoft Nltest Used by Play ransomware actors for network discovery.,5,True,True
+T1218,System Binary Proxy Execution,Microsoft Nltest Used by Play ransomware actors for network discovery.,5,True,True
+T1650,Acquire Access,Play ransomware actors have used it to transfer data from a compromised network to actor-controlled accounts.,5,True,True
+T1110.002,Password Cracking,None,5,True,False

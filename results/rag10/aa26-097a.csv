@@ -1,0 +1,42 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1596.002,WHOIS,"These actions disrupted PLCs across several U.S. critical infrastructure sectors through malicious project file interactions and manipulation of data on human machine interface (HMI) and supervisory control and data acquisition (SCADA) displays, resulting in operational disruption and financial loss",0,True,True
+T1590,Gather Victim Network Information,"These actions disrupted PLCs across several U.S. critical infrastructure sectors through malicious project file interactions and manipulation of data on human machine interface (HMI) and supervisory control and data acquisition (SCADA) displays, resulting in operational disruption and financial loss",0,True,True
+T1114,Email Collection,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity; the name of the submitting company or organization; and a designated point of contact",0,True,True
+T1650,Acquire Access,Ongoing Threat Actor Activity Against U.S.-Based Programmable Logic Controllers,1,True,True
+T1584.008,Network Devices,"Rockwell Automation/Allen-Bradley, Schneider Electric, Siemens, and other branded/manufactured PLCs",1,True,True
+T1127,Trusted Developer Utilities Proxy Execution,"Rockwell Automation devices, place the physical mode switch on the controller into run position",1,True,True
+T1677,Poisoned Pipeline Execution,Qu ery available logs for the provided indicators of compromise (IOCs) and check available logs for suspicious traffic on the ports associated with OT devices,1,True,True
+T1587.004,Exploits,organizations from multiple U.S. critical infrastructure sectors experienced disruptions through malicious interactions with PLC project files,2,True,True
+T1588.002,Tool,the manipulation of data displayed on human machine interface (HMI) and supervisory control and data acquisition (SCADA) displays,2,True,True
+T1104,Multi-Stage Channels,malicious interactions with PLC project files,2,True,True
+T1584.008,Network Devices,"internet-connected OT devices—including PLCs manufactured by Rockwell Automation/Allen- Bradley, Schneider Electric, Siemens, and potentially other manufactured PLCs",2,True,True
+T1584.008,Network Devices,"The group targeted devices spanning multiple U.S. critical infrastructure sectors, including Government Services and Facilities (to include local municipalities), Water and Wastewater Systems (WWS), and Energy Sectors.",3,True,True
+T1584.003,Virtual Private Server,These attacks compromised at least 75 U.S.-based PLCs and HMIs,3,True,False
+T1587.001,Malware,These attacks compromised at least 75 U.S.-based PLCs and HMIs,3,True,False
+T1584.008,Network Devices,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1584.008,Network Devices,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1584.008,Network Devices,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1587.001,Malware,"A custom ladder logic code to these devices, replacing the valid ladder logic with malicious code",4,True,False
+T1587.001,Malware,"A custom ladder logic code to these devices, replacing the valid ladder logic with malicious code",4,True,False
+T1584,Compromise Infrastructure,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1584,Compromise Infrastructure,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1584,Compromise Infrastructure,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1584,Compromise Infrastructure,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1584,Compromise Infrastructure,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1584,Compromise Infrastructure,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1584,Compromise Infrastructure,The authoring agencies observed Iranian-affiliated APT actors using several foreign-based IP addresses to access internet-facing PLCs,4,True,True
+T1584.008,Network Devices,"The actors used leased, third-party hosted infrastructure and manufacturers’ PLC programming software to connect to misconfigured victim PLCs.",5,True,True
+T1595.001,Scanning IP Blocks,"Inbound malicious traffic has been observed targeting PLC devices on the following ports: 44818, 2222, 102, and 502, as well as targeting modems on port 22.",5,True,True
+T1571,Non-Standard Port,"Inbound malicious traffic has been observed targeting PLC devices on the following ports: 44818, 2222, 102, and 502, as well as targeting modems on port 22.",5,True,True
+T1587.001,Malware,"In one reported instance, the actors utilized Dropbear Secure Shell (SSH) software on victim modems to enable them to gain remote access through port 22.",5,True,False
+T1047,Windows Management Instrumentation,"The authoring agencies observed Iranian-affiliated APT actors using configuration software—such as Rockwell Automation’s Studio 5000 Logix Designer, Schneider Electric’s EcoStruxure Control Expert, and Siemens’ Totally Integrated Automation (TIA) Portal—on leased, third-party hosted infrastructure",5,True,True
+T1652,Device Driver Discovery,"The authoring agencies observed Iranian-affiliated APT actors using configuration software—such as Rockwell Automation’s Studio 5000 Logix Designer, Schneider Electric’s EcoStruxure Control Expert, and Siemens’ Totally Integrated Automation (TIA) Portal—on leased, third-party hosted infrastructure",5,True,True
+T1218.007,Msiexec,"The authoring agencies observed Iranian-affiliated APT actors using configuration software—such as Rockwell Automation’s Studio 5000 Logix Designer, Schneider Electric’s EcoStruxure Control Expert, and Siemens’ Totally Integrated Automation (TIA) Portal—on leased, third-party hosted infrastructure",5,True,True
+T1218.003,CMSTP,"The authoring agencies observed Iranian-affiliated APT actors using configuration software—such as Rockwell Automation’s Studio 5000 Logix Designer, Schneider Electric’s EcoStruxure Control Expert, and Siemens’ Totally Integrated Automation (TIA) Portal—on leased, third-party hosted infrastructure",5,True,True
+T1195.003,Compromise Hardware Supply Chain,"The actors used leased, third-party hosted infrastructure and manufacturers’ PLC programming software to connect to misconfigured victim PLCs.",5,True,True
+T1218.002,Control Panel,"The authoring agencies observed Iranian-affiliated APT actors using configuration software—such as Rockwell Automation’s Studio 5000 Logix Designer, Schneider Electric’s EcoStruxure Control Expert, and Siemens’ Totally Integrated Automation (TIA) Portal—on leased, third-party hosted infrastructure",5,True,True
+T1590.005,IP Addresses,Indicator Beginning of Actor Association End of Actor Association 185.82.73[.]175 September 2025 February 2026,6,True,True
+T1590.001,Domain Properties,Indicator Beginning of Actor Association End of Actor Association 185.82.73[.]162 January 2025 March 2026,6,True,True
+T1592,Gather Victim Host Information,Indicator Beginning of Actor Association End of Actor Association 185.82.73[.]175 September 2025 February 2026,6,True,True
+T1596.002,WHOIS,Indicator Beginning of Actor Association End of Actor Association 185.82.73[.]162 January 2025 March 2026,6,True,True
+T1596.005,Scan Databases,Indicator Beginning of Actor Association End of Actor Association 185.82.73[.]162 January 2025 March 2026,6,True,True

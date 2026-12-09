@@ -1,0 +1,71 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1597.001,Threat Intel Vendors,"The Federal Bureau of Investigation (FBI), Cybersecurity and Infrastructure Security Agency (CISA), and the Multi-State Information Sharing and Analysis Center (MS-ISAC) are releasing this joint advisory to disseminate known Rhysida ransomware IOCs and TTPs identified through investigations as",0,True,False
+T1039,Data from Network Shared Drive,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1587.001,Malware,malware analysis of samples discovered on,0,True,True
+T1590.006,Network Security Appliances,"The advisory was updated to reflect new IOCs employed by Rhysida associates, as well as remove outdated IOCs and TTPs for effective threat hunting.",0,True,True
+T1592.002,Software,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1596.002,WHOIS,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1114,Email Collection,"To report suspicious or criminal activity related to information found in this joint Cybersecurity Advisory , contact your local FBI field office or CISA’s 24/7 Operations Center at Report@cisa.gov or (888) 282-0870.",0,True,True
+T1650.001,Initial Access: External Remote Services,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist within a network.,2,False,True
+T1587.001,Malware,Rhysida actors have also used Gootloader malware at times for initial access.,2,True,False
+T1189,Drive-by Compromise,"Update April 30, 2025 Rhysida actors have also used Gootloader malware at times for initial access.",2,True,False
+T1596.002,WHOIS,There is no evidence of WHOIS in the excerpt.,2,True,False
+T1189,Drive-by Compromise,There is no evidence of Drive-by Compromise in the excerpt.,2,True,False
+T1659,Content Injection,There is no evidence of Content Injection in the excerpt.,2,True,False
+T1614.001,System Language Discovery,There is no evidence of System Language Discovery in the excerpt.,2,True,False
+T1608.001,Upload Malware,There is no evidence of Upload Malware in the excerpt.,2,True,False
+T1608.004,Drive-by Target,There is no evidence of Drive-by Target in the excerpt.,2,True,False
+T1583.004,Server,There is no evidence of Server in the excerpt.,2,True,False
+T1596,Search Open Technical Databases,There is no evidence of Search Open Technical Databases in the excerpt.,2,True,False
+T1189,Drive-by Compromise,There is no evidence of Drive-by Compromise in the excerpt.,2,True,False
+T1039,Data from Network Shared Drive,"Recent techniques include leveraging AZCopy , a command-line utility that users leverage to copy blobs or files to, from, or between Azure storage accounts",3,True,True
+T1078,Valid Accounts,analysis of PowerShell console host history for a compromised user account,3,True,True
+T1189,Drive-by Compromise,Rhysida actors have been observed launching Windows PowerShell Integrated Scripting Environment (ISE) prior to executing a malicious script (1.ps1 from a folder in %AppData%\&#x5c;Local\u0026#x5c;Temp%),3,True,False
+T1588.002,Tool,PortStarter A back door script written in Go that provides functionality for modifying firewall settings and opening ports to pre-configured command and control (C2),3,True,True
+T1218.005,Mshta,Rhysida actors have been observed launching Windows PowerShell Integrated Scripting Environment (ISE) prior to executing a malicious script (1.ps1 from a folder in %AppData%\&#x5c;Local\u0026#x5c;Temp%),3,True,False
+T1025,Data from Removable Media,"Recent techniques include leveraging AZCopy , a command-line utility that users leverage to copy blobs or files to, from, or between Azure storage accounts",3,True,True
+T1518.002,Backup Software Discovery,analysis of PowerShell console host history for a compromised user account,3,True,True
+T1055.013,Process Doppelgänging,Rhysida actors have been observed launching Windows PowerShell Integrated Scripting Environment (ISE) prior to executing a malicious script (1.ps1 from a folder in %AppData%\&#x5c;Local\u0026#x5c;Temp%),3,True,False
+T1608.002,Upload Tool,"Recent techniques include leveraging AZCopy , a command-line utility that users leverage to copy blobs or files to, from, or between Azure storage accounts",3,True,True
+T1216,System Script Proxy Execution,Rhysida actors have been observed launching Windows PowerShell Integrated Scripting Environment (ISE) prior to executing a malicious script (1.ps1 from a folder in %AppData%\&#x5c;Local\u0026#x5c;Temp%),3,True,False
+T1003.003,NTDS,Rhysida actors used this tool to extract and dump the NTDS.dit database from the domain controller containing hashes for all Active Directory (AD) users.,4,True,True
+T1039,Data from Network Shared Drive,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",4,True,True
+T1654,Log Enumeration,Review of PowerShell event logs identified Rhysida actors using this tool to conduct additional reconnaissance-based commands and harvest credentials.,4,True,True
+T1679,Selective Exclusion,"Rhysida actors used this tool to clear a significant number of Windows event logs, including system, application, and security logs.",4,True,False
+T1003.006,DCSync,Rhysida actors used this tool to extract and dump the NTDS.dit database from the domain controller containing hashes for all Active Directory (AD) users.,4,True,True
+T1218.008,Odbcconf,There is no evidence of this technique in the excerpt.,4,True,False
+T1546.007,Netsh Helper DLL,There is no evidence of this technique in the excerpt.,4,True,False
+T1685.005,Clear Windows Event Logs,"Rhysida actors used this tool to clear a significant number of Windows event logs, including system, application, and security logs.",4,True,False
+T1564.004,NTFS File Attributes,There is no evidence of this technique in the excerpt.,4,True,False
+T1218.012,Verclsid,There is no evidence of this technique in the excerpt.,4,True,False
+T1005,Data from Local System,The cryptographic ransomware application first injects the PE into running processes on the compromised system.,5,True,False
+T1039,Data from Network Shared Drive,"A batch script that copies conhost.exe (the encryption binary) on an imported list of host names within the C:\
+Windows\\Temp directory of each system.",5,True,False
+T1074.002,Remote Data Staging,A batch script likely used to place 1.ps1 on victim systems for ransomware staging purposes.,5,True,False
+T1119,Automated Collection,"Registry modification commands are not obfuscated, displayed as plain-text strings and executed via cmd.exe.",5,True,True
+T1218.008,Odbcconf,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",5,True,True
+T1486,Data Encrypted for Impact,"The algorithm features a 256-bit key, a 32-bit counter, and a 96-bit nonce along with a four-by-four matrix of 32-bit words in plain text.",5,True,True
+T1554,Compromise Host Software Binary,A ransomware binary.,5,True,True
+T1567.002,Exfiltration to Cloud Storage,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",5,True,False
+T1518.002,Backup Software Discovery,Third party researchers identified evidence of Rhysida actors developing custom tools with program names set to “Rhysida-0.1”.,5,True,False
+T1059.009,Cloud API,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",5,True,False
+T1659.001,Content Injection,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,False,True
+T1114.003,Email Forwarding Rule,The email addresses listed in Table 4 are associated with Rhysida actors’ operations.,6,True,True
+T1590.003,Network Trust Dependencies,"Rhysida actors have been observed creating Onion Mail email accounts for services or victim communication, commonly in the format: [First Name][Last Name]@onionmail[.]org.",6,True,True
+T1114,Email Collection,The email addresses listed in Table 4 are associated with Rhysida actors’ operations.,6,True,True
+T1589.002,Email Addresses,The email addresses listed in Table 4 are associated with Rhysida actors’ operations.,6,True,True
+T1590,Gather Victim Network Information,"Rhysida actors have been observed creating Onion Mail email accounts for services or victim communication, commonly in the format: [First Name][Last Name]@onionmail[.]org.",6,True,True
+T1650,Acquire Access,Rhysida actors direct victims to send ransom payments in Bitcoin to cryptocurrency wallet addresses provided by the threat actors.,6,True,True
+T1486,Data Encrypted for Impact,sensitive exfiltrated data unless the ransom is paid.,6,True,True
+T1218.012,Verclsid,StorageExplorer-windows-x64.exe e66fd750c8bec06fca11b6e2919a3d66bc6c0fc1,7,True,False
+T1546.013,PowerShell Profile,1.ps1 4e34b9442f825a16d7f6557193426ae7a18899ed46d3b896f6e4357367276183,7,True,True
+T1218.010,Regsvr32,main.dll ae90d0819ab92e6a1bf7bfab1fa9057221bc0b3a,7,True,True
+T1546.012,Image File Execution Options Injection,conhost.exe e5d4a2e704ee880273aa4e8114fe9927b0019ff8,7,True,True
+T1218.008,Odbcconf,Gootloader c4d5a0c3ea69b2f3af0784df143d2b6d38e7b833def9e84ae9a54b2d25a91f5a,7,True,True
+T1546.010,AppInit DLLs,main.dll ae90d0819ab92e6a1bf7bfab1fa9057221bc0b3a,7,True,True
+T1218.010,Regsvr32,main.dll ae90d0819ab92e6a1bf7bfab1fa9057221bc0b3a,7,True,True
+T1547.005,Security Support Provider,conhost.exe e5d4a2e704ee880273aa4e8114fe9927b0019ff8,7,True,True
+T1564.009,Resource Forking,PSTools.zip a9ca77dfe03ce15004157727bb43ba66f00ceb215362c9b3d199f000edaa8d61,7,True,True
+T1546.013,PowerShell Profile,1.ps1 4e34b9442f825a16d7f6557193426ae7a18899ed46d3b896f6e4357367276183,7,True,True
+T1218.008,Odbcconf,Gootloader c4d5a0c3ea69b2f3af0784df143d2b6d38e7b833def9e84ae9a54b2d25a91f5a,7,True,True
+T1546.012,Image File Execution Options Injection,conhost.exe e5d4a2e704ee880273aa4e8114fe9927b0019ff8,7,True,True

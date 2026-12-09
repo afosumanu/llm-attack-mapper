@@ -1,0 +1,50 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1593,Search Open Websites/Domains,open source reporting,0,True,True
+T1596,Search Open Technical Databases,open source reporting,0,True,True
+T1596.002,WHOIS,open source reporting,0,True,True
+T1650,Acquire Access,"targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities",0,True,True
+T1558.004,AS-REP Roasting,"If Phobos actors gain successful RDP authentication in the targeted environment, they perform open source research to create a victim profile and connect the targeted IP addresses to their associated companies.",1,True,False
+T1595.002,Vulnerability Scanning,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1587.004,Exploits,"If Phobos actors gain successful RDP authentication in the targeted environment, they perform open source research to create a victim profile and connect the targeted IP addresses to their associated companies.",1,True,False
+T1608.001,Upload Malware,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1659,Content Injection,"Alternatively, threat actors send spoofed email attachments that are embedded with hidden",1,True,True
+T1583.004,Server,Threat actors leveraging Phobos have notably deployed remote access tools to establish a remote connection within the compromised network,1,True,True
+T1027.009,Embedded Payloads,"After SmokeLoader’s hidden payload is downloaded onto the victim’s system, threat actors use the malware’s functionality to download the Phobos payload",2,True,True
+T1027.009,Embedded Payloads,"Following successful payload decryption, the threat actors can begin downloading additional malware",2,True,True
+T1587.001,Malware,"payloads such as SmokeLoader, a backdoor trojan that is often used in conjunction with Phobos",2,True,True
+T1588.001,Malware,Phobos actors run executables like 1saas.exe or cmd.exe to deploy additional Phobos payloads that have elevated privileges enabled,2,True,True
+T1588.002,Tool,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1608.001,Upload Malware,"After SmokeLoader’s hidden payload is downloaded onto the victim’s system, threat actors use the malware’s functionality to download the Phobos payload",2,True,True
+T1608.002,Upload Tool,Phobos actors run executables like 1saas.exe or cmd.exe to deploy additional Phobos payloads that have elevated privileges enabled,2,True,True
+T1218.005,Mshta,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027,Obfuscated Files or Information,"In the second phase, a stealth process is used to obfuscate command and control (C2) activity by producing requests to legitimate websites",2,True,True
+T1014,Rootkit,"For the first phase, Smokeloader manipulates either VirtualAlloc or VirtualProtect API functions—which opens an entry point, enabling code to be injected into running processes and allowing the malware to evade network defense tools",2,True,True
+T1583.004,Server,Phobos has also been observed using Windows Startup,2,True,True
+T1027,Obfuscated Files or Information,"In the second phase, a stealth process is used to obfuscate command and control (C2) activity by producing requests to legitimate websites",2,True,True
+T1552.001,Credentials In Files,"Mimikatz and NirSoft, as well as Remote Desktop Passview to export browser client credentials",3,True,True
+T1558.003,Kerberoasting,Phobos actors have been observed using built-in Windows API functions to steal tokens,3,True,True
+T1087,Account Discovery,Phobos actors attempt to authenticate using cached password hashes on victim machines until they reach domain administrator access,3,True,True
+T1204.002,Malicious File,"Phobos ransomware is able to enumerate connected storage devices, running processes, and encrypt user files",3,True,False
+T1556.001,Domain Controller Authentication,Phobos actors attempt to authenticate using cached password hashes on victim machines until they reach domain administrator access,3,True,True
+T1083,File and Directory Discovery,Phobos actors use open source tools such as Bloodhound and Sharphound to enumerate the active directory,3,True,False
+T1558,Steal or Forge Kerberos Tickets,Phobos actors have been observed using built-in Windows API functions to steal tokens,3,True,True
+T1056.004,Credential API Hooking,Phobos actors have been observed using built-in Windows API functions to steal tokens,3,True,True
+T1070.004,File Deletion,Phobos actors use vssadmin.exe and Windows Management Instrumentation command-line utility (WMIC) to discover and delete volume shadow copies in Windows environments,3,True,False
+T1552,Unsecured Credentials,"Mimikatz and NirSoft, as well as Remote Desktop Passview to export browser client credentials",3,True,True
+T1558.003,Kerberoasting,Phobos actors have been observed using built-in Windows API functions to steal tokens,3,True,True
+T1087,Account Discovery,Phobos actors attempt to authenticate using cached password hashes on victim machines until they reach domain administrator access,3,True,True
+T1586.002,Email Accounts,"See Figure 2 for a list of email providers used by the following Phobos affiliates: Devos, Eight, Elbie, Eking, and Faust.",4,True,True
+T1589.002,Email Addresses,Table 4: Observed Phobos Actor Email Addresses Email Addresses AlbetPattisson1981@protonmail[.]com henryk@onionmail[.]org atomicday@tuta[.]io info@fobos[.]one axdus@tuta[.]io it.issues.solving@outlook[.]com barenuckles@tutanota[.]com JohnWilliams1887@gmx[.]com Bernard.bunyan@aol[.]com jonson_eight@g,4,True,True
+T1592,Gather Victim Host Information,"The system’s boot status policy is set to boot even when there are errors during the boot process, and automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1114,Email Collection,"See Figure 2 for a list of email providers used by the following Phobos affiliates: Devos, Eight, Elbie, Eking, and Faust.",4,True,True
+T1114.003,Email Forwarding Rule,Table 4: Observed Phobos Actor Email Addresses Email Addresses AlbetPattisson1981@protonmail[.]com henryk@onionmail[.]org atomicday@tuta[.]io info@fobos[.]one axdus@tuta[.]io it.issues.solving@outlook[.]com barenuckles@tutanota[.]com JohnWilliams1887@gmx[.]com Bernard.bunyan@aol[.]com jonson_eight@g,4,True,True
+T1592.003,Firmware,"The system’s boot status policy is set to boot even when there are errors during the boot process, and automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1087,Account Discovery,"The system’s boot status policy is set to boot even when there are errors during the boot process, and automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1070.008,Clear Mailbox Data,"When the commands above are executed on a Windows system, volume shadow copies are deleted and Windows Firewall is disabled.",4,True,False
+T1585.002,Email Accounts,"See Figure 2 for a list of email providers used by the following Phobos affiliates: Devos, Eight, Elbie, Eking, and Faust.",4,True,True
+T1684.002,Email Spoofing,Table 4: Observed Phobos Actor Email Addresses Email Addresses AlbetPattisson1981@protonmail[.]com henryk@onionmail[.]org atomicday@tuta[.]io info@fobos[.]one axdus@tuta[.]io it.issues.solving@outlook[.]com barenuckles@tutanota[.]com JohnWilliams1887@gmx[.]com Bernard.bunyan@aol[.]com jonson_eight@g,4,True,True
+T1558.003,Kerberoasting,185.202.0[.]111 (December 2023) .txt [16] f1425cff3d28afe5245459afa6d7 985081bc6a62f86dce64c63dae b2136d7d2c.bin (Trojan),5,True,True
+T1558.004,AS-REP Roasting,185.202.0[.]111 (December 2023) .txt [16] f1425cff3d28afe5245459afa6d7 985081bc6a62f86dce64c63dae b2136d7d2c.bin (Trojan),5,True,True
+T1204.002,Malicious File,194.165.16[.]4 (October 2023) Win32.exe Ahpdate.exe [13] 0000599cbc6e5b0633c5a6261c79e4d3d81005c77845c6b0679d854884a8e02f,5,True,True
+T1036.003,Rename Legitimate Utilities,194.165.16[.]4 (October 2023) Win32.exe Ahpdate.exe [13] 0000599cbc6e5b0633c5a6261c79e4d3d81005c77845c6b0679d854884a8e02f,5,True,True
+T1558,Steal or Forge Kerberos Tickets,185.202.0[.]111 (December 2023) .txt [16] f1425cff3d28afe5245459afa6d7 985081bc6a62f86dce64c63dae b2136d7d2c.bin (Trojan),5,True,True

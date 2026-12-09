@@ -1,0 +1,47 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1650,Acquire Access,RansomHub is a ransomware-as-a-service variant—formerly known as Cyclops and Knight—that has established itself as an efficient and successful service model (recently attracting high-profile affiliates from other prominent variants such as LockBit and ALPHV).,0,True,True
+T1608.001,Upload Malware,"RansomHub has encrypted and exfiltrated data from at least 210 victims representing the water and wastewater, information technology, government services, and other sectors.",0,True,False
+T1596.002,WHOIS,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1518.002,Backup Software Discovery,"RansomHub has encrypted and exfiltrated data from at least 210 victims representing the water and wastewater, information technology, government services, and other sectors.",0,True,False
+T1114,Email Collection,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity; the name of the submitting company or organization; and a designated point of contact.",0,True,True
+T1486.001,Data Encrypted for Impact,The affiliates leverage a double-extortion model by encrypting systems and exfiltrating data to extort victims.,1,False,True
+T1650,Acquire Access,The affiliates leverage a double-extortion model by encrypting systems and exfiltrating data to extort victims.,1,True,True
+T1588.001,Malware,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1496.001,Compute Hijacking,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1587.001,Malware,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1531,Account Access Removal,The ransom note typically gives victims between three and 90 days to pay the ransom (depending on the affiliate) before the ransomware group publishes their data on the RansomHub Tor data leak site.,1,True,True
+T1587.004,Exploits,Exploits based on the following CVEs have been observed:,2,True,True
+T1588.005,Exploits,Exploits based on the following CVEs have been observed:,2,True,True
+T1212,Exploitation for Credential Access,Password spraying targets accounts compromised through data breaches.,2,True,True
+T1110.002,Password Cracking,Password spraying targets accounts compromised through data breaches.,2,True,True
+T1650,Acquire Access,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails, exploitation of known vulnerabilities, and password spraying.",2,True,False
+T1595.002,Vulnerability Scanning,Exploits based on the following CVEs have been observed:,2,True,True
+T1485,Data Destruction,Data Destruction,2,True,False
+T1592.004,Client Configurations,"Upgrading both brokers and clients to version 5.15.16, 5.16.7, 5.17.6, or 5.18.3 fixes this issue.",2,True,True
+T1119,Automated Collection,Exploits based on the following CVEs have been observed:,2,True,True
+T1027.013,Encrypted/Encoded File,The structure of the appended 0x3A bytes is listed below with images from three different encrypted files.,5,True,True
+T1027,Obfuscated Files or Information,The next two bytes were always seen to be 0x0001.,5,True,True
+T1036.008,Masquerade File Type,A random file extension is added to file names,5,True,True
+T1140,Deobfuscate/Decode Files or Information,This data contains a value which is likely part of an encryption/decryption key.,5,True,True
+T1560.003,Archive via Custom Method,The ransomware executable typically leverages the vssadmin.exe program to delete volume shadow copies,5,True,True
+T1030,Data Transfer Size Limits,"In this example, each encrypted section is 0x100000 bytes long, with 0x100000 bytes between each encrypted block.",5,True,True
+T1558.003,Kerberoasting,C:\Users\%USERNAME%\AppData\Local\Programs\Python\Python311\Scripts\kerbrute.exe Kerberoasting,6,True,True
+T1039,Data from Network Shared Drive,Affiliates have used it to transfer data from a compromised network to actor-controlled accounts.,6,True,True
+T1558.004,AS-REP Roasting,None,6,True,False
+T1588.002,Tool,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,True,True
+T1595.002,Vulnerability Scanning,AngryIPScanner Network Scanner,6,True,True
+T1552,Unsecured Credentials,Mimikatz [S0002] A tool that allows users to view and save authentication credentials such as Kerberos tickets.,6,True,True
+T1650,Acquire Access,RansomHub affiliates have used it to assist with lateral movement and file execution.,6,True,True
+T1190,Exploit Public-Facing Application,SMBExec A tool designed to manipulate SMB services for remote code execution.,6,True,True
+T1546.010,AppInit DLLs,http[:]//188.34.188[.]7/555/bcrypt.dll,7,True,True
+T1546.009,AppCert DLLs,http[:]//89.23.96[.]203/333/ambapdf.ico.DLL,7,True,True
+T1218.010,Regsvr32,http[:]//89.23.96[.]203/333/CRYPTBASE.DLL,7,True,True
+T1505.004,IIS Components,http[:]//89.23.96[.]203/333/mshtml.dll,7,True,True
+T1218.008,Odbcconf,http[:]//89.23.96[.]203/333/cv4TCGxUjvS.exe,7,True,True
+T1596.003,Digital Certificates,https[:]//grabify.link/Y33YXP,7,True,True
+T1654,Log Enumeration,https[:]//i.ibb.co/2KBydfw/112882618.png,7,True,True
+T1568,Dynamic Resolution,https[:]//i.ibb.co/4g6jH2J/2773036704.png,7,True,True
+T1574.001,DLL,http[:]//89.23.96[.]203/333/ambapdf.ico.DLL,7,True,True
+T1546.010,AppInit DLLs,http[:]//89.23.96[.]203/333/CRYPTBASE.DLL,7,True,True
+T1546.009,AppCert DLLs,http[:]//89.23.96[.]203/333/CRYPTBASE.DLL,7,True,True
+T1218.010,Regsvr32,http[:]//89.23.96[.]203/333/CRYPTBASE.DLL,7,True,True

@@ -1,0 +1,36 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1650,Acquire Access,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1592.003,Firmware,"Install updates for operating systems, software, and firmware as soon as they are released.",1,True,True
+T1218.005,Mshta,"Update November 8, 2024: Recent techniques include email bombing—a tactic used to send a large volume of spam emails—to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.",1,True,True
+T1590,Gather Victim Network Information,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1587.001,Malware,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1558.003,Kerberoasting,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1583.004,Server,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1608.001,Upload Malware,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1592,Gather Victim Host Information,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1650,Acquire Access,Black Basta affiliates primarily use spearphishing to obtain initial access.,2,True,True
+T1505.002,Transport Agent,"During this process, the actors requested the victim users download a tool for remote access, such as AnyDesk or Microsoft’s Quick Assist",2,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,"Cybersecurity researchers have observed affiliates conducting reconnaissance using utilities with innocuous file names such as Intel or Dell, left in the root drive C:",2,True,True
+T1114.003,Email Forwarding Rule,"In May 2024, Black Basta affiliates launched a social engineering campaign in which targeted users were sent a large volume of spam email, often from legitimate sources like website registrations, email subscriptions, and other marketing content.",2,True,True
+T1583.004,Server,Black Basta affiliates use tools such as SoftPerfect network scanner (netscan.exe) to conduct network scanning.,2,True,True
+T1608.002,Upload Tool,"During this process, the actors requested the victim users download a tool for remote access, such as AnyDesk or Microsoft’s Quick Assist",2,True,True
+T1589.002,Email Addresses,"In May 2024, Black Basta affiliates launched a social engineering campaign in which targeted users were sent a large volume of spam email, often from legitimate sources like website registrations, email subscriptions, and other marketing content.",2,True,True
+T1592.002,Software,"During this process, the actors requested the victim users download a tool for remote access, such as AnyDesk or Microsoft’s Quick Assist",2,True,True
+T1558.003,Kerberoasting,"Starting in February 2024, Black Basta affiliates began exploiting ConnectWise vulnerability CVE-2024-1709 [CWE-288]",2,True,False
+T1558.004,AS-REP Roasting,"Starting in February 2024, Black Basta affiliates began exploiting ConnectWise vulnerability CVE-2024-1709 [CWE-288]",2,True,False
+T1583.004,Server,Black Basta affiliates use tools such as SoftPerfect network scanner (netscan.exe) to conduct network scanning.,2,True,True
+T1078,Valid Accounts,Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.,3,True,True
+T1068,Exploitation for Privilege Escalation,"Black Basta affiliates have also exploited ZeroLogon (CVE-2020-1472 [CWE- 330]), NoPac (CVE-2021-42278 [CWE-20] and CVE-2021-42287 [CWE-269]), and PrintNightmare (CVE- 2021-34527 [CWE-269]) vulnerabilities for local and Windows Active Domain privilege escalation",3,True,True
+T1003,OS Credential Dumping,Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.,3,True,True
+T1212,Exploitation for Credential Access,"Black Basta affiliates have also exploited ZeroLogon (CVE-2020-1472 [CWE- 330]), NoPac (CVE-2021-42278 [CWE-20] and CVE-2021-42287 [CWE-269]), and PrintNightmare (CVE- 2021-34527 [CWE-269]) vulnerabilities for local and Windows Active Domain privilege escalation",3,True,True
+T1552,Unsecured Credentials,Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.,3,True,True
+T1218.005,Mshta,"Prior to exfiltration, cybersecurity researchers have observed Black Basta affiliates using PowerShell to disable antivirus products, and in some instances, deploying a tool called Backstab, designed to disable endpoint detection and response (EDR) tooling",3,True,True
+T1110.002,Password Cracking,Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.,3,True,True
+T1548,Abuse Elevation Control Mechanism,"Black Basta affiliates have also exploited ZeroLogon (CVE-2020-1472 [CWE- 330]), NoPac (CVE-2021-42278 [CWE-20] and CVE-2021-42287 [CWE-269]), and PrintNightmare (CVE- 2021-34527 [CWE-269]) vulnerabilities for local and Windows Active Domain privilege escalation",3,True,True
+T1650,Acquire Access,"Black Basta affiliates use tools such as BITSAdmin and PsExec, along with Remote Desktop Protocol (RDP), for lateral movement",3,True,True
+T1556.001,Domain Controller Authentication,"Black Basta affiliates have also exploited ZeroLogon (CVE-2020-1472 [CWE- 330]), NoPac (CVE-2021-42278 [CWE-20] and CVE-2021-42287 [CWE-269]), and PrintNightmare (CVE- 2021-34527 [CWE-269]) vulnerabilities for local and Windows Active Domain privilege escalation",3,True,True
+T1197,BITS Jobs,utility that manages downloads/uploads between a client and server by using the Background Intelligent Transfer Service (BITS) to perform asynchronous file transfers.,4,True,True
+T1071.002,File Transfer Protocols,"WinSCP Windows Secure Copy is a free and open source SSH File Transfer Protocol, File Transfer Protocol, WebDAV, Amazon S3, and secure copy protocol client.",4,True,True
+T1570,Lateral Tool Transfer,Black Basta affiliates have used it to assist with lateral movement and file execution.,4,True,True
+T1105,Ingress Tool Transfer,Black Basta affiliates have used it to transfer data from a compromised network to actor-controlled accounts.,4,True,True
+T1219.002,Remote Desktop Software,"Splashtop Remote desktop software that allows remote access to devices for support, access, and collaboration.",4,True,True

@@ -1,0 +1,55 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1593,Search Open Websites/Domains,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,False
+T1596,Search Open Technical Databases,Note: This joint Cybersecurity Advisory is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1592.002,Software,"Patch known vulnerabilities by applying timely security updates to operating systems, software, and firmware within a risk-informed timeframe [CPG 2.F].",0,True,True
+T1592.003,Firmware,"Patch known vulnerabilities by applying timely security updates to operating systems, software, and firmware within a risk-informed timeframe [CPG 2.F].",0,True,True
+T1590.006,Network Security Appliances,Segment networks to restrict lateral movement from initial infected devices and other devices in the same organization [CPG 2.F].,0,True,True
+T1650,Acquire Access,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",0,True,True
+T1025,Data from Removable Media,Maintain regular system backups stored separately from the source systems which cannot be altered or encrypted by potentially compromised network devices [CPG 2.R].,0,True,True
+T1587.001,Malware,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",0,True,True
+T1650,Acquire Access,The FBI has observed Ghost actors obtaining initial access to networks by exploiting public facing applications that are associated with multiple CVEs.,1,True,False
+T1587.001,Malware,"Samples of ransomware files Ghost used during attacks are: Cring.exe, Ghost.exe, ElysiumO.exe, and Locker.exe.",1,True,True
+T1587.004,Exploits,"Their methodology includes leveraging vulnerabilities in Fortinet FortiOS appliances (CVE-2018-13379), servers running",1,True,True
+T1592.004,Client Configurations,"The FBI, CISA, and MS-ISAC encourage organizations to implement the recommendations in the Mitigations section of this advisory to reduce the likelihood and impact of Ghost ransomware incidents.",1,True,True
+T1218.007,Msiexec,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1218.005,Mshta,Execution Ghost actors have been observed uploading a web shell to a compromised server and leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,True,True
+T1556.001,Domain Controller Authentication,Ghost actors use the built in Cobalt Strike function “hashdump” or Mimikatz to collect passwords and/or password hashes to aid them with unauthorized logins and privilege escalation or to pivot to other victim devices.,2,True,True
+T1216,System Script Proxy Execution,Execution Ghost actors have been observed uploading a web shell to a compromised server and leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,True,True
+T1218.013,Mavinject,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1102.001,Dead Drop Resolver,Execution Ghost actors have been observed uploading a web shell to a compromised server and leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,True,True
+T1218.003,CMSTP,Execution Ghost actors have been observed uploading a web shell to a compromised server and leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,True,True
+T1218.008,Odbcconf,Execution Ghost actors have been observed uploading a web shell to a compromised server and leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,True,True
+T1531,Account Access Removal,Ghost actors sporadically create new local and domain accounts and change passwords for existing accounts.,2,True,False
+T1584.004,Server,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1218.013,Mavinject,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1218.007,Msiexec,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1039,Data from Network Shared Drive,open-source tools such as “SharpShares” for network share discovery,3,True,True
+T1027.010,Command Obfuscation,The associated encoded string is a base 64 PowerShell command that always begins with: powershell -nop -w hidden -encodedcommand JABzAD0ATgBlAHcALQBPAGIAagBlAGMAdAAgAEkATwAuAE0AZQBtAG8AcgB5AFMAdAByAGUAYQBtACgALA BbAEMAbwBuAHYAZQByAHQAXQA6ADoARgByAG8AbQBCAGEAcwBlADYANABTAHQAcgBpAG4AZwAoACIA…,3,True,True
+T1001.001,Junk Data,The associated encoded string is a base 64 PowerShell command that always begins with: powershell -nop -w hidden -encodedcommand JABzAD0ATgBlAHcALQBPAGIAagBlAGMAdAAgAEkATwAuAE0AZQBtAG8AcgB5AFMAdAByAGUAYQBtACgALA BbAEMAbwBuAHYAZQByAHQAXQA6ADoARgByAG8AbQBCAGEAcwBlADYANABTAHQAcgBpAG4AZwAoACIA…,3,True,True
+T1567.003,Exfiltration to Text Storage Sites,Victims and other trusted third parties have reported limited uses of Mega.nz and installed web shells for similar limited data exfiltration.,3,True,True
+T1001,Data Obfuscation,The associated encoded string is a base 64 PowerShell command that always begins with: powershell -nop -w hidden -encodedcommand JABzAD0ATgBlAHcALQBPAGIAagBlAGMAdAAgAEkATwAuAE0AZQBtAG8AcgB5AFMAdAByAGUAYQBtACgALA BbAEMAbwBuAHYAZQByAHQAXQA6ADoARgByAG8AbQBCAGEAcwBlADYANABTAHQAcgBpAG4AZwAoACIA…,3,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,3,True,True
+T1102.001,Dead Drop Resolver,"Command and Control Ghost actors rely heavily on Cobalt Strike Beacon malware and Cobalt Strike Team Servers for command and control (C2) operations, which function using hypertext transfer protocol (HTTP) and hypertext transfer protocol secure (HTTPS) .",3,True,True
+T1587.004,Exploits,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,3,True,True
+T1218.008,Odbcconf,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,3,True,True
+T1614.001,System Language Discovery,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,3,True,True
+T1584.004,Server,server’s IP address,4,True,True
+T1586.002,Email Accounts,legitimate email services that include traffic encryption features,4,True,True
+T1589.002,Email Addresses,Ghost ransom email addresses,4,True,True
+T1608.001,Upload Malware,Cobalt Strike is penetration testing software. Ghost actors use an unauthorized version of Cobalt Strike.,4,True,True
+T1659,Content Injection,http://xxx.xxx.xxx.xxx:80/Google.com where xxx.xxx.xxx.xxx represents the C2 server’s IP address,4,True,True
+T1684.002,Email Spoofing,legitimate email services that include traffic encryption features,4,True,True
+T1595.001,Scanning IP Blocks,proper network segmentation prevents lateral moment to other devices,4,True,True
+T1087.002,Domain Account,Ghost actors use this primarily for host discovery.,5,True,True
+T1556.001,Domain Controller Authentication,SharpZeroLogon.exe SharpZeroLogon.exe attempts to exploit CVE-2020-1472 and is run against a target Domain Controller.,5,True,True
+T1087,Account Discovery,"SpnDump.exe SpnDump.exe is used to list service principal name identifiers, which Ghost actors use for service and hostname enumeration.",5,True,True
+T1087,Account Discovery,"NBT.exe A compiled version of SharpNBTScan, a NetBIOS scanner. Ghost actors use this tool for hostname and IP address enumeration.",5,True,True
+T1087,Account Discovery,BadPotato.exe BadPotato.exe is an exploitation tool used for privilege escalation.,5,True,True
+T1087,Account Discovery,God.exe God.exe is a compiled version of GodPotato and is used for privilege escalation.,5,True,True
+T1087,Account Discovery,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",5,True,True
+T1087,Account Discovery,Web Shell A backdoor installed on a web server that allows for the execution of commands and facilitates persistent access.,5,True,True
+T1087,Account Discovery,HFS (HTTP File Server) A portable web server program that Ghost actors use to host files for remote access and exfiltration.,5,True,True
+T1087,Account Discovery,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",5,True,True
+T1087,Account Discovery,Web Shell A backdoor installed on a web server that allows for the execution of commands and facilitates persistent access.,5,True,True
+T1087,Account Discovery,HFS (HTTP File Server) A portable web server program that Ghost actors use to host files for remote access and exfiltration.,5,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,For example: EFE31926F41889DBF6588F27A2EC3A2D7DEF7D2E9E0A1DEFD39B976A49C11F0E19E03998DBDA and E83CD54EAAB0F31040D855E1ED993E2AC92652FF8E8742D3901580339D135C6EBCD71002885B.,6,True,True
