@@ -1,0 +1,87 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1593,Search Open Websites/Domains,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1590,Gather Victim Network Information,"Rhysida has predominately been deployed against the education, healthcare, manufacturing, information technology, and government sectors since May 2023.",0,True,True
+T1592.001,Hardware,"Rhysida has predominately been deployed against the education, healthcare, manufacturing, information technology, and government sectors since May 2023.",0,True,True
+T1592.003,Firmware,"Rhysida has predominately been deployed against the education, healthcare, manufacturing, information technology, and government sectors since May 2023.",0,True,True
+T1597.001,Threat Intel Vendors,"The Federal Bureau of Investigation (FBI), Cybersecurity and Infrastructure Security Agency (CISA), and the Multi-State Information Sharing and Analysis Center (MS-ISAC) are releasing this joint advisory to disseminate known Rhysida ransomware IOCs and TTPs identified through investigations as",0,True,False
+T1597.002,Purchase Technical Data,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1590.006,Network Security Appliances,"The Federal Bureau of Investigation (FBI), Cybersecurity and Infrastructure Security Agency (CISA), and the Multi-State Information Sharing and Analysis Center (MS-ISAC) are releasing this joint advisory to disseminate known Rhysida ransomware IOCs and TTPs identified through investigations as",0,True,False
+T1590.003,Network Trust Dependencies,"Rhysida has predominately been deployed against the education, healthcare, manufacturing, information technology, and government sectors since May 2023.",0,True,True
+T1594,Search Victim-Owned Websites,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1596.003,Digital Certificates,"The Federal Bureau of Investigation (FBI), Cybersecurity and Infrastructure Security Agency (CISA), and the Multi-State Information Sharing and Analysis Center (MS-ISAC) are releasing this joint advisory to disseminate known Rhysida ransomware IOCs and TTPs identified through investigations as",0,True,False
+T1596.002,WHOIS,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1027.003,Steganography,"The Federal Bureau of Investigation (FBI), Cybersecurity and Infrastructure Security Agency (CISA), and the Multi-State Information Sharing and Analysis Center (MS-ISAC) are releasing this joint advisory to disseminate known Rhysida ransomware IOCs and TTPs identified through investigations as",0,True,False
+T1659,Content Injection,"In one instance of using compromised credentials, actors leveraged net commands within PowerShell to identify logged-in users and perform reconnaissance on network accounts within the victim environment.",2,True,True
+T1590.001,Gather Victim Network Information,"Ipconfig, whoami, nltest, and several net commands have been used to enumerate victim environments and gather information about domains.",2,True,False
+T1057,Process Discovery,"Ipconfig, whoami, nltest, and several net commands have been used to enumerate victim environments and gather information about domains.",2,True,False
+T1592.002,Software,"Ipconfig, whoami, nltest, and several net commands have been used to enumerate victim environments and gather information about domains.",2,True,False
+T1590.003,Network Trust Dependencies,"Rhysida actors have commonly been observed authenticating to internal VPN access points with compromised valid credentials, notably due to organizations lacking MFA enabled by default.",2,True,False
+T1592.004,Client Configurations,"Rhysida actors have commonly been observed authenticating to internal VPN access points with compromised valid credentials, notably due to organizations lacking MFA enabled by default.",2,True,False
+T1587.001,Malware,Rhysida actors have also used Gootloader malware at times for initial access.,2,True,False
+T1608.001,Upload Malware,Rhysida actors have also used Gootloader malware at times for initial access.,2,True,False
+T1189,Drive-by Compromise,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist within a network.,2,True,True
+T1590.006,Network Security Appliances,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist within a network.,2,True,True
+T1584.008,Network Devices,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist within a network.,2,True,True
+T1592.003,Firmware,"Analysis of the master file table (MFT)[3] identified the victim system generated the ntuser.dat registry hive,",2,True,True
+T1059.001,PowerShell,PowerShell ISE provides a graphical interface for editing and testing PowerShell scripts.,3,True,True
+T1218.007,Msiexec,None,3,True,False
+T1218.003,CMSTP,None,3,True,False
+T1218.012,Verclsid,None,3,True,False
+T1218.005,Mshta,None,3,True,False
+T1218.008,Odbcconf,None,3,True,False
+T1216,System Script Proxy Execution,Rhysida actors have been observed launching Windows PowerShell Integrated Scripting Environment (ISE) prior to executing a malicious script (1.ps1 from a folder in %AppData%\,3,True,True
+T1078,Valid Accounts,None,3,True,False
+T1189,Drive-by Compromise,None,3,True,False
+T1588.002,Tool,None,3,True,False
+T1025,Data from Removable Media,None,3,True,False
+T1518.002,Backup Software Discovery,None,3,True,False
+T1003.003,NTDS,Rhysida actors used this tool to extract and dump the NTDS.dit database from the domain controller containing hashes for all Active Directory (AD) users.,4,True,True
+T1005,Data from Local System,"Rhysida actors used this tool to clear a significant number of Windows event logs, including system, application, and security logs.",4,True,False
+T1025,Data from Removable Media,None,4,True,False
+T1039,Data from Network Shared Drive,None,4,True,False
+T1070.004,File Deletion,"Rhysida actors used this tool to clear a significant number of Windows event logs, including system, application, and security logs.",4,True,False
+T1074.002,Remote Data Staging,None,4,True,False
+T1078,Valid Accounts,None,4,True,False
+T1119,Automated Collection,None,4,True,False
+T1216,System Script Proxy Execution,None,4,True,False
+T1218,System Binary Proxy Execution,None,4,True,False
+T1218.007,Msiexec,None,4,True,False
+T1218.010,Regsvr32,None,4,True,False
+T1005,Data from Local System,The cryptographic ransomware application first injects the PE into running processes on the compromised system.,5,True,False
+T1027,Obfuscated Files or Information,"Registry modification commands are not obfuscated, displayed as plain-text strings and executed via cmd.exe.",5,True,True
+T1036.005,Match Legitimate Resource Name or Location,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",5,True,True
+T1039,Data from Network Shared Drive,"A batch script that copies conhost.exe (the encryption binary) on an imported list of host names within the C:\
+Windows\Temp directory of each system.",5,True,False
+T1059.008,Network Device CLI,"A batch script that copies conhost.exe (the encryption binary) on an imported list of host names within the C:\
+Windows\Temp directory of each system.",5,True,False
+T1074.002,Remote Data Staging,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",5,True,True
+T1119,Automated Collection,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",5,True,False
+T1218.007,Msiexec,"Registry modification commands are not obfuscated, displayed as plain-text strings and executed via cmd.exe.",5,True,True
+T1218.012,Verclsid,"Registry modification commands are not obfuscated, displayed as plain-text strings and executed via cmd.exe.",5,True,True
+T1218.005,Mshta,"Registry modification commands are not obfuscated, displayed as plain-text strings and executed via cmd.exe.",5,True,True
+T1218.008,Odbcconf,"Registry modification commands are not obfuscated, displayed as plain-text strings and executed via cmd.exe.",5,True,True
+T1218,System Binary Proxy Execution,"Registry modification commands are not obfuscated, displayed as plain-text strings and executed via cmd.exe.",5,True,True
+T1659,Content Injection,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1114.003,Email Forwarding Rule,The email addresses listed in Table 4 are associated with Rhysida actors’ operations.,6,True,True
+T1586.002,Email Accounts,"Rhysida actors have been observed creating Onion Mail email accounts for services or victim communication, commonly in the format: [First Name][Last Name]@onionmail[.]org.",6,True,True
+T1027.009,Embedded Payloads,"The contents of the ransom note are embedded as plain-text in the ransom binary, offering network defenders an opportunity to deploy string-based detection for alerting on evidence of the ransom note.",6,True,True
+T1590.003,Network Trust Dependencies,Rhysida actors have been observed using the following URLs and URIs listed in Table 5 to support their operations.,6,True,True
+T1592.002,Software,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1592.001,Hardware,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1596.002,WHOIS,"Update April 30, 2025: Many indicators provided in this advisory’s initial publication are now removed because they are outdated.",6,True,True
+T1567.003,Exfiltration to Text Storage Sites,sensitive exfiltrated data unless the ransom is paid.,6,True,True
+T1657,Financial Theft,sensitive exfiltrated data unless the ransom is paid.,6,True,True
+T1587.001,Malware,"The contents of the ransom note are embedded as plain-text in the ransom binary, offering network defenders an opportunity to deploy string-based detection for alerting on evidence of the ransom note.",6,True,True
+T1588.001,Malware,"The contents of the ransom note are embedded as plain-text in the ransom binary, offering network defenders an opportunity to deploy string-based detection for alerting on evidence of the ransom note.",6,True,True
+T1218.008,Odbcconf,StorageExplorer-windows-x64.exe,7,True,False
+T1546.013,PowerShell Profile,1.ps1,7,True,True
+T1218.010,Regsvr32,main.dll,7,True,True
+T1218.007,Msiexec,Merchandise Planning,7,True,True
+T1036.009,Break Process Trees,pskill64.exe,7,True,True
+T1036.009,Break Process Trees,pskill.exe,7,True,True
+T1036.003,Rename Legitimate Utilities,Advanced IP Scanner,7,True,True
+T1036.003,Rename Legitimate Utilities,Advanced Port Scanner,7,True,True
+T1036.003,Rename Legitimate Utilities,Advanced_IP_Scanne r.exe,7,True,True
+T1036.003,Rename Legitimate Utilities,Advanced_IP_Scanne r_2.5.3850.exe,7,True,True
+T1037.004,RC Scripts,Sock5.sh,7,True,True
+T1218.009,Regsvcs/Regasm,main.dll,7,True,True

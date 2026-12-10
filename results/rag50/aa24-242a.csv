@@ -1,0 +1,85 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1593,Search Open Websites/Domains,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1596.002,WHOIS,"The Federal Bureau of Investigation (FBI), the Cybersecurity and Infrastructure Security Agency (CISA), the Multi-State Information Sharing and Analysis Center (MS-ISAC), and the Department of Health and Human Services (HHS) (hereafter referred to as the authoring organizations) are releasing this",0,True,True
+T1597.001,Threat Intel Vendors,"The Federal Bureau of Investigation (FBI), the Cybersecurity and Infrastructure Security Agency (CISA), the Multi-State Information Sharing and Analysis Center (MS-ISAC), and the Department of Health and Human Services (HHS) (hereafter referred to as the authoring organizations) are releasing this",0,True,True
+T1590.006,Network Security Appliances,"The Federal Bureau of Investigation (FBI), the Cybersecurity and Infrastructure Security Agency (CISA), the Multi-State Information Sharing and Analysis Center (MS-ISAC), and the Department of Health and Human Services (HHS) (hereafter referred to as the authoring organizations) are releasing this",0,True,True
+T1590.003,Network Trust Dependencies,"The Federal Bureau of Investigation (FBI), the Cybersecurity and Infrastructure Security Agency (CISA), the Multi-State Information Sharing and Analysis Center (MS-ISAC), and the Department of Health and Human Services (HHS) (hereafter referred to as the authoring organizations) are releasing this",0,True,True
+T1592.001,Hardware,RansomHub is a ransomware-as-a-service variant—formerly known as Cyclops and Knight—that has established itself as an efficient and successful service model (recently attracting high-profile affiliates from other prominent variants such as LockBit and ALPHV).,0,True,True
+T1591,Gather Victim Org Information,RansomHub is a ransomware-as-a-service variant—formerly known as Cyclops and Knight—that has established itself as an efficient and successful service model (recently attracting high-profile affiliates from other prominent variants such as LockBit and ALPHV).,0,True,True
+T1591.003,Identify Business Tempo,RansomHub is a ransomware-as-a-service variant—formerly known as Cyclops and Knight—that has established itself as an efficient and successful service model (recently attracting high-profile affiliates from other prominent variants such as LockBit and ALPHV).,0,True,True
+T1592.003,Firmware,RansomHub is a ransomware-as-a-service variant—formerly known as Cyclops and Knight—that has established itself as an efficient and successful service model (recently attracting high-profile affiliates from other prominent variants such as LockBit and ALPHV).,0,True,True
+T1592.002,Software,RansomHub is a ransomware-as-a-service variant—formerly known as Cyclops and Knight—that has established itself as an efficient and successful service model (recently attracting high-profile affiliates from other prominent variants such as LockBit and ALPHV).,0,True,True
+T1597.002,Purchase Technical Data,RansomHub is a ransomware-as-a-service variant—formerly known as Cyclops and Knight—that has established itself as an efficient and successful service model (recently attracting high-profile affiliates from other prominent variants such as LockBit and ALPHV).,0,True,True
+T1596.005,Scan Databases,RansomHub is a ransomware-as-a-service variant—formerly known as Cyclops and Knight—that has established itself as an efficient and successful service model (recently attracting high-profile affiliates from other prominent variants such as LockBit and ALPHV).,0,True,True
+T1486,Data Encrypted for Impact,The affiliates leverage a double-extortion model by encrypting systems and exfiltrating data to extort victims.,1,True,True
+T1650,Acquire Access,The affiliates leverage a double-extortion model by encrypting systems and exfiltrating data to extort victims.,1,True,True
+T1588.001,Malware,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1587.001,Malware,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1588.002,Tool,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1496,Resource Hijacking,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1608.001,Upload Malware,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1204.002,Malicious File,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1068,Exploitation for Privilege Escalation,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1558.004,AS-REP Roasting,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1140,Deobfuscate/Decode Files or Information,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1027,Obfuscated Files or Information,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",1,True,True
+T1190,Exploit Public-Facing Application,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails, exploitation of known vulnerabilities, and password spraying.",2,True,False
+T1212,Exploitation for Credential Access,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails, exploitation of known vulnerabilities, and password spraying.",2,True,False
+T1595.002,Vulnerability Scanning,Exploits based on the following CVEs have been observed:,2,True,True
+T1499.004,Application or System Exploitation,A vulnerability exists within Citrix ADC that allows an unauthenticated attacker to trigger a stack buffer overflow of the NSPPE (NetScaler Packet Processing Engine) process by making a specially crafted HTTP GET request.,2,True,True
+T1587.001,Malware,Proof-of-concept exploits are obtained from sources such as ExploitDB and GitHub.,2,True,False
+T1592.004,Client Configurations,"Upgrading both brokers and clients to version 5.15.16, 5.16.7, 5.17.6, or 5.18.3 fixes this issue.",2,True,True
+T1596,Search Open Technical Databases,Exploits based on the following CVEs have been observed:,2,True,True
+T1070.007,Clear Network Connection History and Configurations,"Upgrading both brokers and clients to version 5.15.16, 5.16.7, 5.17.6, or 5.18.3 fixes this issue.",2,True,True
+T1557.002,ARP Cache Poisoning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails, exploitation of known vulnerabilities, and password spraying.",2,True,False
+T1057,Process Discovery,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails, exploitation of known vulnerabilities, and password spraying.",2,True,False
+T1078,Valid Accounts,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails, exploitation of known vulnerabilities, and password spraying.",2,True,False
+T1203,Exploitation for Client Execution,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails, exploitation of known vulnerabilities, and password spraying.",2,True,False
+T1052.001,Exfiltration over USB,"Data exfiltration has been observed through the usage of tools such as PuTTY, Amazon AWS S3 buckets/tools, HTTP POST requests, WinSCP, Rclone, Cobalt Strike, Metasploit, and other methods.",4,True,False
+T1025,Data from Removable Media,"Data exfiltration has been observed through the usage of tools such as PuTTY, Amazon AWS S3 buckets/tools, HTTP POST requests, WinSCP, Rclone, Cobalt Strike, Metasploit, and other methods.",4,True,False
+T1078,Valid Accounts,"Following initial access, RansomHub affiliates created user accounts for persistence, reenabled disabled accounts,",4,True,False
+T1005,Data from Local System,"The ransomware binary will attempt to encrypt any files that the user has access to, including user files and networked shares.",4,True,True
+T1548,Abuse Elevation Control Mechanism,RansomHub-specific tools were deployed to disable endpoint detection and response (EDR) tooling.,4,True,False
+T1210,Exploitation of Remote Services,"Affiliates then moved laterally inside the network through methods including Remote Desktop Protocol (RDP), PsExec, Anydesk, Connectwise, N-Able, Cobalt Strike, Metasploit, or other widely used command-and-control (C2) methods.",4,True,False
+T1003,OS Credential Dumping,used Mimikatz [S0002] on Windows systems to gather credentials and escalate privileges to SYSTEM.,4,True,False
+T1546.008,Accessibility Features,"The ransomware binary will attempt to stop the following processes:  ""vmms.exe""  ""msaccess.exe""  ""mspub.exe""  ""svchost.exe""  ""vmcompute.exe""  ""notepad.exe""  ""ocautoupds.exe""  ""ocomm.exe""  ""ocssd.exe""  ""oracle.exe""  ""onenote.exe""  ""outlook.exe""  ""powerpnt.exe""  ""explorer.exe""  ""sql.exe",4,True,False
+T1030,Data Transfer Size Limits,"The ransomware binary will attempt to encrypt any files that the user has access to, including user files and networked shares.",4,True,True
+T1496.001,Compute Hijacking,"The ransomware binary will attempt to encrypt any files that the user has access to, including user files and networked shares.",4,True,True
+T1496,Resource Hijacking,"The ransomware binary will attempt to encrypt any files that the user has access to, including user files and networked shares.",4,True,True
+T1020,Automated Exfiltration,"Data exfiltration has been observed through the usage of tools such as PuTTY, Amazon AWS S3 buckets/tools, HTTP POST requests, WinSCP, Rclone, Cobalt Strike, Metasploit, and other methods.",4,True,False
+T1027.013,Encrypted/Encoded File,This data contains a value which is likely part of an encryption/decryption key.,5,True,True
+T1027.013,Encrypted/Encoded File,The structure of the appended 0x3A bytes is listed below with images from three different encrypted files.,5,True,True
+T1027.013,Encrypted/Encoded File,The next 32 bytes are the public encryption key for the file.,5,True,True
+T1027.013,Encrypted/Encoded File,The last four bytes are always seen to be the sequence 0x00ABCDEF.,5,True,True
+T1036.008,Masquerade File Type,A random file extension is added to file names,5,True,True
+T1027.001,Binary Padding,The next two bytes were always seen to be 0x0001.,5,True,True
+T1027.015,Compression,"In this example, each encrypted section is 0x100000 bytes long, with 0x100000 bytes between each encrypted block.",5,True,True
+T1027.003,Steganography,The last four bytes are always seen to be the sequence 0x00ABCDEF.,5,True,True
+T1027.009,Embedded Payloads,The next 32 bytes are the public encryption key for the file.,5,True,True
+T1027.004,Compile After Delivery,The ransomware executable does not typically encrypt executable files.,5,True,True
+T1027.018,Invisible Unicode,The last four bytes are always seen to be the sequence 0x00ABCDEF.,5,True,True
+T1030,Data Transfer Size Limits,"In this example, each encrypted section is 0x100000 bytes long, with 0x100000 bytes between each encrypted block.",5,True,True
+T1558.003,Kerberoasting,C:\Users\%USERNAME%\AppData\Local\Programs\Python\Python311\Scripts\kerbrute.exe Kerberoasting,6,True,True
+T1558.004,AS-REP Roasting,None,6,True,False
+T1552,Unsecured Credentials,Mimikatz [S0002] A tool that allows users to view and save authentication credentials such as Kerberos tickets.,6,True,True
+T1552.001,Credentials In Files,Mimikatz [S0002] A tool that allows users to view and save authentication credentials such as Kerberos tickets.,6,True,True
+T1552.004,Private Keys,None,6,True,False
+T1556.001,Domain Controller Authentication,RansomHub affiliates have used it to aid privilege escalation.,6,True,True
+T1556.004,Network Device Authentication,None,6,True,False
+T1557.003,DHCP Spoofing,None,6,True,False
+T1595.001,Scanning IP Blocks,AngryIPScanner Network Scanner,6,True,True
+T1595.002,Vulnerability Scanning,Nmap C:\Program Files (x86)\Nmap\nmap.exe Nmap,6,True,True
+T1595.003,Wordlist Scanning,None,6,True,False
+T1596.005,Scan Databases,None,6,True,False
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/1.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/2.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/3.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/4.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/5.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/6.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/7.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/8.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/9.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/92.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/10.exe,7,True,True
+T1218.011,Rundll32,http[:]//89.23.96[.]203/333/12.exe,7,True,True

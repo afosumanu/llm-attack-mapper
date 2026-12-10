@@ -1,0 +1,112 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1593,Search Open Websites/Domains,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1596.002,WHOIS,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1590.001,Domain Properties,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1597.001,Threat Intel Vendors,"This advisory provides technical details of the activity, as well as tailored detection and mitigation guidance to protect at-risk organizations from Gunra.",0,True,True
+T1590.002,DNS,"Prioritize patching known exploited vulnerabilities in internet-facing systems, including virtual private network (VPN) gateways and remote desktop protocol (RDP)-exposed infrastructure.",0,True,True
+T1590.003,Network Trust Dependencies,"Prioritize patching known exploited vulnerabilities in internet-facing systems, including virtual private network (VPN) gateways and remote desktop protocol (RDP)-exposed infrastructure.",0,True,True
+T1591.001,Determine Physical Locations,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1591.001,Determine Physical Locations,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1592.001,Hardware,"Prioritize patching known exploited vulnerabilities in internet-facing systems, including virtual private network (VPN) gateways and remote desktop protocol (RDP)-exposed infrastructure.",0,True,True
+T1592.002,Software,"Prioritize patching known exploited vulnerabilities in internet-facing systems, including virtual private network (VPN) gateways and remote desktop protocol (RDP)-exposed infrastructure.",0,True,True
+T1592.003,Firmware,"Prioritize patching known exploited vulnerabilities in internet-facing systems, including virtual private network (VPN) gateways and remote desktop protocol (RDP)-exposed infrastructure.",0,True,True
+T1594,Search Victim-Owned Websites,"Prioritize patching known exploited vulnerabilities in internet-facing systems, including virtual private network (VPN) gateways and remote desktop protocol (RDP)-exposed infrastructure.",0,True,True
+T1650,Acquire Access,Initial Access,1,True,True
+T1210,Exploitation of Remote Services,Execution,1,True,True
+T1068,Exploitation for Privilege Escalation,"Persistence, Privilege Escalation, Lateral Movement, and Command and Control",1,True,True
+T1555.002,Securityd Memory,"Persistence, Privilege Escalation, Lateral Movement, and Command and Control",1,True,True
+T1596,Search Open Technical Databases,"Stealth, Defense Impairment, and Discovery",1,True,True
+T1596.002,WHOIS,"Stealth, Defense Impairment, and Discovery",1,True,True
+T1025,Data from Removable Media,Collection and Exfiltration,1,True,True
+T1052,Exfiltration Over Physical Medium,Collection and Exfiltration,1,True,True
+T1484.001,Group Policy Modification,Leveraged Tools,1,True,True
+T1601.001,Patch System Image,Leveraged Tools,1,True,True
+T1592.001,Hardware,Impact,1,True,True
+T1485,Data Destruction,Impact,1,True,True
+T1650.001,Acquire Access,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,False,True
+T1587.001,Malware,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware source code,2,True,False
+T1486,Data Encrypted for Impact,"Gunra actors demand ransom via a customized, Tor-based negotiation portal and threaten to publish exfiltrated data on a dedicated leak site (DLS) if victims do not comply",2,True,True
+T1608.001,Upload Malware,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1588.001,Malware,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware source code,2,True,False
+T1499,Endpoint Denial of Service,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1025,Data from Removable Media,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1189,Drive-by Compromise,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1014,Rootkit,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware source code,2,True,False
+T1070.004,File Deletion,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1123,Audio Capture,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1491.002,External Defacement,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1650.001,Initial Access,The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices,3,False,True
+T1587.004,Exploits,The FBI observed exploits based on the following Common Vulnerabilities and Exposures (CVEs):  CVE-2024-55591 [CWE-288: Authentication Bypass Using an Alternate Path or Channel],3,True,True
+T1558.003,Kerberoasting,Gunra has further commercialized its platform by actively recruiting penetration testers and ethical hackers to serve as initial access brokers,3,True,True
+T1652,Device Driver Discovery,"Gunra actors use a traditional double-extortion model, exfiltrating sensitive victim data prior to encryption",3,True,True
+T1056.001,Keylogging,Victims receive a ransom note in every affected directory guiding them to a Tor-based negotiation portal where they are assigned a Client ID and an initial password,3,True,True
+T1552,Unsecured Credentials,Victims receive a ransom note in every affected directory guiding them to a Tor-based negotiation portal where they are assigned a Client ID and an initial password,3,True,True
+T1057,Process Discovery,"Gunra actors use a traditional double-extortion model, exfiltrating sensitive victim data prior to encryption",3,True,True
+T1592.002,Software,"Gunra ransomware appears to be based on, or significantly influenced by, the Conti ransomware source code leaked in 2022",3,True,False
+T1608.002,Upload Tool,The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices,3,True,True
+T1588.002,Tool,"Gunra actors use a traditional double-extortion model, exfiltrating sensitive victim data prior to encryption",3,True,True
+T1654,Log Enumeration,"Gunra actors use a traditional double-extortion model, exfiltrating sensitive victim data prior to encryption",3,True,True
+T1590,Gather Victim Network Information,"Gunra actors use a traditional double-extortion model, exfiltrating sensitive victim data prior to encryption",3,True,True
+T1212.001,Exploitation for Credential Access,Gunra actors exploit credential-exposure and Secure Shell (SSH) access control vulnerabilities in internet-facing VPN gateways to gain unauthorized remote access.,4,False,True
+T1558.003,Kerberoasting,Gunra actors gained access to an administrator account for a secure socket layer (SSL)-VPN appliance by exploiting default credentials when account lockout controls were not present.,4,True,False
+T1558.005,Ccache Files,Gunra actors accessed the SSL-VPN administrative web console and identified an unused account that had access to both the internet-facing and internal corporate networks.,4,True,True
+T1550.003,Pass the Ticket,"Using stolen session information, Gunra actors gained initial access to the internal virtual desktop infrastructure (VDI) environment and conducted lateral movement via RDP.",4,True,False
+T1556.001,Domain Controller Authentication,"Gunra actors pivoted to multiple critical systems, including the VDI authentication web server, the internal Active Directory (AD) server, and virtual desktops assigned to IT personnel.",4,True,False
+T1556.004,Network Device Authentication,Gunra actors accessed the SSL-VPN administrative web console and identified an unused account that had access to both the internet-facing and internal corporate networks.,4,True,True
+T1553.001,Gatekeeper Bypass,Gunra actors modified the account configuration to bypass the mandatory password change requirement enforced on the account and subsequently leveraged it for malicious activities.,4,True,False
+T1556.009,Conditional Access Policies,Gunra actors accessed the SSL-VPN administrative web console and identified an unused account that had access to both the internet-facing and internal corporate networks.,4,True,True
+T1557.003,DHCP Spoofing,Gunra actors accessed the SSL-VPN administrative web console and identified an unused account that had access to both the internet-facing and internal corporate networks.,4,True,True
+T1210.001,Exploitation of Remote Services,Gunra actors exploited Impacket libraries psexec.py and smbclient.py to move laterally across victim networks using the Server Message Block (SMB) protocol.,4,False,False
+T1553.003,SIP and Trust Provider Hijacking,Gunra actors accessed the SSL-VPN administrative web console and identified an unused account that had access to both the internet-facing and internal corporate networks.,4,True,True
+T1558.004,AS-REP Roasting,Gunra actors accessed the SSL-VPN administrative web console and identified an unused account that had access to both the internet-facing and internal corporate networks.,4,True,True
+T1003.002,Security Account Manager,observed multiple instances of Gunra actors using secretsdump.py (another Impacket library) to conduct OS credential dumping against compromised domain controllers to extract password hashes of user accounts from the NT Directory Services (NTDS) file.,5,True,True
+T1552.001,Credentials In Files,The stolen key enabled the actors to decrypt passwords for enterprise server accounts stored within the database and perform credential dumping of credentials associated with all enterprise servers.,5,True,False
+T1558.003,Kerberoasting,This enabled pass-the-hash or pass-the-ticket attacks for lateral movement into other privileged systems.,5,True,True
+T1212,Exploitation for Credential Access,observed multiple instances of Gunra actors using secretsdump.py (another Impacket library) to conduct OS credential dumping against compromised domain controllers to extract password hashes of user accounts from the NT Directory Services (NTDS) file.,5,True,True
+T1556.001,Domain Controller Authentication,"For one victim, Gunra actors manipulated the network traffic control functionality of an SSL-VPN appliance to collect credentials and session information transmitted by users authenticating to a corporate VDI authentication portal.",5,True,False
+T1557.003,DHCP Spoofing,None,5,True,False
+T1558.004,AS-REP Roasting,None,5,True,False
+T1556.004,Network Device Authentication,None,5,True,False
+T1558,Steal or Forge Kerberos Tickets,This enabled pass-the-hash or pass-the-ticket attacks for lateral movement into other privileged systems.,5,True,True
+T1211,Exploitation for Stealth,None,5,True,False
+T1555.002,Securityd Memory,None,5,True,False
+T1592.003,Firmware,None,5,True,False
+T1083,File and Directory Discovery,"Prior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to identify victim data for targeting.",6,True,False
+T1025,Data from Removable Media,"The FBI observed actors collecting files from victims that included business-critical documents, databases, personally identifiable information (PII), and internal email communications.",6,True,False
+T1005,Data from Local System,The FBI observed Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,6,True,False
+T1027,Obfuscated Files or Information,The actors then generated compressed archives with sensitive data and exfiltrated the archives to the file-sharing service Mega;,6,True,False
+T1560,Archive Collected Data,The actors then generated compressed archives with sensitive data and exfiltrated the archives to the file-sharing service Mega;,6,True,False
+T1518.001,Security Software Discovery,"The actors then leveraged enterprise server credentials stolen from a system access control server to deploy ransomware to encrypt key assets, including database servers and network attached storage (NAS) systems.",6,True,False
+T1552.001,Credentials In Files,"The actors then leveraged enterprise server credentials stolen from a system access control server to deploy ransomware to encrypt key assets, including database servers and network attached storage (NAS) systems.",6,True,False
+T1070.004,File Deletion,"The actors then leveraged enterprise server credentials stolen from a system access control server to deploy ransomware to encrypt key assets, including database servers and network attached storage (NAS) systems.",6,True,False
+T1020,Automated Exfiltration,The FBI observed Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,6,True,False
+T1565.002,Transmitted Data Manipulation,The actors then generated compressed archives with sensitive data and exfiltrated the archives to the file-sharing service Mega;,6,True,False
+T1074,Data Staged,The actors then generated compressed archives with sensitive data and exfiltrated the archives to the file-sharing service Mega;,6,True,False
+T1486,Data Encrypted for Impact,"The actors then leveraged enterprise server credentials stolen from a system access control server to deploy ransomware to encrypt key assets, including database servers and network attached storage (NAS) systems.",6,True,False
+T1486,Data Encrypted for Impact,The binary achieves high speed file encryption of entire file systems by leveraging a multi-threaded architecture that supports parallel encryption of multiple files simultaneously using strong ChaCha20 + RSA-4096 encryption.,7,True,False
+T1027.013,Encrypted/Encoded File,"Upon successful encryption of a file, the binary renames the encrypted file with the file extension .ENCRT.",7,True,True
+T1027.013,Encrypted/Encoded File,Gunra also used the .CRYPT file extension in one documented sample from July 2025.,7,True,True
+T1074,Data Staged,The binary also contains logic to prevent re-encryption of already encrypted files (.ENCRT).,7,True,False
+T1567.002,Exfiltration to Cloud Storage,"This preview typically includes a directory listing of a victim’s exposed OneDrive and SharePoint files, but not the content of the files.",7,True,True
+T1490,Resource Hijacking,"To increase the likelihood of ransom payment and prevent system recovery [T1490], Gunra actors also used Windows Management",7,True,False
+T1490,Resource Hijacking,Gunra actors also used the Windows Management Instrumentation (WMI) to disable system recovery and prevent system recovery.,7,True,False
+T1047,Windows Management Instrumentation,Instrumentation (WMI) to initiate deletion of volume shadow copies prior to encryption,8,True,True
+T1070.007,Clear Network Connection History and Configurations,clear network connection history and configurations,8,True,False
+T1074.002,Remote Data Staging,deleted backup and archived data stored on backup infrastructure,8,True,True
+T1518.001,Security Software Discovery,leveraged tools,8,True,True
+T1588.001,Malware,Gunra ransomware actors,8,True,True
+T1592.002,Software,leveraged tools,8,True,True
+T1608.001,Upload Malware,Gunra ransomware actors,8,True,True
+T1027.009,Embedded Payloads,leveraged tools,8,True,True
+T1140,Deobfuscate/Decode Files or Information,leveraged tools,8,True,True
+T1210,Exploitation of Remote Services,leveraged tools,8,True,True
+T1219,Remote Access Tools,leveraged tools,8,True,True
+T1497.001,System Checks,leveraged tools,8,True,True
+T1552,Unsecured Credentials,Mimikatz Post-exploitation tool that allows users to access and exfiltrate authentication credentials from Windows systems.,9,True,True
+T1056.001,Keylogging,"Impacket Suite of networking utilities, including smbclient, psexec, secretsdump, etc.",9,True,True
+T1558.003,Kerberoasting,"Impacket Suite of networking utilities, including smbclient, psexec, secretsdump, etc.",9,True,True
+T1650,Acquire Access,Table 5 lists malicious accounts created by Gunra actors to gain,9,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,"Impacket Suite of networking utilities, including smbclient, psexec, secretsdump, etc.",9,True,True
+T1098.005,Device Registration,"allow threat actors to exploit scheduled tasks on vulnerable FortiOS firewall devices to create a new, malicious persistent user forticloud-sync with super user privileges and a hard-coded password.",10,True,True
+T1204.002,Malicious File,"allow threat actors to exploit scheduled tasks on vulnerable FortiOS firewall devices to create a new, malicious persistent user forticloud-sync with super user privileges and a hard-coded password.",10,True,True
+T1098,Account Manipulation,"allow threat actors to exploit scheduled tasks on vulnerable FortiOS firewall devices to create a new, malicious persistent user forticloud-sync with super user privileges and a hard-coded password.",10,True,True

@@ -1,0 +1,44 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1590.006,Network Security Appliances,"The Federal Bureau of Investigation (FBI), the Cybersecurity and Infrastructure Security Agency (CISA), and the Department of Health and Human Services (HHS) are releasing this joint CSA to disseminate known IOCs and TTPs associated with the ALPHV Blackcat ransomware as a service (RaaS) identified",0,True,True
+T1590.001,Domain Properties,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1591.001,Determine Physical Locations,"Since mid-December 2023, of the nearly 70 leaked victims, the healthcare sector has been the most commonly victimized.",0,True,True
+T1591.003,Identify Business Tempo,This is likely in response to the ALPHV Blackcat ransomware actors targeting the healthcare sector.,0,True,False
+T1591.004,Identify Roles,This is likely in response to the ALPHV Blackcat ransomware actors targeting the healthcare sector.,0,True,False
+T1592.001,Hardware,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1592.003,Firmware,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1592.004,Client Configurations,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1593,Search Open Websites/Domains,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1594,Search Victim-Owned Websites,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1596.002,WHOIS,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1596.005,Scan Databases,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1650,Acquire Access,ALPHV Blackcat affiliates use advanced social engineering techniques and open source research on a company to gain initial access.,1,True,True
+T1557.003,DHCP Spoofing,Actors pose as company IT and/or helpdesk staff and use phone calls or SMS messages to obtain credentials from employees to access the target network.,1,True,False
+T1558.003,Kerberoasting,Actors pose as company IT and/or helpdesk staff and use phone calls or SMS messages to obtain credentials from employees to access the target network.,1,True,False
+T1650,Acquire Access,"After gaining access to a victim network, ALPHV Blackcat affiliates deploy remote access software",1,True,True
+T1587.001,Malware,"After gaining access to a victim network, ALPHV Blackcat affiliates deploy remote access software",1,True,True
+T1650,Acquire Access,ALPHV Blackcat affiliates use uniform resource locators (URLs) to live-chat with victims to convey demands and initiate processes to restore the victims’ encrypted files.,1,True,True
+T1650,Acquire Access,ALPHV Blackcat affiliates use uniform resource locators (URLs) to live-chat with victims to convey demands and initiate processes to restore the victims’ encrypted files.,1,True,True
+T1558.003,Kerberoasting,"ALPHV Blackcat affiliates create a user account, “aadmin,” and use Kerberos token generation for domain access.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1558.003,Kerberoasting,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1219.001,IDE Tunneling,SimpleHelp Remote Management tool first.exe,3,True,True
+T1218.012,Verclsid,ALPHV Linux Encryptor him,3,True,True
+T1090.001,Internal Proxy,CobaltStrike BEACON ConnectivityDiagnos.exe,3,True,True
+T1218.008,Odbcconf,ALPHV Windows Encryptor 7O3cCX9YcHMV2.exe,3,True,True
+T1218.003,CMSTP,MeshCentral Agent WPEHOSTSVC64.exe,3,True,True
+T1216,System Script Proxy Execution,ScreenConnect & attacker tools installer deployService.exe,3,True,True
+T1219.003,Remote Access Hardware,Tunneler Tool conhost.exe,3,True,True
+T1218.007,Msiexec,Anti Virus Tools Killer ibmModule.dll,3,True,True
+T1218,System Binary Proxy Execution,CobaltStrike BEACON,3,True,True
+T1090,Proxy,Suspected Proxy Tool socks32.exe,3,True,True
+T1018,Remote System Discovery,Domain resources.docusong[.]com,3,True,True
+T1021.004,SSH,Domain instance-qqemas-relay[.]screenconnect[.]com,3,True,True

@@ -1,0 +1,73 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1593,Search Open Websites/Domains,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1597.001,Threat Intel Vendors,"For more information on the Traffic Light Protocol, see Traffic Light Protocol (TLP) Definitions and Usage.",0,True,True
+T1590.006,Network Security Appliances,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity;",0,True,True
+T1592.001,Hardware,type of equipment used for the activity;,0,True,True
+T1592.002,Software,type of activity;,0,True,True
+T1592.003,Firmware,type of equipment used for the activity;,0,True,True
+T1596.002,WHOIS,"For more information on the Traffic Light Protocol, see Traffic Light Protocol (TLP) Definitions and Usage.",0,True,True
+T1596.003,Digital Certificates,"For more information on the Traffic Light Protocol, see Traffic Light Protocol (TLP) Definitions and Usage.",0,True,True
+T1654,Log Enumeration,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity;",0,True,True
+T1659,Content Injection,"For more information on the Traffic Light Protocol, see Traffic Light Protocol (TLP) Definitions and Usage.",0,True,True
+T1025,Data from Removable Media,type of equipment used for the activity;,0,True,True
+T1039,Data from Network Shared Drive,type of equipment used for the activity;,0,True,True
+T1556.006,Multi-Factor Authentication,"Enable multifactor authentication (MFA) for all services to the extent possible, particularly for webmail, VPN, and accounts that access critical systems.",1,True,True
+T1556.006,Multi-Factor Authentication,"Enable multifactor authentication (MFA) for all services to the extent possible, particularly for webmail, VPN, and accounts that access critical systems.",1,True,True
+T1556.001,Domain Controller Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1556.004,Network Device Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1556.004,Network Device Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1556.004,Network Device Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1556.004,Network Device Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1556.004,Network Device Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1556.004,Network Device Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1556.004,Network Device Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1556.004,Network Device Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1556.004,Network Device Authentication,"The Play ransomware group is presumed to be a closed group, designed to “guarantee the secrecy of deals,” according to a statement on the group’s data leak website.",1,True,True
+T1659,Content Injection,"Actors also use tools like GMER, IOBit, and PowerTool to disable anti-virus software and remove log files.",2,True,False
+T1078,Valid Accounts,"The Play ransomware group gains initial access to victim networks through the abuse of valid accounts, likely purchased on the dark web,",2,True,False
+T1218.007,Msiexec,"In some instances, cybersecurity researchers have observed Play ransomware actors using PowerShell scripts to target Microsoft Defender.",2,True,True
+T1218.005,Mshta,"In some instances, cybersecurity researchers have observed Play ransomware actors using PowerShell scripts to target Microsoft Defender.",2,True,True
+T1218.008,Odbcconf,"In some instances, cybersecurity researchers have observed Play ransomware actors using PowerShell scripts to target Microsoft Defender.",2,True,True
+T1010,Application Window Discovery,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",2,True,True
+T1025,Data from Removable Media,Play ransomware actors often split compromised data into segments and use tools,2,True,True
+T1068,Exploitation for Privilege Escalation,"According to open source reporting,3 to further enumerate vulnerabilities, Play ransomware actors use Windows Privilege Escalation Awesome Scripts (WinPEAS) to search for additional privilege escalation paths.",2,True,True
+T1212,Exploitation for Credential Access,"The Play ransomware group gains initial access to victim networks through the abuse of valid accounts, likely purchased on the dark web,",2,True,False
+T1087,Account Discovery,"The Play ransomware group gains initial access to victim networks through the abuse of valid accounts, likely purchased on the dark web,",2,True,False
+T1548.006,TCC Manipulation,"Actors also use tools like GMER, IOBit, and PowerTool to disable anti-virus software and remove log files.",2,True,False
+T1654,Log Enumeration,"Actors also use tools like GMER, IOBit, and PowerTool to disable anti-virus software and remove log files.",2,True,False
+T1560.003,Archive via Custom Method,like WinRAR to compress files into .RAR format for exfiltration,3,True,True
+T1567.002,Exfiltration to Cloud Storage,The actors then use WinSCP to transfer data from a compromised network to actor-controlled accounts,3,True,True
+T1560,Archive Collected Data,The actors then use WinSCP to transfer data from a compromised network to actor-controlled accounts,3,True,True
+T1027.015,Compression,like WinRAR to compress files into .RAR format for exfiltration,3,True,True
+T1027.009,Embedded Payloads,"The ransomware binary supports command line arguments; however, if no command line arguments are passed, the malware powers off all VMs and encrypts files related to VMs using randomly generated per-file keys",3,True,True
+T1020,Automated Exfiltration,The actors then use WinSCP to transfer data from a compromised network to actor-controlled accounts,3,True,True
+T1074,Data Staged,The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/,3,True,False
+T1083,File and Directory Discovery,The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/,3,True,False
+T1039,Data from Network Shared Drive,The actors then use WinSCP to transfer data from a compromised network to actor-controlled accounts,3,True,True
+T1552.001,Credentials In Files,"These calls can be routed to a variety of phone numbers within the organization, including those discovered in open source, such as help desks or customer service representatives",3,True,True
+T1558.003,Kerberoasting,"These calls can be routed to a variety of phone numbers within the organization, including those discovered in open source, such as help desks or customer service representatives",3,True,True
+T1558,Steal or Forge Kerberos Tickets,"These calls can be routed to a variety of phone numbers within the organization, including those discovered in open source, such as help desks or customer service representatives",3,True,True
+T1059.004,Unix Shell,the ESXi variant must be recompiled for each campaign,4,True,True
+T1675,ESXi Administration Command,the ESXi variant must be recompiled for each campaign,4,True,True
+T1059.012,Hypervisor CLI,the ESXi variant must be recompiled for each campaign,4,True,True
+T1505.006,vSphere Installation Bundles,the ESXi variant must be recompiled for each campaign,4,True,True
+T1218.007,Msiexec,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption",4,True,True
+T1218.005,Mshta,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption",4,True,True
+T1218.012,Verclsid,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption",4,True,True
+T1218.010,Regsvr32,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption",4,True,True
+T1059.003,Windows Command Shell,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption",4,True,True
+T1674,Input Injection,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption",4,True,True
+T1673,Virtual Machine Discovery,the ESXi variant must be recompiled for each campaign,4,True,True
+T1584.004,Server,the ESXi variant must be recompiled for each campaign,4,True,True
+T1092,Communication Through Removable Media,Play ransomware actors have used it to transfer data from a compromised network to actor-controlled accounts.,5,True,True
+T1552,Unsecured Credentials,SHA-256 Hash of public ECDSA key,5,True,False
+T1552,Unsecured Credentials,SHA-256 Hash of public ED25519 Key for WinSCP Server,5,True,True
+T1552,Unsecured Credentials,SHA-256 Hash of public ED25519 Key WinSCP Server,5,True,True
+T1554,Compromise Host Software Binary,Usysdiag.exe Associated with HRsword; changes settings of System certificates,5,True,True
+T1554,Compromise Host Software Binary,Hi.exe Associated with ransomware,5,True,True
+T1554,Compromise Host Software Binary,SystemBC Malware EXE,5,True,True
+T1554,Compromise Host Software Binary,SystemBC malware DLL,5,True,True
+T1556.004,Network Device Authentication,SHA-256 Hash of public ED25519 Key for WinSCP Server,5,True,True
+T1556.004,Network Device Authentication,SHA-256 Hash of public ED25519 Key WinSCP Server,5,True,True
+T1556.004,Network Device Authentication,SHA-256 Hash of public ECDSA key,5,True,False
+T1558.003,Kerberoasting,SHA-256 Hash of public ECDSA key,5,True,False

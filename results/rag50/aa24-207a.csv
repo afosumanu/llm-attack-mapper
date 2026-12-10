@@ -1,0 +1,223 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1597.001,Threat Intel Vendors,"The RGB 3rd Bureau includes a DPRK (aka North Korean) state-sponsored cyber group known publicly as Andariel, Onyx Sleet (formerly PLUTONIUM), DarkSeoul, Silent Chollima, and Stonefly/Clasiopa.",0,True,True
+T1597.002,Purchase Technical Data,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1590.006,Network Security Appliances,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1590.003,Network Trust Dependencies,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1590.002,DNS,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1592.001,Hardware,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1592.002,Software,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1592.002,Software,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1598.001,Spearphishing Service,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1598.002,Spearphishing Attachment,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1598.003,Spearphishing Link,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1596.003,Digital Certificates,"The group primarily targets defense, aerospace, nuclear, and engineering entities to obtain sensitive and classified technical information and intellectual property to advance the regime’s military and nuclear programs and ambitions.",0,True,False
+T1213,Data from Information Repositories,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",1,True,True
+T1210,Exploitation of Remote Services,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",1,True,True
+T1587.001,Malware,"The actors deploy and leverage custom malware implants, remote access tools (RATs), and open source tooling for execution, lateral movement, and data exfiltration.",1,True,True
+T1588.001,Malware,"The actors deploy and leverage custom malware implants, remote access tools (RATs), and open source tooling for execution, lateral movement, and data exfiltration.",1,True,True
+T1583.004,Server,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",1,True,True
+T1584.004,Server,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",1,True,True
+T1496.001,Compute Hijacking,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",1,True,True
+T1650,Acquire Access,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",1,True,True
+T1659,Content Injection,"The actors deploy and leverage custom malware implants, remote access tools (RATs), and open source tooling for execution, lateral movement, and data exfiltration.",1,True,True
+T1596.002,WHOIS,"The actors conduct phishing activity using malicious attachments, including Microsoft Windows Shortcut File (LNK) files or HTML Application (HTA) script files inside encrypted or unencrypted zip archives.",1,True,False
+T1212,Exploitation for Credential Access,The actors perform privilege escalation using common credential stealing tools such as Mimikatz.,1,True,False
+T1557.002,ARP Cache Poisoning,"The actors conduct phishing activity using malicious attachments, including Microsoft Windows Shortcut File (LNK) files or HTML Application (HTA) script files inside encrypted or unencrypted zip archives.",1,True,False
+T1219.003,Remote Access Hardware,"The group targets sensitive military information and intellectual property of defense, aerospace, nuclear, engineering organizations.",2,True,False
+T1587.001,Malware,The group has evolved from conducting destructive attacks targeting U.S. and South Korean organizations to conducting specialized cyber espionage and ransomware operations.,2,True,True
+T1568.002,Domain Generation Algorithms,"The group targets sensitive military information and intellectual property of defense, aerospace, nuclear, engineering organizations.",2,True,False
+T1219,Remote Access Tools,The group has evolved from conducting destructive attacks targeting U.S. and South Korean organizations to conducting specialized cyber espionage and ransomware operations.,2,True,True
+T1595.002,Vulnerability Scanning,The actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as vulnerabilities in public-facing web servers,3,True,True
+T1596.002,WHOIS,The actors gather open source information about their victims for use in targeting and research Common Vulnerabilities and Exposures (CVEs) when published to the National Institute of Standards and Technology (NIST) National Vulnerability Database,3,True,True
+T1592.001,Hardware,CVE-2023-28771 and CVE-2023-33010 – Zyxell firmware,3,True,True
+T1592.002,Software,CVE-2023-46604 – Apache ActiveMQ,3,True,True
+T1592.003,Firmware,CVE-2023-28771 and CVE-2023-33010 – Zyxell firmware,3,True,True
+T1592.004,Client Configurations,CVE-2023-25690 – Apache HTTP Server,3,True,True
+T1590.006,Network Security Appliances,CVE-2023-21932 – Oracle Hospitality Opera 5,3,True,True
+T1590.003,Network Trust Dependencies,CVE-2023-0669 – GoAnywhere MFT,3,True,True
+T1596.005,Scan Databases,CVE-2022-47966 – ManageEngine,3,True,True
+T1596.005,Scan Databases,CVE-2022-41352 and CVE-2022-27925 – Zimbra Collaboration Suite,3,True,True
+T1596.005,Scan Databases,"CVE-2022-24665, CVE-2022-24664, and CVE-2022-24663 – PHP Everywhere",3,True,True
+T1596.005,Scan Databases,CVE-2022-22965 – Spring4Shell,3,True,True
+T1219,Remote Access Tools,"The actors leverage custom tools and malware for discovery and execution. Over the last 15 years, the group has developed RATs, including the following, to permit remote access and manipulation of systems and lateral movement.",4,True,True
+T1218.010,Regsvr32,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,4,True,True
+T1218.008,Odbcconf,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,4,True,True
+T1218.013,Mavinject,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,4,True,True
+T1218.012,Verclsid,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,4,True,True
+T1210,Exploitation of Remote Services,"The actors leverage custom tools and malware for discovery and execution. Over the last 15 years, the group has developed RATs, including the following, to permit remote access and manipulation of systems and lateral movement.",4,True,True
+T1546.008,Accessibility Features,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,4,True,True
+T1056.004,Credential API Hooking,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,4,True,True
+T1212,Exploitation for Credential Access,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,4,True,True
+T1505,Server Software Component,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,4,True,True
+T1021.006,Windows Remote Management,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,4,True,True
+T1021,Remote Services,"The actors leverage custom tools and malware for discovery and execution. Over the last 15 years, the group has developed RATs, including the following, to permit remote access and manipulation of systems and lateral movement.",4,True,True
+T1027,Obfuscated Files or Information,The actors routinely pack late-stage tooling in VMProtect and Themida.,6,True,True
+T1003.003,NTDS,"The actors employ a multi-pronged approach to stealing credentials to gain additional access to systems, including the use of publicly available credential theft utilities and dual-use tools such as Mimikatz, Dumpert, and ProcDump, and accessing the Active Directory domain database through targeting",6,True,True
+T1003.002,Security Account Manager,"The actors employ a multi-pronged approach to stealing credentials to gain additional access to systems, including the use of publicly available credential theft utilities and dual-use tools such as Mimikatz, Dumpert, and ProcDump, and accessing the Active Directory domain database through targeting",6,True,True
+T1218.001,Compiled HTML File,"The actors employ a multi-pronged approach to stealing credentials to gain additional access to systems, including the use of publicly available credential theft utilities and dual-use tools such as Mimikatz, Dumpert, and ProcDump, and accessing the Active Directory domain database through targeting",6,True,True
+T1078.002,Domain Accounts,"The actors employ a multi-pronged approach to stealing credentials to gain additional access to systems, including the use of publicly available credential theft utilities and dual-use tools such as Mimikatz, Dumpert, and ProcDump, and accessing the Active Directory domain database through targeting",6,True,True
+T1552.001,Credentials In Files,"The actors employ a multi-pronged approach to stealing credentials to gain additional access to systems, including the use of publicly available credential theft utilities and dual-use tools such as Mimikatz, Dumpert, and ProcDump, and accessing the Active Directory domain database through targeting",6,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,"The actors enumerate directories and files of connected devices using Server Message Block (SMB) protocol, which enables network file sharing and the ability to request services and programs from a network.",6,True,False
+T1036,Masquerading,The actors use customized file system enumeration tooling written in .NET.,6,True,False
+T1218.012,Verclsid,The actors use customized file system enumeration tooling written in .NET.,6,True,False
+T1218.013,Mavinject,The actors use customized file system enumeration tooling written in .NET.,6,True,False
+T1218.008,Odbcconf,The actors use customized file system enumeration tooling written in .NET.,6,True,False
+T1003.006,DCSync,"The actors employ a multi-pronged approach to stealing credentials to gain additional access to systems, including the use of publicly available credential theft utilities and dual-use tools such as Mimikatz, Dumpert, and ProcDump, and accessing the Active Directory domain database through targeting",6,True,True
+T1021.001,Remote Desktop Protocol,have also used Remote Desktop Protocol (RDP) to move laterally,7,True,True
+T1563.002,RDP Hijacking,establishing Remote Desktop Protocol connections,7,True,True
+T1102.002,Bidirectional Communication,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems,7,True,True
+T1041,Exfiltration Over C2 Channel,The actors typically exfiltrate data to web services such as cloud storage or servers not associated with their primary C2,7,True,True
+T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,The actors have also been observed using the utilities PuTTY and WinSCP to exfiltrate data to North Korea-controlled servers via File Transfer Protocol (FTP) and other protocols,7,True,True
+T1102.001,Dead Drop Resolver,The actors have also been observed logging into actor-controlled cloud-based storage service accounts directly from victim networks to exfiltrate data,7,True,False
+T1074.002,Remote Data Staging,The actors have also been identified staging files for exfiltration on victim machines,7,True,True
+T1563,Remote Service Session Hijacking,The actors disguise their malware within HTTP packets to appear as benign network traffic,7,True,True
+T1572,Protocol Tunneling,"They also use tunneling tools such as 3Proxy, PLINK, and Stunnel as well as custom proxy tunneling tools to tunnel traffic over a variety of protocols from inside a network back to a C2 server",7,True,True
+T1090,Proxy,"They also use tunneling tools such as 3Proxy, PLINK, and Stunnel as well as custom proxy tunneling tools to tunnel traffic over a variety of protocols from inside a network back to a C2 server",7,True,True
+T1090.001,Internal Proxy,"They also use tunneling tools such as 3Proxy, PLINK, and Stunnel as well as custom proxy tunneling tools to tunnel traffic over a variety of protocols from inside a network back to a C2 server",7,True,True
+T1020,Automated Exfiltration,"The actors collect the relevant files into RAR archives, sometimes using a version of WinRAR brought into the victim’s environment with other malicious tooling",7,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,The following include a list of user agent strings used by the actors:,8,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,Mozilla/5.0 (X11; Linux x86_64; rv:91.0) Gecko/20100101 Firefox/91.0,8,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:59.0) Gecko/20100101 Firefox/59.0,8,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:48.0) Gecko/20100101 Firefox/48.0,8,True,True
+T1558.003,Kerberoasting,The following include observed SHA-256 hashes:,8,True,True
+T1558.003,Kerberoasting,ed8ec7a8dd089019cfd29143f008fa0951c56a35d73b2e1b274315152d0c0ee6,8,True,True
+T1558.003,Kerberoasting,db6a9934570fa98a93a979e7e0e218e0c9710e5a787b18c6948f2eedd9338984,8,True,True
+T1558.003,Kerberoasting,773760fd71d52457ba53a314f15dddb1a74e8b2f5a90e5e150dea48a21aa76df,8,True,True
+T1558.003,Kerberoasting,05e9fe8e9e693cb073ba82096c291145c953ca3a3f8b3974f9c66d15c1a3a11d,8,True,True
+T1558.003,Kerberoasting,e3027062e602c5d1812c039739e2f93fc78341a67b77692567a4690935123abe,8,True,True
+T1558.003,Kerberoasting,1962ebb7bf8d2b306c6f3b55c3dcd69a755eeff1a17577b7606894b781841c3a,8,True,True
+T1558.003,Kerberoasting,f226086b5959eb96bd30dec0ffcbf0f09186cd11721507f416f1c39901addafb,8,True,True
+T1027.010,Command Obfuscation,strings: $obfuscation1 = { B8 02 00 00 00 48 6B C0 00 B9 CD FF 00 00 66 89 8C 04 60 01 00 00 B8 02 00 00 00 48 6B C0 01 B9 CC FF 00 00 66 89 8C 04 60 01 00 00 B8 02 00 00 00 48 6B C0 02 B9 8D FF 00 00 66 89 8C 04 60 01 00 00 B8 02 00 00 00 48 6B C0 03 B9 9A FF 00 00 66 89 8C 04 60 01 00 00 B8 02 00 ,9,True,True
+T1027.010,Command Obfuscation,strings: $obfuscation2 = { 48 6B C0 02 C6 44 04 20 BA B8 01 00 00 00 48 6B C0 03 C6 44 04 20 9A B8 01 00 00 00 48 6B C0 04 C6 44 04 20 8B B8 01 00 00 00 48 6B C0 05 C6 44 04 20 8A B8 01 00 00,9,True,False
+T1027.010,Command Obfuscation,00 48 6B C0 06 C6 44 04 20 9C B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 00 C6 44 04 20 A8 B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 01 C6 44 04 20 9A B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 02 C6 44 04 20 93 B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 03 C6 44 04 20 96 B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 04 C6 44 04 20 B9 B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 05 C6 44 04 20 9A B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 06 C6 44 04 20 8B B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 07 C6 44 04 20 9E B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 08 C6 44 04 20 9A B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 09 C6 44 04 20 8D B8 01 00 00 00,10,True,True
+T1027.010,Command Obfuscation,48 6B C0 0A C6 44 04 20 BC B8 01 00 00 00,10,True,True
+T1059.003,Windows Command Shell,"C7 45 F7 14 00 41 00 mov [rbp+57h+Src], 410014h",11,True,True
+T1547.004,Winlogon Helper DLL,"C7 45 FB 7A 00 7F 00 mov [rbp+57h+var_5C], 7F007Ah",11,True,True
+T1546.007,Netsh Helper DLL,"C7 45 FF 7B 00 63 00 mov [rbp+57h+var_58], 63007Bh",11,True,True
+T1547.002,Authentication Package,"C7 45 03 7A 00 34 00 mov [rbp+57h+var_54], 34007Ah",11,True,True
+T1546.010,AppInit DLLs,"C7 45 07 51 00 66 00 mov [rbp+57h+var_50], 660051h",11,True,True
+T1547.005,Security Support Provider,"C7 45 0B 66 00 7B 00 mov [rbp+57h+var_4C], 7B0066h",11,True,True
+T1547.001,Registry Run Keys / Startup Folder,"C7 45 0F 66 00 00 00 mov [rbp+57h+var_48], 66h",11,True,True
+T1552.002,Credentials in Registry,"C7 45 FB 7A 00 7F 00 mov [rbp+57h+var_5C], 7F007Ah",11,True,True
+T1027.015,Compression,"B9 8D 10 B7 F8 mov ecx, 0F8B7108Dh",11,True,True
+T1218.009,Regsvcs/Regasm,"B9 8D 10 B7 F8 mov ecx, 0F8B7108Dh",11,True,True
+T1218.010,Regsvr32,"B9 8D 10 B7 F8 mov ecx, 0F8B7108Dh",11,True,True
+T1037.001,Logon Script (Windows),"C7 45 F7 14 00 41 00 mov [rbp+57h+Src], 410014h",11,True,True
+T1059.001,PowerShell,open source version of Lilith,12,True,True
+T1218.007,Msiexec,open source version of Lilith,12,True,True
+T1059.003,Windows Command Shell,Initiate a CMD session first.,12,True,True
+T1204.002,Malicious File,The following are strings that appear to be unique to the Unnamed Trojan based on Lilith,12,True,True
+T1218.013,Mavinject,The following are strings that appear to be unique to the Unnamed Trojan based on Lilith,12,True,True
+T1218.011,Rundll32,The following are strings that appear to be unique to the Unnamed Trojan based on Lilith,12,True,True
+T1218.008,Odbcconf,The following are strings that appear to be unique to the Unnamed Trojan based on Lilith,12,True,True
+T1218.001,Compiled HTML File,The following are strings that appear to be unique to the Unnamed Trojan based on Lilith,12,True,True
+T1218.010,Regsvr32,The following are strings that appear to be unique to the Unnamed Trojan based on Lilith,12,True,True
+T1218.005,Mshta,The following are strings that appear to be unique to the Unnamed Trojan based on Lilith,12,True,True
+T1216.001,PubPrn,The following are strings that appear to be unique to the Unnamed Trojan based on Lilith,12,True,True
+T1216,System Script Proxy Execution,The following are strings that appear to be unique to the Unnamed Trojan based on Lilith,12,True,True
+T1027.001,Binary Padding,uint16(0) == 0x5A4D,13,True,True
+T1027.002,Software Packing,"all of them or for any i in (0 .. pe.number_of_sections) : ( ( pe.sections[i].name == "".themida"" ) )",13,True,True
+T1027.008,Stripped Payloads,uint16(0) == 0x5A4D and all of them,13,True,True
+T1055.002,Portable Executable Injection,uint16(0) == 0x5A4D and all of them,13,True,True
+T1055.015,ListPlanting,uint16(0) == 0x5A4D and all of them,13,True,True
+T1218.007,Msiexec,uint16(0) == 0x5A4D and all of them,13,True,True
+T1218.009,Regsvcs/Regasm,uint16(0) == 0x5A4D and all of them,13,True,True
+T1218.012,Verclsid,uint16(0) == 0x5A4D and all of them,13,True,True
+T1546.007,Netsh Helper DLL,uint16(0) == 0x5A4D and all of them,13,True,True
+T1546.014,Emond,uint16(0) == 0x5A4D and all of them,13,True,True
+T1547.005,Security Support Provider,uint16(0) == 0x5A4D and all of them,13,True,True
+T1552,Unsecured Credentials,uint16(0) == 0x5A4D and all of them,13,True,True
+T1055.008,Ptrace System Calls,488b01 ff10 488b4f08 4c8d4c2430,14,True,True
+T1055.008,Ptrace System Calls,488b01 ff10 488b4e18 488b01,14,True,True
+T1055.008,Ptrace System Calls,488b01 eb03 488bc1 0fb600,14,True,True
+T1055.008,Ptrace System Calls,488b01 8b10 895124 448b4124 4585c0,14,True,True
+T1027.016,Junk Code Insertion,4881eca0000000 33c0 488bd9 488d4c2432,14,True,True
+T1027.016,Junk Code Insertion,4881eca0000000 33c0 488bd9 488d4c2432,14,True,True
+T1027.016,Junk Code Insertion,4881eca0000000 33c0 488bd9 488d4c2432,14,True,True
+T1027.016,Junk Code Insertion,4881eca0000000 33c0 488bd9 488d4c2432,14,True,True
+T1027.016,Junk Code Insertion,4881eca0000000 33c0 488bd9 488d4c2432,14,True,True
+T1027.016,Junk Code Insertion,4881eca0000000 33c0 488bd9 488d4c2432,14,True,True
+T1027.016,Junk Code Insertion,4881eca0000000 33c0 488bd9 488d4c2432,14,True,True
+T1027.016,Junk Code Insertion,4881eca0000000 33c0 488bd9 488d4c2432,14,True,True
+T1027.016,Junk Code Insertion,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1027.002,Software Packing,488bd8 | dec eax,15,True,True
+T1027.014,Polymorphic Code,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1027.004,Compile After Delivery,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1027.008,Stripped Payloads,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1132.001,Standard Encoding,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1132,Data Encoding,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1036.011,Overwrite Process Arguments,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1036.009,Break Process Trees,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1030,Data Transfer Size Limits,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1036.001,Invalid Code Signature,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1030,Data Transfer Size Limits,"488d0da0bd0000 | cmp eax, 0x57",15,True,True
+T1055.008,Ptrace System Calls,"e8???????? | // 488bc8 | lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1055.015,ListPlanting,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.008,Stripped Payloads,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.016,Junk Code Insertion,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.015,Compression,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.001,Binary Padding,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.002,Software Packing,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.008,Stripped Payloads,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.016,Junk Code Insertion,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.015,Compression,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.001,Binary Padding,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.002,Software Packing,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1027.007,Dynamic API Resolution,"mov eax, dword ptr [ebp - 8]",18,True,True
+T1027.009,Embedded Payloads,"mov dword ptr [ebp + 0x14], ecx",18,True,True
+T1027.014,Polymorphic Code,sequence_12 = { 894d14 8b45f8 c1e018 8b4dfc c1e908 0bc1 },18,True,True
+T1027.002,Software Packing,"mov eax, dword ptr [ebp - 8]",18,True,True
+T1027.001,Binary Padding,"mov dword ptr [ebp + 0x14], ecx",18,True,True
+T1027,Obfuscated Files or Information,sequence_12 = { 894d14 8b45f8 c1e018 8b4dfc c1e908 0bc1 },18,True,True
+T1027,Obfuscated Files or Information,sequence_13 = { 0bc1 894518 8b5514 8955f8 },18,True,True
+T1027,Obfuscated Files or Information,sequence_14 = { 8b5514 8955f8 8b4518 8945fc e9???????? 8be5 },18,True,True
+T1218.001,Compiled HTML File,"mov dword ptr [ebp + 0x14], ecx",18,True,True
+T1218.002,Control Panel,"mov dword ptr [ebp + 0x14], ecx",18,True,True
+T1218.005,Mshta,"mov dword ptr [ebp + 0x14], ecx",18,True,True
+T1218.007,Msiexec,"mov dword ptr [ebp + 0x14], ecx",18,True,True
+T1505.003,Web Shell,by adversaries on a victim’s web server to execute arbitrary system commands.,19,True,True
+T1102,Web Service,by adversaries on a victim’s web server to execute arbitrary system commands.,19,True,True
+T1027.009,Embedded Payloads,"Packing Signatures for Themida, VMProtect and a number of other packers are available here; however, the signatures will not identify every file packed using these applications.",19,True,True
+T1027,Obfuscated Files or Information,"Packing Signatures for Themida, VMProtect and a number of other packers are available here; however, the signatures will not identify every file packed using these applications.",19,True,True
+T1210,Exploitation of Remote Services,by adversaries on a victim’s web server to execute arbitrary system commands.,19,True,True
+T1592.003,Firmware,None,19,True,False
+T1592.004,Client Configurations,None,19,True,False
+T1592.002,Software,None,19,True,False
+T1592,Gather Victim Host Information,None,19,True,False
+T1590.006,Network Security Appliances,None,19,True,False
+T1590.002,DNS,None,19,True,False
+T1590,Gather Victim Network Information,None,19,True,False
+T1596.003,Digital Certificates,"Active Directory®, Microsoft®, PowerShell®, and Windows® are registered trademarks of Microsoft Corporation.",20,True,True
+T1596.002,WHOIS,www.nis.go.kr,20,True,True
+T1596,Search Open Technical Databases,https://asec.ahnlab.com/en/56405/,20,True,True
+T1596,Search Open Technical Databases,https://asec.ahnlab.com/en/59073/,20,True,True
+T1596,Search Open Technical Databases,https://asec.ahnlab.com/en/66088/,20,True,True
+T1593,Search Victim-Owned Websites,https://www.fbi.gov/contact-us/fieldoffices,20,True,True
+T1593,Search Victim-Owned Websites,https://www.nis.go.kr,20,True,False
+T1592.002,Software,http://www.boredhackerblog.info/2022/11/openssl-100-fipps-linux-backdoor-notes.html,20,True,False
+T1591.002,Business Relationships,https://rewardsforjustice.net/,20,True,True
+T1590.002,DNS,https://asec.ahnlab.com/en/56405/,20,True,True
+T1590.001,Domain Properties,www.nis.go.kr,20,True,True
+T1590.001,Domain Properties,https://www.fbi.gov/contact-us/fieldoffices,20,True,True
+T1558.003,Kerberoasting,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1558.004,AS-REP Roasting,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1587.001,Malware,Jupiter malware,21,True,False
+T1592.002,Software,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1592.003,Firmware,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1592.004,Client Configurations,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1518,Software Discovery,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1518.001,Security Software Discovery,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1518.002,Backup Software Discovery,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1546.010,AppInit DLLs,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1547.005,Security Support Provider,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False
+T1102.001,Dead Drop Resolver,exploiting the TeamCity CVE-2023-42793 vulnerability,21,True,False

@@ -1,0 +1,72 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1025,Data from Removable Media,"FBI observed actors obtaining initial access via drive-by download from compromised legitimate websites, which is an uncommon method among ransomware groups.",1,True,True
+T1020,Automated Exfiltration,"Interlock actors employ a double extortion model in which actors encrypt systems after exfiltrating data, which increases pressure on victims to pay the ransom to both get their data decrypted and prevent it from being leaked.",1,True,True
+T1056.001,Keylogging,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",1,True,True
+T1070.004,File Deletion,"Interlock actors employ a double extortion model in which actors encrypt systems after exfiltrating data, which increases pressure on victims to pay the ransom to both get their data decrypted and prevent it from being leaked.",1,True,True
+T1082,System Information Discovery,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",1,True,True
+T1110,Brute Force,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",1,True,True
+T1110.002,Password Cracking,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",1,True,True
+T1189,Drive-by Compromise,"FBI observed actors obtaining initial access via drive-by download from compromised legitimate websites, which is an uncommon method among ransomware groups.",1,True,True
+T1201,Password Policy Discovery,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",1,True,True
+T1480.001,Environmental Keying,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",1,True,True
+T1552,Unsecured Credentials,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",1,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",1,True,True
+T1608.001,Upload Malware,Interlock actors obtaining initial access via drive-by download from compromised legitimate websites,2,True,True
+T1189,Drive-by Compromise,Interlock actors obtaining initial access via drive-by download from compromised legitimate websites,2,True,True
+T1027.009,Embedded Payloads,"The CAPTCHA contains instructions for users to open the Windows Run window, paste the clipboard contents, and then execute a malicious Base64-encoded PowerShell process",2,True,True
+T1140,Deobfuscate/Decode Files or Information,"The CAPTCHA contains instructions for users to open the Windows Run window, paste the clipboard contents, and then execute a malicious Base64-encoded PowerShell process",2,True,True
+T1587.001,Malware,The fake Google Chrome browser executable functions as a remote access trojan (RAT) designed to execute a PowerShell script that drops a file into the Windows Startup folder,2,True,True
+T1588.002,Tool,The fake Google Chrome browser executable functions as a remote access trojan (RAT) designed to execute a PowerShell script that drops a file into the Windows Startup folder,2,True,True
+T1608.002,Upload Tool,The fake Google Chrome browser executable functions as a remote access trojan (RAT) designed to execute a PowerShell script that drops a file into the Windows Startup folder,2,True,True
+T1020,Automated Exfiltration,"Interlock actors leverage a double extortion model, in which they both encrypt and exfiltrate victim data",2,True,True
+T1567.003,Exfiltration to Text Storage Sites,"Interlock actors leverage a double extortion model, in which they both encrypt and exfiltrate victim data",2,True,True
+T1573,Encrypted Channel,"Interlock actors leverage a double extortion model, in which they both encrypt and exfiltrate victim data",2,True,True
+T1654,Log Enumeration,"To counter Interlock actors’ threat to VMs, enterprise defenders should implement robust endpoint detection and response (EDR) tooling and capabilities",2,True,True
+T1059.001,PowerShell,FBI also observed instances in which Interlock actors executed a PowerShell command designed to establish persistence via a Windows Registry key modification.,3,True,False
+T1059.001,PowerShell,"To do so, Interlock actors used a PowerShell command designed to add a run key value named “Chrome Updater” that uses a specific log file as an argument upon user login.",3,True,True
+T1059.001,PowerShell,PowerShell Command Description WindowsIdentity.GetCurrent() Returns a WindowsIdentity object that represents the current Windows user.,3,True,False
+T1059.001,PowerShell,"PowerShell Command Description systeminfo Displays detailed configuration information about a computer and its operating system, including operating system configuration, security information, product ID, and hardware properties.",3,True,True
+T1059.001,PowerShell,PowerShell Command Description tasklist/svc Lists unabridged service information for each process currently running on the local computer.,3,True,False
+T1059.001,PowerShell,"PowerShell Command Description Get-Service Gets objects that represent the services on a computer, including running and stopped services.",3,True,False
+T1059.001,PowerShell,"PowerShell Command Description Get-PSDrive Gets the drives in the current session, such as:",3,True,False
+T1059.001,PowerShell,"PowerShell Command Description arp -a Displays and modifies entries in the Address Resolution Protocol (ARP) cache table, which contains entries on the IPv4 and IPv6 addresses on host endpoints.",3,True,False
+T1546.013,PowerShell Profile,FBI also observed instances in which Interlock actors executed a PowerShell command designed to establish persistence via a Windows Registry key modification.,3,True,False
+T1546.013,PowerShell Profile,"To do so, Interlock actors used a PowerShell command designed to add a run key value named “Chrome Updater” that uses a specific log file as an argument upon user login.",3,True,True
+T1552.002,Credentials in Registry,FBI also observed instances in which Interlock actors executed a PowerShell command designed to establish persistence via a Windows Registry key modification.,3,True,False
+T1552.002,Credentials in Registry,"To do so, Interlock actors used a PowerShell command designed to add a run key value named “Chrome Updater” that uses a specific log file as an argument upon user login.",3,True,True
+T1056.001,Keylogging,keylogger dynamic link library (DLL) logs users’ keystrokes in a file named conhost.txt,4,True,True
+T1552,Unsecured Credentials,Interlock actors leverage compromised credentials and Remote Desktop Protocol (RDP) [10 to move between systems,4,True,True
+T1556.002,Password Filter DLL,possibly by using a Kerberoasting attack,4,True,True
+T1039,Data from Network Shared Drive,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data,4,True,True
+T1020,Automated Exfiltration,Interlock actors execute AzCopy to exfiltrate data by uploading it to the Azure storage blob,4,True,True
+T1025,Data from Removable Media,None,4,True,False
+T1070.004,File Deletion,"the encryption binary ; on Linux machines, the encryptor uses a similar technique to execute the removeme 15 function",4,True,True
+T1005,Data from Local System,None,4,True,False
+T1558.003,Kerberoasting,possibly by using a Kerberoasting attack,4,True,True
+T1027,Obfuscated Files or Information,None,4,True,False
+T1560,Archive Collected Data,Interlock actors execute AzCopy to exfiltrate data by uploading it to the Azure storage blob,4,True,True
+T1105,Ingress Tool Transfer,Interlock actors execute AzCopy to exfiltrate data by uploading it to the Azure storage blob,4,True,True
+T1105,Ingress Tool Transfer,The actors instruct victims to make ransom payments in Bitcoin to cryptocurrency wallet addresses provided by the actors.,5,True,True
+T1650,Acquire Access,AnyDesk A common legitimate remote monitoring and management (RMM) tool maliciously used by Interlock actors to obtain remote access and maintain persistence.,5,True,True
+T1588.001,Malware,"SystemBC Enables Interlock actors to compromise systems, run commands, download",5,True,True
+T1659,Content Injection,The actors threaten to publish the victim’s exfiltrated data to their leak site on the Tor network unless the victim pays the ransom demand;,5,True,True
+T1587.001,Malware,"SystemBC Enables Interlock actors to compromise systems, run commands, download",5,True,True
+T1005,Data from Local System,The actors instruct victims to make ransom payments in Bitcoin to cryptocurrency wallet addresses provided by the actors.,5,True,True
+T1092,Communication Through Removable Media,The actors instruct victims to make ransom payments in Bitcoin to cryptocurrency wallet addresses provided by the actors.,5,True,True
+T1219,Remote Access Tools,AnyDesk A common legitimate remote monitoring and management (RMM) tool maliciously used by Interlock actors to obtain remote access and maintain persistence.,5,True,True
+T1584.005,Botnet,The actors instruct victims to make ransom payments in Bitcoin to cryptocurrency wallet addresses provided by the actors.,5,True,True
+T1080,Taint Shared Content,The actors instruct victims to make ransom payments in Bitcoin to cryptocurrency wallet addresses provided by the actors.,5,True,True
+T1025,Data from Removable Media,The actors instruct victims to make ransom payments in Bitcoin to cryptocurrency wallet addresses provided by the actors.,5,True,True
+T1189,Drive-by Compromise,"SystemBC Enables Interlock actors to compromise systems, run commands, download",5,True,True
+T1218.007,Msiexec,"WinSCP A free and open source SSH File Transfer Protocol (FTP), WebDAV, Amazon S3, and secure copy protocol client.",6,True,True
+T1218.010,Regsvr32,cleanup.dll (SystemBC),6,True,True
+T1218.011,Rundll32,difxepi.dll (SystemBC),6,True,True
+T1218.013,Mavinject,conhost.dll a70af759e38219ca3a7f7645f3e103b13c9fb1db6d13b68f3d468b7987540ddf,6,True,True
+T1218.003,CMSTP,conhost 44887125aa2df864226421ee694d51e5535d8c6f70e327e9bcb366e43fd892c1,6,True,True
+T1218.005,Mshta,!!!OPEN_ME!!!.txt 68A49D5A097E3850F3BB572BAF2B75A8E158DADB70BADDC205C2628A9B660E7A,6,True,True
+T1218.008,Odbcconf,autorun.log 514946a8fc248de1ccf0dbeee2108a3b4d75b5f6,6,True,True
+T1218.012,Verclsid,pack.jar 3703374c9622f74edc9c8e3a47a5d53007f7721e,6,True,True
+T1218.002,Control Panel,WinSCP-6.3.5-Setup.exe 8eb7e3e8f3ee31d382359a8a232c984bdaa130584cad11683749026e5df1fdc3,6,True,False
+T1218.006,Msbuild,WinSCP-6.3.5-Setup.exe 8eb7e3e8f3ee31d382359a8a232c984bdaa130584cad11683749026e5df1fdc3,6,False,False
+T1218.006,Msbuild,WinSCP-6.3.5-Setup.exe 8eb7e3e8f3ee31d382359a8a232c984bdaa130584cad11683749026e5df1fdc3,6,False,False
+T1218.006,Msbuild,WinSCP-6.3.5-Setup.exe 8eb7e3e8f3ee31d382359a8a232c984bdaa130584cad11683749026e5df1fdc3,6,False,False

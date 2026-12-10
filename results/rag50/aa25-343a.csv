@@ -1,0 +1,77 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1590.006,Network Security Appliances,"FBI, CISA, National Security Agency (NSA), and the following partners—hereafter referred to as “the authoring organizations”—are releasing this joint advisory on the targeting of critical infrastructure by pro- Russia hacktivists:",0,True,True
+T1590.003,Network Trust Dependencies,"FBI, CISA, National Security Agency (NSA), and the following partners—hereafter referred to as “the authoring organizations”—are releasing this joint advisory on the targeting of critical infrastructure by pro- Russia hacktivists:",0,True,True
+T1591.001,Determine Physical Locations,"When available, please include the following information regarding the incident: date, time, and location of the incident;",0,True,True
+T1591.003,Identify Business Tempo,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity;",0,True,True
+T1592.001,Hardware,type of equipment used for the activity;,0,True,True
+T1592.002,Software,type of equipment used for the activity;,0,True,True
+T1592.003,Firmware,type of equipment used for the activity;,0,True,True
+T1593,Search Open Websites/Domains,"This document is marked TLP:CLEAR. Disclosure is not limited. Sources may use TLP:CLEAR when information carries minimal or no foreseeable risk of misuse, in accordance with applicable rules and procedures for public release.",0,True,False
+T1596.002,WHOIS,"This document is marked TLP:CLEAR. Disclosure is not limited. Sources may use TLP:CLEAR when information carries minimal or no foreseeable risk of misuse, in accordance with applicable rules and procedures for public release.",0,True,False
+T1597.001,Threat Intel Vendors,"For more information on the Traffic Light Protocol, see Traffic Light Protocol (TLP) Definitions and Usage.",0,True,True
+T1597.002,Purchase Technical Data,"For more information on the Traffic Light Protocol, see Traffic Light Protocol (TLP) Definitions and Usage.",0,True,True
+T1598.001,Spearphishing Service,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity; the name of the submitting company or organization; and a designated point of contact.",0,True,True
+T1197,BITS Jobs,The escalation of the Russia-Ukraine conflict in 2022 significantly increased the number of these pro-Russia groups.,2,True,False
+T1546.006,LC_LOAD_DYLIB Addition,Actors suspected to be from GRU unit 74455 likely funded the tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks through at least September 2024.,2,True,True
+T1553.001,Gatekeeper Bypass,"In April 2022, the group began using a new Telegram channel featuring the name “CyberArmyofRussia_Reborn” to organize and plan group activities.",2,True,False
+T1557.001,Name Resolution Poisoning and SMB Relay,The group began using a new Telegram channel featuring the name “CyberArmyofRussia_Reborn” to organize and plan group activities.,2,True,False
+T1485,Data Destruction,The escalation of the Russia-Ukraine conflict in 2022 significantly increased the number of these pro-Russia groups.,2,True,False
+T1027.008,Stripped Payloads,Actors suspected to be from GRU unit 74455 likely funded the tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks through at least September 2024.,2,True,True
+T1548.001,Setuid and Setgid,The group began using a new Telegram channel featuring the name “CyberArmyofRussia_Reborn” to organize and plan group activities.,2,True,False
+T1059.008,Network Device CLI,The escalation of the Russia-Ukraine conflict in 2022 significantly increased the number of these pro-Russia groups.,2,True,False
+T1218.009,Regsvcs/Regasm,Actors suspected to be from GRU unit 74455 likely funded the tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks through at least September 2024.,2,True,True
+T1480.002,Mutual Exclusion,The group began using a new Telegram channel featuring the name “CyberArmyofRussia_Reborn” to organize and plan group activities.,2,True,False
+T1668,Exclusive Control,The escalation of the Russia-Ukraine conflict in 2022 significantly increased the number of these pro-Russia groups.,2,True,False
+T1123,Audio Capture,Actors suspected to be from GRU unit 74455 likely funded the tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks through at least September 2024.,2,True,True
+T1587.001,Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,True,True
+T1496,Resource Hijacking,"In late 2023, CARR expanded their operations to include attacks on industrial control systems (ICS), claiming an intrusion against a European wastewater treatment facility in October 2023.",3,True,True
+T1584.006,Web Services,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",3,True,True
+T1584.005,Botnet,"Active since March 2022, NoName057(16) has conducted frequent DDoS attacks against government and private sector entities in North Atlantic Treaty Organization (NATO) member states and other European countries perceived as hostile to Russian geopolitical interests.",3,True,True
+T1588.001,Malware,"The authoring organizations assess that by late September 2024, CARR channel administrators became dissatisfied with the level of support and funding provided by the GRU.",3,True,True
+T1584.004,Server,"Senior executives and employees within CISM developed and customized the NoName057(16) proprietary DDoS tool DDoSia, paid for the group’s network infrastructure, served as administrators on NoName057(16) Telegram channels, and selected DDoS targets.",3,True,True
+T1583.004,Server,"Senior executives and employees within CISM developed and customized the NoName057(16) proprietary DDoS tool DDoSia, paid for the group’s network infrastructure, served as administrators on NoName057(16) Telegram channels, and selected DDoS targets.",3,True,True
+T1586,Compromise Accounts,"Senior executives and employees within CISM developed and customized the NoName057(16) proprietary DDoS tool DDoSia, paid for the group’s network infrastructure, served as administrators on NoName057(16) Telegram channels, and selected DDoS targets.",3,True,True
+T1586.002,Email Accounts,"Senior executives and employees within CISM developed and customized the NoName057(16) proprietary DDoS tool DDoSia, paid for the group’s network infrastructure, served as administrators on NoName057(16) Telegram channels, and selected DDoS targets.",3,True,True
+T1491.002,External Defacement,"Active since March 2022, NoName057(16) has conducted frequent DDoS attacks against government and private sector entities in North Atlantic Treaty Organization (NATO) member states and other European countries perceived as hostile to Russian geopolitical interests.",3,True,True
+T1588.002,Tool,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",3,True,True
+T1102.001,Dead Drop Resolver,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",3,True,True
+T1598.001,Spearphishing Service,Z-Pentest posted evidence claiming OT device intrusions to their channel using a NoName057(16) cyberattack campaign hashtag.,4,True,True
+T1598.003,Spearphishing Link,Z-Pentest shared a video purporting defacement of an HMI by changing system names to NoName057(16) and CARR references.,4,True,True
+T1650,Acquire Access,Z-Pentest posted evidence claiming OT device intrusions to their channel using a NoName057(16) cyberattack campaign hashtag.,4,True,True
+T1590.002,DNS,Z-Pentest shared a video purporting defacement of an HMI by changing system names to NoName057(16) and CARR references.,4,True,True
+T1594,Search Victim-Owned Websites,Z-Pentest posted evidence claiming OT device intrusions to their channel using a NoName057(16) cyberattack campaign hashtag.,4,True,True
+T1590.006,Network Security Appliances,Z-Pentest shared a video purporting defacement of an HMI by changing system names to NoName057(16) and CARR references.,4,True,True
+T1592.002,Software,Z-Pentest posted evidence claiming OT device intrusions to their channel using a NoName057(16) cyberattack campaign hashtag.,4,True,True
+T1592.004,Client Configurations,Z-Pentest shared a video purporting defacement of an HMI by changing system names to NoName057(16) and CARR references.,4,True,True
+T1592.003,Firmware,Z-Pentest posted evidence claiming OT device intrusions to their channel using a NoName057(16) cyberattack campaign hashtag.,4,True,True
+T1590.003,Network Trust Dependencies,Z-Pentest shared a video purporting defacement of an HMI by changing system names to NoName057(16) and CARR references.,4,True,True
+T1597.001,Threat Intel Vendors,Z-Pentest posted evidence claiming OT device intrusions to their channel using a NoName057(16) cyberattack campaign hashtag.,4,True,True
+T1683.001,Written Content,Z-Pentest shared a video purporting defacement of an HMI by changing system names to NoName057(16) and CARR references.,4,True,True
+T1595.001,Scanning IP Blocks,Scan for vulnerable devices on the internet with,5,True,True
+T1053.002,At,use an opportunistic targeting methodology,5,True,True
+T1210,Exploitation of Remote Services,use an opportunistic targeting methodology,5,True,True
+T1021,Remote Services,use an opportunistic targeting methodology,5,True,True
+T1590.005,IP Addresses,Scan for vulnerable devices on the internet with,5,True,True
+T1592.001,Hardware,targeting virtual network computing (VNC)-connected HMI devices,5,True,False
+T1592.002,Software,targeting virtual network computing (VNC)-connected HMI devices,5,True,False
+T1592.003,Firmware,targeting virtual network computing (VNC)-connected HMI devices,5,True,False
+T1590.006,Network Security Appliances,targeting virtual network computing (VNC)-connected HMI devices,5,True,False
+T1590.003,Network Trust Dependencies,targeting virtual network computing (VNC)-connected HMI devices,5,True,False
+T1590.006,Network Security Appliances,targeting virtual network computing (VNC)-connected HMI devices,5,True,False
+T1595.002,Vulnerability Scanning,Scan for vulnerable devices on the internet with,5,True,True
+T1021.005,VNC,open VNC ports,6,True,True
+T1021.005,VNC,Use VNC software to access hosts,6,True,True
+T1021.005,VNC,"Disconnect from the device, ending the VNC connection",6,True,True
+T1021,Remote Services,Initiate temporary virtual private server (VPS) to execute password brute force software,6,True,True
+T1021,Remote Services,Use VNC software to access hosts,6,True,True
+T1021,Remote Services,Confirm connection to the vulnerable device,6,True,True
+T1021,Remote Services,"Brute force the password, if required",6,True,True
+T1021,Remote Services,Gain access to HMI devices,6,True,True
+T1021,Remote Services,"Log the confirmed vulnerable device IP address, port, and password",6,True,True
+T1021,Remote Services,"Disconnect from the device, ending the VNC connection",6,True,True
+T1021,Remote Services,Research the compromised device company after the intrusion,6,True,True
+T1557.004,Evil Twin,None,6,True,False
+T1683.002,Audio-Visual Content,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,True,True
+T1684,Social Engineering,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,True,True
+T1586.002,Email Accounts,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,True,True
+T1593.001,Social Media,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,True,True

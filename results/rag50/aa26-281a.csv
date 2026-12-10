@@ -1,0 +1,100 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1590.001,Domain Properties,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1590.002,DNS,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1590.003,Network Trust Dependencies,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1591.001,Determine Physical Locations,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1592.001,Hardware,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1592.002,Software,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1592.003,Firmware,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1593,Search Open Websites/Domains,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1594,Search Victim-Owned Websites,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1595.001,Scanning IP Blocks,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1596.001,DNS/Passive DNS,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1596.002,WHOIS,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,True,True
+T1584.003,Virtual Private Server,MicroScan,1,True,True
+T1499.001,OS Exhaustion Flood,EBurst,1,True,True
+T1210,Exploitation of Remote Services,DC.exe,1,True,True
+T1499.004,Application or System Exploitation,Office-cli Program,1,True,True
+T1102.001,Dead Drop Resolver,Curlc4.txt,1,True,True
+T1584.005,Botnet,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,True,True
+T1584.003,Virtual Private Server,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,True,True
+T1587.001,Malware,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,True,True
+T1588.001,Malware,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,True,True
+T1588.002,Tool,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,True,True
+T1583.004,Server,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,True,True
+T1584.004,Server,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,True,True
+T1590.003,Network Trust Dependencies,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,True,True
+T1590.005,IP Addresses,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",2,True,True
+T1590.006,Network Security Appliances,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",2,True,True
+T1590.003,Network Trust Dependencies,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1595.001,Scanning IP Blocks,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1595.002,Vulnerability Scanning,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1587.001,Malware,Note: Cybersecurity companies have different methods of tracking and attributing cyber actors and these may not be a 1:1 correlation to the US Government's methodology and understanding for all activity related to these groupings.,3,True,True
+T1592.001,Hardware,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1592.002,Software,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1592.003,Firmware,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1590.001,Domain Properties,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1590.005,IP Addresses,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1596.005,Scan Databases,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1597.001,Threat Intel Vendors,Note: Cybersecurity companies have different methods of tracking and attributing cyber actors and these may not be a 1:1 correlation to the US Government's methodology and understanding for all activity related to these groupings.,3,True,True
+T1593,Search Open Websites/Domains,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,",3,True,False
+T1595.001,Scanning IP Blocks,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,True,True
+T1595.003,Wordlist Scanning,"When scanning websites with dirsearch, the threat actors attempt to enumerate PHP and ASP (.NET) pages.",4,True,True
+T1596.001,DNS/Passive DNS,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,True,True
+T1057,Process Discovery,"Some of these tools contain features useful for fingerprinting remote applications, testing remote authentication protocols, or enumerating the pages of a website.",4,True,True
+T1056.003,Web Portal Capture,"When scanning websites with dirsearch, the threat actors attempt to enumerate PHP and ASP (.NET) pages.",4,True,True
+T1203,Exploitation for Client Execution,the threat actors have used JavaScript and HTML code to execute cross-site scripting (XSS) attacks.,4,True,True
+T1587.001,Malware,"MicroScan As early as 2017, these threat actors have also used a malicious application known as “MicroScan.”",4,True,True
+T1587.004,Exploits,See Appendix B: Observed Common Vulnerabilities and Exposures for a list of successfully exploited common vulnerabilities and exposures (CVEs) recovered from penetration testing scripts.,4,True,True
+T1588.001,Malware,"MicroScan As early as 2017, these threat actors have also used a malicious application known as “MicroScan.”",4,True,True
+T1588.005,Exploits,See Appendix B: Observed Common Vulnerabilities and Exposures for a list of successfully exploited common vulnerabilities and exposures (CVEs) recovered from penetration testing scripts.,4,True,True
+T1592.002,Software,"Some of these tools contain features useful for fingerprinting remote applications, testing remote authentication protocols, or enumerating the pages of a website.",4,True,True
+T1592.004,Client Configurations,"Some of these tools contain features useful for fingerprinting remote applications, testing remote authentication protocols, or enumerating the pages of a website.",4,True,True
+T1218.008,Odbcconf,"The executable begins a process named DiagTrack.exe, which shares its name with legitimate Windows software . DiagTrack.exe then establishes encrypted communications over the HTTP protocol with the domain dns.studiocloud.xyz",5,True,True
+T1027.009,Embedded Payloads,The .zip file’s contents originate from encoded bytes within the XSS payload and contain the executable file live700_v1.exe.,5,True,True
+T1218.012,Verclsid,"The executable begins a process named DiagTrack.exe, which shares its name with legitimate Windows software . DiagTrack.exe then establishes encrypted communications over the HTTP protocol with the domain dns.studiocloud.xyz",5,True,True
+T1567.001,Exfiltration to Code Repository,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration.",5,True,True
+T1218.005,Mshta,The threat actors typically download SoftEther installers onto victim devices from threat actor-controlled infrastructure using PowerShell or LOTL binaries for Windows Systems,5,True,True
+T1027,Obfuscated Files or Information,The .zip file’s contents originate from encoded bytes within the XSS payload and contain the executable file live700_v1.exe.,5,True,True
+T1567.002,Exfiltration to Cloud Storage,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration.",5,True,True
+T1218.007,Msiexec,The threat actors typically download SoftEther installers onto victim devices from threat actor-controlled infrastructure using PowerShell or LOTL binaries for Windows Systems,5,True,True
+T1588.002,Tool,"The threat actors use EBurst, an open source Python-based tool, to target accounts in the Microsoft Office365 Cloud environment.",5,True,True
+T1588.001,Malware,"Analysis of live700_v1.exe demonstrated the executable begins a process named DiagTrack.exe, which shares its name with legitimate Windows software . DiagTrack.exe then establishes encrypted communications over the HTTP protocol with the domain dns.studiocloud.xyz",5,True,True
+T1039,Data from Network Shared Drive,"The executable begins a process named DiagTrack.exe, which shares its name with legitimate Windows software . DiagTrack.exe then establishes encrypted communications over the HTTP protocol with the domain dns.studiocloud.xyz",5,True,True
+T1218.006,System Binary Proxy Execution,The threat actors typically download SoftEther installers onto victim devices from threat actor-controlled infrastructure using PowerShell or LOTL binaries for Windows Systems,5,False,True
+T1589.002,Email Addresses,victim domains and subdomains that hosted the SoftEther connections:  98aiblog[.]com;  hmbcloud[.]com;  hmbcloud[.]net;  hmbiplc-01[.]com;  iepl.node[.]cm;  javacheck.ooguy[.]com;  javaupdate.giize[.]com;  sexytube0[.]com; and  twimg.co[.]uk.,6,True,True
+T1114,Email Collection,The FBI observed the threat actors downloading databases or manually pulling data from the victim emails,6,True,True
+T1586.002,Email Accounts,"The script is specifically designed to interface with the Microsoft EWS API, which allows the threat actors to access email and content items, such as calendars and contacts",6,True,True
+T1567.003,Exfiltration to Text Storage Sites,The script uploaded emails to a remote server,6,True,True
+T1102.001,Dead Drop Resolver,The main C2 domain for the bot was natcloudservice[.]com,6,True,True
+T1659,Content Injection,The script appears to be stand-alone rather than installed on a compromised device,6,True,True
+T1585.002,Email Accounts,"The script is specifically designed to interface with the Microsoft EWS API, which allows the threat actors to access email and content items, such as calendars and contacts",6,True,True
+T1039,Data from Network Shared Drive,The threat actors stored the SoftEther program directly on the server,6,True,True
+T1590.001,Domain Properties,victim domains and subdomains that hosted the SoftEther connections,6,True,True
+T1590.002,DNS,The main C2 domain for the bot was natcloudservice[.]com,6,True,True
+T1592.002,Software,"The script is specifically designed to interface with the Microsoft EWS API, which allows the threat actors to access email and content items, such as calendars and contacts",6,True,True
+T1587.001,Malware,The threat actors used a PHP script to obtain emails from victims,6,True,False
+T1037.004,RC Scripts,The script searched the directories listed in Table 1 until it found a writeable one.,7,True,True
+T1083,File and Directory Discovery,The script searched the directories listed in Table 1 until it found a writeable one.,7,True,True
+T1005,Data from Local System,The script stored the second command-line argument in a variable saved to the targeted system.,7,True,True
+T1003.003,NTDS,"The threat actors used DC.exe to execute the DCSync replication technique to copy sensitive information from the Active Directory (AD), including account credentials, group membership details, and trust relationships.",7,True,True
+T1574.007,Path Interception by PATH Environment Variable,The script searched the directories listed in Table 1 until it found a writeable one.,7,True,True
+T1518.002,Backup Software Discovery,Other directories and files that indicate this script may be executed on a system include:  RUNNING_DIRECTORY/storage/fm;  RUNNING_DIRECTORY /storage/fm.run (file);  RUNNING_DIRECTORY /.run;  RUNNING_DIRECTORY/clientid (file); and  RUNNING_DIRECTORY/cp (file).,7,True,True
+T1202,Indirect Command Execution,The script searched the directories listed in Table 1 until it found a writeable one.,7,True,True
+T1119,Automated Collection,The script stored the second command-line argument in a variable saved to the targeted system.,7,True,True
+T1039,Data from Network Shared Drive,The script searched the directories listed in Table 1 until it found a writeable one.,7,True,True
+T1574.008,Path Interception by Search Order Hijacking,The script searched the directories listed in Table 1 until it found a writeable one.,7,True,True
+T1059.003,Windows Command Shell,The script searched the directories listed in Table 1 until it found a writeable one.,7,True,True
+T1059.008,Network Device CLI,The script searched the directories listed in Table 1 until it found a writeable one.,7,True,True
+T1059.009,Cloud API,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,True,True
+T1070.008,Clear Mailbox Data,office-cli saves data gathered from the victims in a subdirectory of the dump directory.,8,True,True
+T1114.001,Local Email Collection,The threat actors use office-cli to continuously target and access Microsoft Outlook 365 email accounts to exfiltrate emails across different time periods.,8,True,False
+T1114.002,Remote Email Collection,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,True,True
+T1137.005,Outlook Rules,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,True,True
+T1485,Data Destruction,office-cli saves data gathered from the victims in a subdirectory of the dump directory.,8,True,True
+T1496.004,Cloud Service Hijacking,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,True,True
+T1565.001,Stored Data Manipulation,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,True,True
+T1567.002,Exfiltration to Cloud Storage,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,True,True
+T1585.002,Email Accounts,The threat actors use office-cli to continuously target and access Microsoft Outlook 365 email accounts to exfiltrate emails across different time periods.,8,True,False
+T1586.002,Email Accounts,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,True,True
+T1588.001,Malware,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,True,True

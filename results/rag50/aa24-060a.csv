@@ -1,0 +1,73 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1558.004,AS-REP Roasting,"If Phobos actors gain successful RDP authentication in the targeted environment, they perform open source research to create a victim profile and connect the targeted IP addresses to their associated companies.",1,True,False
+T1558.003,Kerberoasting,"If Phobos actors gain successful RDP authentication in the targeted environment, they perform open source research to create a victim profile and connect the targeted IP addresses to their associated companies.",1,True,False
+T1595.002,Vulnerability Scanning,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1592.003,Firmware,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1189,Drive-by Compromise,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1027.009,Embedded Payloads,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1027.007,Dynamic API Resolution,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1592.002,Software,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1496.002,Bandwidth Hijacking,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1496.001,Compute Hijacking,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1496.004,Cloud Service Hijacking,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1027.007,Dynamic API Resolution,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1027.007,Dynamic API Resolution,"For the first phase, Smokeloader manipulates either VirtualAlloc or VirtualProtect API functions—which opens an entry point, enabling code to be injected into running processes and allowing the malware to evade network defense tools.",2,True,False
+T1027.009,Embedded Payloads,"After SmokeLoader’s hidden payload is downloaded onto the victim’s system, threat actors use the malware’s functionality to download the Phobos payload",2,True,True
+T1027.009,Embedded Payloads,"Following successful payload decryption, the threat actors can begin downloading additional malware.",2,True,True
+T1027.009,Embedded Payloads,Phobos actors run executables like 1saas.exe or cmd.exe to deploy additional Phobos payloads that have elevated privileges enabled,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos operations feature a standard three phase process to decrypt a payload that allows the threat actors to deploy additional destructive malware.,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1558.003,Kerberoasting,Phobos actors attempt to authenticate using cached password hashes on victim machines until they reach domain administrator access.,3,True,False
+T1552.002,Credentials in Registry,"Mimikatz and NirSoft, as well as Remote Desktop Passview to export browser client credentials,",3,True,False
+T1552.001,Credentials In Files,"Mimikatz and NirSoft, as well as Remote Desktop Passview to export browser client credentials,",3,True,False
+T1556.001,Domain Controller Authentication,Phobos actors attempt to authenticate using cached password hashes on victim machines until they reach domain administrator access.,3,True,False
+T1087,Account Discovery,Phobos actors use open source tools such as Bloodhound and Sharphound to enumerate the active directory.,3,True,False
+T1204.002,Malicious File,"Phobos ransomware is able to enumerate connected storage devices, running processes, and encrypt user files.",3,True,False
+T1003.006,DCSync,Phobos actors use open source tools such as Bloodhound and Sharphound to enumerate the active directory.,3,True,False
+T1070.004,File Deletion,Phobos actors use vssadmin.exe and Windows Management Instrumentation command-line utility (WMIC) to discover and delete volume shadow copies in Windows environments.,3,True,False
+T1587.001,Malware,"Phobos ransomware is able to enumerate connected storage devices, running processes, and encrypt user files.",3,True,False
+T1218.008,Odbcconf,Phobos actors use vssadmin.exe and Windows Management Instrumentation command-line utility (WMIC) to discover and delete volume shadow copies in Windows environments.,3,True,False
+T1003,OS Credential Dumping,"Mimikatz and NirSoft, as well as Remote Desktop Passview to export browser client credentials,",3,True,False
+T1014,Rootkit,"Phobos ransomware is able to enumerate connected storage devices, running processes, and encrypt user files.",3,True,False
+T1592.002,Gather Victim Host Information,The system’s backup catalog is also deleted.,4,True,True
+T1592.002,Gather Victim Host Information,"The system’s boot status policy is set to boot even when there are errors during the boot process,",4,True,True
+T1592.002,Gather Victim Host Information,"automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1592.002,Gather Victim Host Information,"When the commands above are executed on a Windows system, volume shadow copies are deleted and Windows Firewall is disabled.",4,True,False
+T1592.002,Gather Victim Host Information,The system’s backup catalog is also deleted.,4,True,True
+T1592.002,Gather Victim Host Information,"The system’s boot status policy is set to boot even when there are errors during the boot process,",4,True,True
+T1592.002,Gather Victim Host Information,"automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1592.002,Gather Victim Host Information,"When the commands above are executed on a Windows system, volume shadow copies are deleted and Windows Firewall is disabled.",4,True,False
+T1592.002,Gather Victim Host Information,The system’s backup catalog is also deleted.,4,True,True
+T1592.002,Gather Victim Host Information,"The system’s boot status policy is set to boot even when there are errors during the boot process,",4,True,True
+T1592.002,Gather Victim Host Information,"automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1592.002,Gather Victim Host Information,"When the commands above are executed on a Windows system, volume shadow copies are deleted and Windows Firewall is disabled.",4,True,False
+T1558.003,Kerberoasting,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1558.004,AS-REP Roasting,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1204.002,Malicious File,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1558,Steal or Forge Kerberos Tickets,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1552,Unsecured Credentials,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1218.008,Odbcconf,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1218.007,Msiexec,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1218.012,Verclsid,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1218.005,Mshta,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1546.004,Unix Shell Configuration Modification,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1213.005,Messaging Applications,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1518.002,Backup Software Discovery,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True

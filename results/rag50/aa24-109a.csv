@@ -1,0 +1,138 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1593,Search Open Websites/Domains,Visit StopRansomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1590.006,Network Security Appliances,Prioritize remediating known exploited vulnerabilities.,0,True,True
+T1592.001,Hardware,"Maintain regular backups of critical data, ensure backups are stored offline, and regularly test the restoration process.",0,True,True
+T1591.003,Identify Business Tempo,Enable and enforce phishing-resistant multifactor authentication (MFA).,0,True,True
+T1591,Gather Victim Org Information,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity; the name of the submitting company or organization; and a designated point of contact.",0,True,True
+T1587.001,Malware,Early versions of the Akira ransomware variant used C++ to write the code and encrypted files with a .akira extension;,1,True,True
+T1588.001,Malware,"beginning in August 2023, some Akira attacks began deploying a Megazord encryptor—a Rust-based tool that encrypts files with a .powerranges extension.",1,True,True
+T1558.003,Kerberoasting,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,True,True
+T1584.004,Server,Akira threat actors deployed payloads to target Nutanix Acropolis Hypervisor (AHV) systems in a June 2025 incident.,1,True,True
+T1583.004,Server,Akira threat actors deployed payloads to target Nutanix Acropolis Hypervisor (AHV) systems in a June 2025 incident.,1,True,True
+T1588.004,Digital Certificates,Akira threat actors deployed payloads to target Nutanix Acropolis Hypervisor (AHV) systems in a June 2025 incident.,1,True,True
+T1596.003,Digital Certificates,Akira threat actors deployed payloads to target Nutanix Acropolis Hypervisor (AHV) systems in a June 2025 incident.,1,True,True
+T1558.004,AS-REP Roasting,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,True,True
+T1584.005,Botnet,"As of late September 2025, Akira ransomware has claimed approximately $244.17 million (USD) in ransomware proceeds.",1,True,True
+T1583.005,Botnet,"As of late September 2025, Akira ransomware has claimed approximately $244.17 million (USD) in ransomware proceeds.",1,True,True
+T1587.004,Exploits,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,True,True
+T1588.005,Exploits,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,True,True
+T1650,Acquire Access,"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,True,True
+T1212,Exploitation for Credential Access,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of Internal System State]",2,True,False
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1650.001,Acquire Access (Initial Access),"FBI and cybersecurity researchers1 observed Akira threat actors obtaining initial access to organizations through a virtual private network (VPN) service without multifactor authentication (MFA) configured,",2,False,True
+T1078.003,Local Accounts,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials,3,True,True
+T1556.001,Domain Controller Authentication,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",3,True,False
+T1110.003,Password Spraying,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials",3,True,True
+T1021.007,Cloud Services,"Akira threat actors gain initial access through compromised VPN credentials, potentially by using initial access brokers or brute-forcing VPN endpoints",3,True,False
+T1552.001,Credentials In Files,Akira threat actors steal login credentials,3,True,False
+T1218.005,Mshta,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",3,True,False
+T1558.003,Kerberoasting,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",3,True,False
+T1087,Account Discovery,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials,3,True,True
+T1189,Drive-by Compromise,Akira threat actors deploy payloads to target Nutanix Acropolis Hypervisor (AHV) systems,3,True,False
+T1003,OS Credential Dumping,Akira threat actors steal login credentials,3,True,False
+T1497.001,System Checks,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",3,True,False
+T1550,Use Alternate Authentication Material,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials,3,True,True
+T1078.002,Domain Accounts,"achieved, Akira threat actors attempt to establish persistence by creating new domain accounts to abuse the functions of domain controllers.",4,True,True
+T1558.003,Kerberoasting,"the authoring organizations identified Akira threat actors leveraging post-exploitation techniques, such as Kerberoasting, to extract credentials stored in the process memory of the Local Security Authority Subsystem Service (LSASS).",4,True,False
+T1098.007,Additional Local or Domain Groups,The authoring organizations observed Akira threat actors creating new user accounts and adding them to the administrator group to establish a foothold in the environment.,4,True,False
+T1212,Exploitation for Credential Access,"the authoring organizations identified Akira threat actors leveraging post-exploitation techniques, such as Kerberoasting, to extract credentials stored in the process memory of the Local Security Authority Subsystem Service (LSASS).",4,True,False
+T1056.001,Keylogging,"Akira threat actors use credential scraping tools, like Mimikatz and LaZagne, to aid in privilege escalation.",4,True,False
+T1557.003,DHCP Spoofing,None,4,True,False
+T1003.006,DCSync,None,4,True,False
+T1136.002,Domain Account,The authoring organizations observed Akira threat actors creating new user accounts and adding them to the administrator group to establish a foothold in the environment.,4,True,False
+T1057,Process Discovery,None,4,True,False
+T1087.002,Domain Account,None,4,True,False
+T1021,Remote Services,None,4,True,False
+T1505,Server Software Component,None,4,True,False
+T1556.001,Domain Controller Authentication,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,True,False
+T1005,Data from Local System,"This sequence of actions enabled them to extract the NTDS.dit file and the SYSTEM hive, ultimately compromising a highly privileged domain administrator’s account.",5,True,False
+T1056.003,Web Portal Capture,"Analysts first identified Akira threat actors deploying the Windows-specific “Megazord” ransomware, and further investigation revealed the threat actors concurrently deployed a second payload during the attack, later identified as a novel variant of the Akira ESXi encryptor, Akira_v2.",5,True,True
+T1020,Automated Exfiltration,Akira threat actors leverage tools such as FileZilla and WinRAR to collect data and WinSCP and RClone to exfiltrate data.,5,True,False
+T1587.001,Malware,"Analysts first identified Akira threat actors deploying the Windows-specific “Megazord” ransomware, and further investigation revealed the threat actors concurrently deployed a second payload during the attack, later identified as a novel variant of the Akira ESXi encryptor, Akira_v2.",5,True,True
+T1039,Data from Network Shared Drive,"This sequence of actions enabled them to extract the NTDS.dit file and the SYSTEM hive, ultimately compromising a highly privileged domain administrator’s account.",5,True,False
+T1048,Exfiltration Over Alternative Protocol,Akira threat actors leverage tools such as FileZilla and WinRAR to collect data and WinSCP and RClone to exfiltrate data.,5,True,False
+T1070.004,File Deletion,"After exfiltrating data, Akira threat actors use a double-extortion tactic, deleting files to further compromise the system.",5,True,False
+T1092,Communication Through Removable Media,Akira threat actors use Ngrok to create secure tunnels for data exfiltration.,5,True,False
+T1218.012,Verclsid,Akira threat actors use Ngrok to create secure tunnels for data exfiltration.,5,True,False
+T1218.005,Mshta,Akira threat actors use PowerShell and Windows Management Instrumentation Command-line (WMIC) to disable services and execute malicious scripts.,5,True,False
+T1218.008,Odbcconf,Akira threat actors use PowerShell and Windows Management Instrumentation Command-line (WMIC) to disable services and execute malicious scripts.,5,True,False
+T1486.001,Data Encrypted for Impact,Akira threat actors use a sophisticated hybrid encryption scheme to lock data.,6,False,True
+T1650,Acquire Access,"In some incidents, Akira threat actors exfiltrated data in just over two hours from initial access.",6,True,True
+T1020,Automated Exfiltration,"In some incidents, Akira threat actors exfiltrated data in just over two hours from initial access.",6,True,True
+T1027,Obfuscated Files or Information,"This multilayered approach customizes encryption methods based on file type and size, and enables full or partial encryption.",6,True,True
+T1078,Valid Accounts,Akira threat actors do not leave an initial ransom demand or payment instructions on compromised networks and do not relay this information until contacted by the victim.,6,True,True
+T1098,Account Manipulation,Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems.,6,True,False
+T1110.002,Password Cracking,Akira threat actors use a sophisticated hybrid encryption scheme to lock data.,6,True,True
+T1558.004,AS-REP Roasting,Akira threat actors use a sophisticated hybrid encryption scheme to lock data.,6,True,True
+T1608.001,Upload Malware,Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems.,6,True,False
+T1657,Financial Theft,Victims make ransom payments by using Bitcoin to cryptocurrency-wallet addresses provided by the Akira threat actors.,6,True,True
+T1684.001,Impersonation,"Akira threat actors threaten to publish exfiltrated data on the Tor network, and in some instances have called victimized companies, according to FBI reporting.",6,True,True
+T1590.003,Network Trust Dependencies,Akira threat actors use a sophisticated hybrid encryption scheme to lock data.,6,True,True
+T1027.009,Embedded Payloads,"The Akira_v2 encryptor also adds a layer of protection, using the Build ID as a run condition to hinder dynamic analysis.",7,True,True
+T1027.013,Encrypted/Encoded File,The Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.,7,True,True
+T1039,Data from Network Shared Drive,"The program shows all network devices, gives access to shared folders, and provides remote control of computers (via RDP and Radmin) .",7,True,True
+T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,The Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.,7,True,True
+T1056.001,Keylogging,"AnyDesk Legitimate desktop support software used to obtain remote access to victim systems and for lateral movement, and support remote file transfer.",7,True,True
+T1070.004,File Deletion,The Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.,7,True,True
+T1105,Ingress Tool Transfer,"AnyDesk Legitimate desktop support software used to obtain remote access to victim systems and for lateral movement, and support remote file transfer.",7,True,True
+T1110.002,Password Cracking,"The program shows all network devices, gives access to shared folders, and provides remote control of computers (via RDP and Radmin) .",7,True,True
+T1119,Automated Collection,"The program shows all network devices, gives access to shared folders, and provides remote control of computers (via RDP and Radmin) .",7,True,True
+T1218.012,Verclsid,"The Akira_v2 encryptor also adds a layer of protection, using the Build ID as a run condition to hinder dynamic analysis.",7,True,True
+T1219,Remote Access Tools,"The program shows all network devices, gives access to shared folders, and provides remote control of computers (via RDP and Radmin) .",7,True,True
+T1219.003,Remote Access Hardware,"The program shows all network devices, gives access to shared folders, and provides remote control of computers (via RDP and Radmin) .",7,True,True
+T1552.001,Credentials In Files,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets.",8,True,False
+T1003,OS Credential Dumping,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets.",8,True,False
+T1552,Unsecured Credentials,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets.",8,True,False
+T1560.001,Archive via Utility,WinRAR Archive utility used to split compromised data into segments and to compress files into .RAR format prior to exfiltration.,8,True,True
+T1025,Data from Removable Media,None,8,True,False
+T1039,Data from Network Shared Drive,None,8,True,False
+T1078,Valid Accounts,None,8,True,False
+T1219,Remote Access Tools,LogMeIn A legitimate remote access tool that Akira threat actors maliciously use to move laterally and establish persistence.,8,True,True
+T1654,Log Enumeration,None,8,True,False
+T1596,Search Open Technical Databases,None,8,True,False
+T1212,Exploitation for Credential Access,None,8,True,False
+T1608.002,Upload Tool,"WinSCP A free, open source FTP (including SSH FTP), WebDAV, Amazon S3, and secure copy protocol client. Akira threat actors use it to transfer data from a compromised network to actor-controlled accounts.",8,True,False
+T1588.002,Tool,Ngrok A legitimate reverse proxy tool. Akira threat actors maliciously use this tool to create secure tunnels to servers they use for data exfiltration.,9,True,False
+T1588.002,Tool,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,True,True
+T1588.002,Tool,PowerTool A tool used by Akira threat actors to exploit the Zemana AntiMalware driver and terminate antivirus processes.,9,True,False
+T1588.002,Tool,SystemBC Multi-purpose malware that Akira threat actors use as both a remote access trojan (RAT) and a proxy bot.,9,True,False
+T1588.002,Tool,"Cobalt Strike A commercial penetration testing framework abused by Akira threat actors for lateral movement, C2, and privilege escalation.",9,True,False
+T1588.002,Tool,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,9,True,True
+T1588.002,Tool,MEGA A cloud storage utility used by Akira threat actors as the destination for exfiltrated data.,9,True,True
+T1588.002,Tool,OpenSSH An open source SSH tool used by Akira threat actors for cross-platform remote management.,9,True,True
+T1588.002,Tool,IMPACKET A Python library that allows users to work with various network protocols.,9,True,False
+T1587.001,Malware,TLP:CLEAR FBI | CISA | DC3 | HHS Page 12 of 31 | Product ID: AA24-109A TLP:CLEAR Name Description POORTRY Malware written as a signed vulnerable Windows deriver. Akira threat actors used the malware to implement the Bring Your Own Vulnerable Driver (BYOVD) tactic.,9,True,False
+T1587.001,Malware,STONESTOP Malware that Akira threat actors used as the loader/installer for POORTRY.,9,True,False
+T1219,Remote Access Tools,SystemBC Multi-purpose malware that Akira threat actors use as both a remote access trojan (RAT) and a proxy bot.,9,True,False
+T1218.007,Msiexec,w.exe dcfa2800754e5722acf94987bb03e814edcb9acebda37df6da1987bf48e5b05e Akira ransomware encryptor.,10,True,False
+T1218.007,Msiexec,w.exe c0f706ff43936c1bb19db4f39b11129c3fc8ddafbd159852475ef99a246b2f79 Akira ransomware.,10,True,True
+T1218.007,Msiexec,w.exe 2FED7579556F01161BB1FDFD1C3E9E6C Encryption script.,10,True,True
+T1218.007,Msiexec,w.exe 08CF869A19C76CA718BA80EF73636E7BC38218B8 Akira ransomware.,10,True,True
+T1218.007,Msiexec,w.exe d5efaa22a74aab87d17f8666686b554e41fb389a Akira ransomware.,10,True,True
+T1218.007,Msiexec,w.exe C56B31C9080B993D57C100B91D096C33 Akira ransomware.,10,True,True
+T1218.007,Msiexec,1.exe Encryption script.,10,True,True
+T1218.007,Msiexec,Start.bat Encryption script.,10,True,False
+T1218.007,Msiexec,s.bat Encryption script.,10,True,False
+T1218.007,Msiexec,1.bat Encryption script.,10,True,False
+T1218.007,Msiexec,locker.exe Encryption script.,10,True,True
+T1218.007,Msiexec,Win_locker.exe Encryption script.,10,True,False
+T1218.012,Verclsid,Encryption script. level.exe Trojanized level.io malicious payload.,11,True,True
+T1218.012,Verclsid,level-windows-amd64.exe Trojanized level.io malicious payload.,11,True,True
+T1218.007,Msiexec,"powershell.exe -Command ""Get-WmiObject Win32_Shadowcopy | Remove-WmiObject""",11,True,True
+T1218.002,Control Panel,"powershell.exe -Command ""Get-WmiObject Win32_Shadowcopy | Remove-WmiObject""",11,True,True
+T1218.010,Regsvr32,"powershell.exe -Command ""Get-WmiObject Win32_Shadowcopy | Remove-WmiObject""",11,True,True
+T1218.005,Mshta,"powershell.exe -Command ""Get-WmiObject Win32_Shadowcopy | Remove-WmiObject""",11,True,True
+T1552,Unsecured Credentials,"Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ""C:\Users\<username>\AppData\Roaming\Mozilla\Firefox\Profiles\<firefox_profile_id>.defaultrelease\key4.db"" /d ""C:\Users\<username>\AppData\Roaming\Mozilla\Firefox\Profiles\<firefox_profile_id>.defaultrelease\key4.db",11,True,False
+T1552,Unsecured Credentials,"Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ""C:\Users\<username>\AppData\Local\Google\Chrome\User Data\Default\Login Data"" /d ""C:\Users\<username>\AppData\Local\Google\Chrome\User Data\Default\Login Data",11,True,False
+T1553.003,SIP and Trust Provider Hijacking,"powershell.exe -Command ""Get-WmiObject Win32_Shadowcopy | Remove-WmiObject""",11,True,True
+T1553.004,Install Root Certificate,"powershell.exe -Command ""Get-WmiObject Win32_Shadowcopy | Remove-WmiObject""",11,True,True
+T1556.001,Domain Controller Authentication,"nltest /dclist: nltest /DOMAIN_TRUSTS net group ""Domain admins"" /dom net localgroup ""Administrators"" /dom",11,True,False
+T1558.003,Kerberoasting,"powershell.exe -Command ""Get-WmiObject Win32_Shadowcopy | Remove-WmiObject""",11,True,True

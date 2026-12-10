@@ -1,0 +1,60 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1593,Search Open Websites/Domains,Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.,0,True,True
+T1596.002,WHOIS,"Note: Updates to this advisory, originally published May 10, 2024, include:  November 8, 2024: The advisory was updated to reflect new TTPs employed by Black Basta affiliates, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",0,True,True
+T1597.001,Threat Intel Vendors,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1590.006,Network Security Appliances,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1592.001,Hardware,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1592.002,Software,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1597.002,Purchase Technical Data,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1592.003,Firmware,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1590.003,Network Trust Dependencies,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1591,Gather Victim Org Information,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1591.003,Identify Business Tempo,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1594,Search Victim-Owned Websites,Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1566,Phishing,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1558.003,Kerberoasting,Recent techniques include email bombing—a tactic used to send a large volume of spam emails—to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.,1,True,True
+T1592.002,Software,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1590,Gather Victim Network Information,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1590.003,Network Trust Dependencies,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1591.004,Identify Roles,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1591,Gather Victim Org Information,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1597.002,Purchase Technical Data,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1659,Content Injection,Recent techniques include email bombing—a tactic used to send a large volume of spam emails—to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.,1,True,True
+T1114.003,Email Forwarding Rule,Recent techniques include email bombing—a tactic used to send a large volume of spam emails—to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.,1,True,True
+T1114,Email Collection,Recent techniques include email bombing—a tactic used to send a large volume of spam emails—to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.,1,True,True
+T1110,Brute Force,Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—,1,True,True
+T1650,Acquire Access,Black Basta affiliates primarily use spearphishing to obtain initial access.,2,True,True
+T1212,Exploitation for Credential Access,"Starting in February 2024, Black Basta affiliates began exploiting ConnectWise vulnerability CVE-2024-1709",2,True,False
+T1056.001,Keylogging,"During this process, the actors requested the victim users download a tool for remote access, such as AnyDesk or Microsoft’s Quick Assist",2,True,True
+T1218.005,Mshta,"In October 2024, this social engineering campaign incorporated the use of Microsoft Teams to contact victims. Black Basta affiliated operators would message the victims from legitimate Microsoft Teams accounts from external organizations, posing as technical support to resolve the email spam issues.",2,True,True
+T1659,Content Injection,"Black Basta affiliates would subsequently call the victim, act as technical support, and offer to fix the issue.",2,True,False
+T1505.002,Transport Agent,"In October 2024, this social engineering campaign incorporated the use of Microsoft Teams to contact victims. Black Basta affiliated operators would message the victims from legitimate Microsoft Teams accounts from external organizations, posing as technical support to resolve the email spam issues.",2,True,True
+T1592.003,Firmware,"Cybersecurity researchers have observed affiliates conducting reconnaissance using utilities with innocuous file names such as Intel or Dell, left in the root drive C:",2,True,True
+T1053.002,At,"Cybersecurity researchers have observed affiliates conducting reconnaissance using utilities with innocuous file names such as Intel or Dell, left in the root drive C:",2,True,True
+T1608.001,Upload Malware,"During this process, the actors requested the victim users download a tool for remote access, such as AnyDesk or Microsoft’s Quick Assist",2,True,True
+T1114,Email Collection,"In May 2024, Black Basta affiliates launched a social engineering campaign in which targeted users were sent a large volume of spam email, often from legitimate sources like website registrations, email subscriptions, and other marketing content.",2,True,True
+T1078,Valid Accounts,"In some instances, affiliates have been observed abusing valid credentials.",2,True,False
+T1078.002,Valid Accounts,Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.,3,True,True
+T1068,Exploitation for Privilege Escalation,"Black Basta affiliates have also exploited ZeroLogon (CVE-2020-1472 [CWE- 330]), NoPac (CVE-2021-42278 [CWE-20] and CVE-2021-42287 [CWE-269]), and PrintNightmare (CVE- 2021-34527 [CWE-269]) vulnerabilities for local and Windows Active Domain privilege escalation",3,True,True
+T1003.001,OS Credential Dumping,Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.,3,True,True
+T1212,Exploitation for Credential Access,"Black Basta affiliates have also exploited ZeroLogon (CVE-2020-1472 [CWE- 330]), NoPac (CVE-2021-42278 [CWE-20] and CVE-2021-42287 [CWE-269]), and PrintNightmare (CVE- 2021-34527 [CWE-269]) vulnerabilities for local and Windows Active Domain privilege escalation",3,True,True
+T1552,Unsecured Credentials,Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.,3,True,True
+T1218.005,Mshta,"Black Basta affiliates use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",3,True,False
+T1110.002,Password Cracking,Black Basta affiliates use PowerShell to disable antivirus products,3,True,False
+T1548,Abuse Elevation Control Mechanism,Black Basta affiliates use the vssadmin.exe program to delete volume shadow copies,3,True,False
+T1650,Acquire Access,"Black Basta affiliates use tools like AnyDesk, Microsoft Teams, and Microsoft Quick Assist to gain access to a victim user’s endpoint.",3,True,False
+T1556.001,Domain Controller Authentication,Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.,3,True,True
+T1056.004,Credential API Hooking,Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.,3,True,True
+T1056.001,Keylogging,"Black Basta affiliates use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",3,True,False
+T1197,BITS Jobs,utility that manages downloads/uploads between a client and server by using the Background Intelligent Transfer Service (BITS) to perform asynchronous file transfers.,4,True,True
+T1071.002,File Transfer Protocols,"WinSCP Windows Secure Copy is a free and open source SSH File Transfer Protocol, File Transfer Protocol, WebDAV, Amazon S3, and secure copy protocol client.",4,True,True
+T1608.002,Upload Tool,Black Basta affiliates have used it to transfer data from a compromised network to actor-controlled accounts.,4,True,True
+T1570,Lateral Tool Transfer,Cobalt Strike A penetration testing tool used by security professions to test the security of networks and systems. Black Basta affiliates have used it to assist with lateral movement and file execution.,4,True,True
+T1105,Ingress Tool Transfer,Black Basta affiliates have used it to assist with lateral movement and file execution.,4,True,True
+T1554,Compromise Host Software Binary,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets. Black Basta affiliates have used it to aid in privilege escalation.,4,True,True
+T1133,External Remote Services,PSExec A tool designed to run programs and execute commands on remote systems.,4,True,True
+T1021,Remote Services,PSExec A tool designed to run programs and execute commands on remote systems.,4,True,True
+T1219,Remote Access Tools,"ScreenConnect Remote support, access, and meeting software that allows users to control devices remotely over the internet.",4,True,True
+T1219.002,Remote Desktop Software,"Splashtop Remote desktop software that allows remote access to devices for support, access, and collaboration.",4,True,True
+T1072,Software Deployment Tools,Cobalt Strike A penetration testing tool used by security professions to test the security of networks and systems. Black Basta affiliates have used it to assist with lateral movement and file execution.,4,True,True
+T1588.002,Tool,Black Basta affiliates have used it to transfer data from a compromised network to actor-controlled accounts.,4,True,True

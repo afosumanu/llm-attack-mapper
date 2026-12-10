@@ -1,0 +1,69 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1591,Gather Victim Org Information,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity; the name of the submitting company or organization; and a designated point of contact.",0,True,True
+T1590,Gather Victim Network Information,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity; the name of the submitting company or organization; and a designated point of contact.",0,True,True
+T1592,Gather Victim Host Information,"When available, please include the following information regarding the incident: date, time, and location of the incident; type of activity; number of people affected; type of equipment used for the activity; the name of the submitting company or organization; and a designated point of contact.",0,True,True
+T1594,Search Victim-Owned Websites,"Note: This joint Cybersecurity Advisory is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors. These #StopRansomware advisories include recently and historically observed tactics, techniques, and ",0,True,True
+T1650,Acquire Access,Ghost actors use publicly available code to exploit Common Vulnerabilities and Exposures (CVEs) and gain access to internet facing servers.,1,True,True
+T1587.001,Malware,"Samples of ransomware files Ghost used during attacks are: Cring.exe, Ghost.exe, ElysiumO.exe, and Locker.exe.",1,True,True
+T1592.002,Software,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,"Their methodology includes leveraging vulnerabilities in Fortinet FortiOS appliances (CVE-2018-13379), servers running",1,True,True
+T1587.004,Exploits,Ghost actors use publicly available code to exploit Common Vulnerabilities and Exposures (CVEs) and gain access to internet facing servers.,1,True,True
+T1590.003,Network Trust Dependencies,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,True,True
+T1592.004,Client Configurations,"Their methodology includes leveraging vulnerabilities in Fortinet FortiOS appliances (CVE-2018-13379), servers running",1,True,True
+T1594,Search Victim-Owned Websites,"Names associated with this group include Ghost, Cring, Crypt3r, Phantom, Strike, Hello, Wickrme, HsHarada, and Rapture.",1,True,True
+T1595.002,Vulnerability Scanning,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,True,True
+T1596,Search Open Technical Databases,"Their methodology includes leveraging vulnerabilities in Fortinet FortiOS appliances (CVE-2018-13379), servers running",1,True,True
+T1590,Gather Victim Network Information,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,True,True
+T1592,Gather Victim Host Information,"Their methodology includes leveraging vulnerabilities in Fortinet FortiOS appliances (CVE-2018-13379), servers running",1,True,True
+T1218.007,Msiexec,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1218.007,Msiexec,Ghost frequently runs a command to disable Windows Defender on network connected devices. Options used in this command are: Set-MpPreference -DisableRealtimeMonitoring,2,True,True
+T1218.007,Msiexec,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1218.007,Msiexec,Ghost frequently runs a command to disable Windows Defender on network connected devices. Options used in this command are: Set-MpPreference -DisableRealtimeMonitoring,2,True,True
+T1218.007,Msiexec,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1218.007,Msiexec,Ghost frequently runs a command to disable Windows Defender on network connected devices. Options used in this command are: Set-MpPreference -DisableRealtimeMonitoring,2,True,True
+T1218.007,Msiexec,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1218.007,Msiexec,Ghost frequently runs a command to disable Windows Defender on network connected devices. Options used in this command are: Set-MpPreference -DisableRealtimeMonitoring,2,True,True
+T1218.007,Msiexec,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1218.007,Msiexec,Ghost frequently runs a command to disable Windows Defender on network connected devices. Options used in this command are: Set-MpPreference -DisableRealtimeMonitoring,2,True,True
+T1218.007,Msiexec,Ghost actors used their access through Cobalt Strike to display a list of running processes to determine which antivirus software is running so that it can be disabled.,2,True,False
+T1218.007,Msiexec,Ghost frequently runs a command to disable Windows Defender on network connected devices. Options used in this command are: Set-MpPreference -DisableRealtimeMonitoring,2,True,True
+T1057,Process Discovery,"Discovery Ghost actors have been observed using other built-in Cobalt Strike commands for domain account discovery, open-source tools such as “SharpShares” for network share discovery, and “Ladon 911” and “SharpNBTScan” for remote systems discovery.",3,True,False
+T1083,File and Directory Discovery,"Discovery Ghost actors have been observed using other built-in Cobalt Strike commands for domain account discovery, open-source tools such as “SharpShares” for network share discovery, and “Ladon 911” and “SharpNBTScan” for remote systems discovery.",3,True,False
+T1046,Network Service Discovery,"Discovery Ghost actors have been observed using other built-in Cobalt Strike commands for domain account discovery, open-source tools such as “SharpShares” for network share discovery, and “Ladon 911” and “SharpNBTScan” for remote systems discovery.",3,True,False
+T1080,Taint Shared Content,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,3,True,True
+T1087,Account Discovery,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,3,True,True
+T1005,Data from Local System,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,3,True,True
+T1027.010,Command Obfuscation,The associated encoded string is a base 64 PowerShell command that always begins with: powershell -nop -w hidden -encodedcommand JABzAD0ATgBlAHcALQBPAGIAagBlAGMAdAAgAEkATwAuAE0AZQBtAG8AcgB5AFMAdAByAGUAYQBtACgALA BbAEMAbwBuAHYAZQByAHQAXQA6ADoARgByAG8AbQBCAGEAcwBlADYANABTAHQAcgBpAG4AZwAoACIA…,3,True,True
+T1027.009,Embedded Payloads,"This string decodes to “$s=New-Object IO.MemoryStream(,[Convert]::FromBase64String(“” and is involved with the execution of Cobalt Strike in memory on the target machine.",3,True,True
+T1070.004,File Deletion,"In cases where lateral movement attempts are unsuccessful, Ghost actors have been observed abandoning an attack on a victim.",3,True,True
+T1567.003,Exfiltration to Text Storage Sites,Exfiltration Ghost ransom notes often claim exfiltrated data will be sold if a ransom is not paid.,3,True,True
+T1587.001,Malware,"Ghost actors rely heavily on Cobalt Strike Beacon malware and Cobalt Strike Team Servers for command and control (C2) operations, which function using hypertext transfer protocol (HTTP) and hypertext transfer protocol secure (HTTPS).",3,True,False
+T1218.008,Odbcconf,"Ghost actors rely heavily on Cobalt Strike Beacon malware and Cobalt Strike Team Servers for command and control (C2) operations, which function using hypertext transfer protocol (HTTP) and hypertext transfer protocol secure (HTTPS).",3,True,False
+T1588.001,Malware,"Ghost actors use Cring.exe, Ghost.exe, ElysiumO.exe, and Locker.exe, which are all ransomware executables that share similar functionality.",4,True,True
+T1027.009,Embedded Payloads,SharpShares.exe,4,True,True
+T1102.003,One-Way Communication,"For example, http://xxx.xxx.xxx.xxx:80/Google.com where xxx.xxx.xxx.xxx represents the C2 server’s IP address.",4,True,True
+T1584.004,Server,"For example, http://xxx.xxx.xxx.xxx:80/Google.com where xxx.xxx.xxx.xxx represents the C2 server’s IP address.",4,True,True
+T1102,Web Service,"For example, http://xxx.xxx.xxx.xxx:80/Google.com where xxx.xxx.xxx.xxx represents the C2 server’s IP address.",4,True,True
+T1566.001,Spearphishing Attachment,Note: Table 2 contains a list of Ghost ransom email addresses.,4,True,True
+T1566.002,Spearphishing Link,Note: Table 2 contains a list of Ghost ransom email addresses.,4,True,True
+T1586.002,Email Accounts,"Some examples of emails services that Ghost actors have been observed using are Tutanota, Skiff, ProtonMail, Onionmail, and Mailfence.",4,True,True
+T1589.002,Email Addresses,Note: Table 2 contains a list of Ghost ransom email addresses.,4,True,True
+T1592.003,Firmware,Various file extensions and system folders are excluded during the encryption process to avoid encrypting files that would render targeted devices inoperable.,4,True,False
+T1592.004,Client Configurations,Various file extensions and system folders are excluded during the encryption process to avoid encrypting files that would render targeted devices inoperable.,4,True,False
+T1590.002,DNS,"For example, http://xxx.xxx.xxx.xxx:80/Google.com where xxx.xxx.xxx.xxx represents the C2 server’s IP address.",4,True,True
+T1021.002,SMB/Windows Admin Shares,github[.]com/mitchmoser/SharpShares SharpZeroLogon.exe SharpZeroLogon.exe attempts to exploit CVE-2020-1472 and is run against a target Domain Controller.,5,True,True
+T1087,Account Discovery,"SpnDump.exe SpnDump.exe is used to list service principal name identifiers, which Ghost actors use for service and hostname enumeration.",5,True,True
+T1087.002,Domain Account,"SpnDump.exe SpnDump.exe is used to list service principal name identifiers, which Ghost actors use for service and hostname enumeration.",5,True,True
+T1218.003,CMSTP,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",5,True,True
+T1218.012,Verclsid,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",5,True,True
+T1021,Remote Services,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",5,True,True
+T1590.001,Domain Properties,SharpGPPPass.exe SharpGPPPass.exe attempts to exploit CVE-2014-1812 and targets XML files created through Group Policy Preferences that may contain passwords.,5,True,True
+T1590.002,DNS,HFS (HTTP File Server) A portable web server program that Ghost actors use to host files for remote access and exfiltration.,5,True,True
+T1592.003,Firmware,BadPotato.exe BadPotato.exe is an exploitation tool used for privilege escalation.,5,True,True
+T1592.004,Client Configurations,BadPotato.exe BadPotato.exe is an exploitation tool used for privilege escalation.,5,True,True
+T1592.002,Software,BadPotato.exe BadPotato.exe is an exploitation tool used for privilege escalation.,5,True,True
+T1595.001,Scanning IP Blocks,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",5,True,True
+T1027.003,Steganography,Ghost actors began using TOX IDs in ransom notes as an alternative method for communicating with victims.,6,True,True
+T1036.008,Masquerade File Type,For example: EFE31926F41889DBF6588F27A2EC3A2D7DEF7D2E9E0A1DEFD39B976A49C11F0E19E03998DBDA and E83CD54EAAB0F31040D855E1ED993E2AC92652FF8E8742D3901580339D135C6EBCD71002885B.,6,True,True
+T1027.009,Embedded Payloads,For example: EFE31926F41889DBF6588F27A2EC3A2D7DEF7D2E9E0A1DEFD39B976A49C11F0E19E03998DBDA and E83CD54EAAB0F31040D855E1ED993E2AC92652FF8E8742D3901580339D135C6EBCD71002885B.,6,True,True
+T1552,Unsecured Credentials,For example: EFE31926F41889DBF6588F27A2EC3A2D7DEF7D2E9E0A1DEFD39B976A49C11F0E19E03998DBDA and E83CD54EAAB0F31040D855E1ED993E2AC92652FF8E8742D3901580339D135C6EBCD71002885B.,6,True,True
