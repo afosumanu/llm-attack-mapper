@@ -1,0 +1,25 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1078.004,Web Shells,Capture login credentials using webshells on compromised Netscaler devices and append to file named netscaler.1 in the same directory as the webshell.,3,True,False
+T1098.004,Remote Services,"exploiting a public-facing networking device, such as Citrix Netscaler (CVE-2019-19781 and CVE-2023-3519), F5 BIG-IP (CVE-2022-1388), Pulse Secure/Ivanti VPNs (CVE-2024-21887), and, more recently, PanOS firewalls (CVE-2024-3400)",3,True,True
+T1059.001,Command and Scripting Interpreter: Web Shell,place additional webshells on compromised devices immediately after system owners patch the exploited vulnerability.,4,True,False
+T1136,Create Account,"Create accounts on victim networks; observed names include “sqladmin$,” “adfsservice,” “IIS_Admin,” “iis-admin,” and “John McCain”.",4,True,False
+T1543.003,Scheduled Task or Query (Create),"Create malicious scheduled task SpaceAgentTaskMgrSHR in Windows/Spaceport/ task folder. This task uses a DLL side-loading technique against the signed Microsoft SysInternals executable contig.exe, which may be renamed to dllhost.ext, to load a payload from version.dll.",4,True,True
+T1543.003,Scheduled Task or Query (Create),Deployment of Meshcentral to connect with compromised servers for remote access.,4,True,False
+T1543.003,Scheduled Task or Query (Create),"For persistence and as detection and mitigation occurs, the actors create a daily Windows service task with random eight characters and attempt execution of a similarly named DLL contained in the C:\inaries\ directory. For example, a service named “test” was observed attempting to load a file at C:",4,True,False
+T1098.004,Repurpose Account,"Repurpose compromised credentials from exploiting networking devices, such as Citrix Netscaler, to log into other applications (i.e., Citrix XenDesktop).",4,True,False
+T1098.004,Repurpose Account,Repurpose administrative credentials of network administrators to log into domain controllers and other infrastructure on victim networks.,4,True,False
+T1547.005,Disable or Modify Security Software,"Use administrator credentials to disable antivirus and security software, and lower PowerShell policies to a less secure level.",4,True,False
+T1547.005,Disable or Modify Security Software,Attempt to enter security exemption tickets to the network security device or contractor to get the actor’s tools allowlisted.,4,True,False
+T1020.002,Remote Access Tools,Use a compromised administrator account to initiate a remote desktop session to another server on the network.,4,False,True
+T1005.003,Remote Services - RDP,Install “AnyDesk” remote access program as a backup access method.,5,False,False
+T1021.001,Remote Services - RDP,Install “AnyDesk” remote access program as a backup access method.,5,True,False
+T1020.001,Remote Services - RDP,Install “AnyDesk” remote access program as a backup access method.,5,True,False
+T1089.001,Web Shell,Use the open source tunneling tool Ligolo (ligolo/ligolo-ng).,5,False,False
+T1091.001,Web Shell,Use the open source tunneling tool Ligolo (ligolo/ligolo-ng).,5,False,False
+T1091.002,Web Shell,Use NGROK (ngrok[.]io) deployment to create outbound connections to a random subdomain.,5,False,False
+T1059.001,Command and Scripting Interpreter - PowerShell,attempt to start Microsoft Windows PowerShell Integrated Scripted Environment (ISE) to run the command “Invoke-WebRequest” with a URI including files.catbox[.]moe.,5,True,False
+T1033.001,System and Account Management - Discovery,Discovery  Export system registry hives and network firewall configurations on compromised servers.,5,False,False
+T1033.002,System and Account Management - Discovery,"Discovery  Exfiltrate account usernames from the victim domain controller, as well as access configuration files and logs—presumably to gather network and user account information for use in further exploitation efforts.",5,False,False
+T1074.001,Exfiltration over C2 Channel,"Exfiltration and Impact After infiltrating victim networks, the actors collaborate with ransomware affiliates (including NoEscape, Ransomhouse, and ALPHV [aka BlackCat]) in exchange for a percentage of the ransom payments by providing affiliates with access to victim networks, locking victim network",5,True,True
+T1040.001,Data from Local System,"Exfiltration and Impact After infiltrating victim networks, the actors collaborate with ransomware affiliates (including NoEscape, Ransomhouse, and ALPHV [aka BlackCat]) in exchange for a percentage of the ransom payments by providing affiliates with access to victim networks, locking victim network",5,False,True
+T1048.001,Data from Local System,"Exfiltration and Impact After infiltrating victim networks, the actors collaborate with ransomware affiliates (including NoEscape, Ransomhouse, and ALPHV [aka BlackCat]) in exchange for a percentage of the ransom payments by providing affiliates with access to victim networks, locking victim network",5,True,True

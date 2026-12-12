@@ -1,0 +1,15 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1028.001,Exploitation of Vulnerability,Exploits based on the following CVEs have been observed:  CVE-2023-3519 (CWE-94) o Citrix ADC (NetScaler) Remote Code Execution. A vulnerability exists within Citrix ADC that allows an unauthenticated attacker to trigger a stack buffer overflow of the NSPPE (NetScaler Packet Processing Engine)过程被截断,2,False,False
+T1046.001,Use of Expired or Compromised Credentials,Password spraying targets accounts compromised through data breaches.,2,False,True
+T1040.002,Data Encrypted for Impact,The end. This data contains a value which is likely part of an encryption/decryption key.,5,False,True
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,"To further inhibit system recovery, the ransomware executable typically leverages the vssadmin.exe program to delete volume shadow copies.",5,True,False
+T1028.001,Remote Services,SMBExec A tool designed to manipulate SMB services for remote code execution.,6,False,True
+T1059.001,Command and Scripting Interpreter,PSExec [S0029] A tool designed to run programs and execute commands on remote systems.,6,True,True
+T1003.001,Lateral Movement,RansomHub affiliates have used it to assist with lateral movement and file execution.,6,True,True
+T1003.002,Lateral Movement,RansomHub affiliates have used it to aid privilege escalation.,6,True,True
+T1003.003,Lateral Movement,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,True,True
+T1030.001,Data from Local System,"WinSCP Windows Secure Copy is a free and open source SSH File Transfer Protocol, File Transfer Protocol, WebDAV, Amazon S3, and secure copy protocol client. Affiliates have used it to transfer data from a compromised network to actor-controlled accounts.",6,False,True
+T1005.001,Acquire Shares,SMBExec A tool designed to manipulate SMB services for remote code execution.,6,False,True
+T1003.001,Lateral Movement,CrackMapExec Pentest Toolset Kerberoast Kerberos Brute force and Exploitation Tool,6,True,True
+T1071.004,Web-based Spyware,Web Requests http[:]//188.34.188[.]7/555/amba16.ico http[:]//188.34.188[.]7/555/bcrypt.dll http[:]//188.34.188[.]7/555/CRYPTSP.dll http[:]//188.34.188[.]7/555/en-US http[:]//188.34.188[.]7/555/NEWOFFICIALPROGRAMCAUSEOFNEWUPDATE.exe,7,True,False
+T1071.001,Web-based Malware Delivery,Web Requests http[:]//89.23.96[.]203/333/1.exe http[:]//89.23.96[.]203/333/10.exe http[:]//89.23.96[.]203/333/12.exe http[:]//89.23.96[.]203/333/2.exe http[:]//89.23.96[.]203/333/3.exe http[:]//89.23.96[.]203/333/4.exe http[:]//89.23.96[.]203/333/5.exe http[:]//89.23.96[.]203/333/6.exe http[:]//89.2,7,True,False

@@ -1,0 +1,25 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1028.001,Brute Force,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,False,False
+T1059.001,Use of Credential Dumping Tools,"The actors also obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",2,True,False
+T1021.001,Remote Services,"ALPHV Blackcat affiliates use legitimate remote access and tunneling tools, such as Plink and Ngrok [S0508].",2,True,False
+T1059.002,Use of Proxy/Ancillary Services,"ALPHV Blackcat affiliates communicate with victims via TOR [S0183], Tox, email, or encrypted applications.",2,True,False
+T1097.003,Use of Exfiltration over C2 Channel,"Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data.",2,False,True
+T1098.001,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1090.001,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.002,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.003,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.004,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.005,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.006,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1059.001,Command and Scripting Interpreter - PowerShell,Command and Control Server Domain resources.docusong[.]com,3,True,False
+T1098.009,Indicator Deletion,Anti Virus Tools Killer,3,False,True
+T1098.014,Indicator Removal on Host,Anti Virus Tools Killer,3,False,True
+T1059.002,Command and Scripting Interpreter - WMI,Command and Control Server Domain instance-qqemas-relay[.]screenconnect[.]com,3,True,True
+T1059.003,Command and Scripting Interpreter - Scheduled Task/Job,Command and Control Server Domain instance-rbjvws-relay.screenconnect[.]com,3,True,False
+T1071.001,Remote Services - RDP,SimpleHelp Remote Management tool,3,True,True
+T1021.001,Remote System Accessibility - Remote Desktop Protocol (RDP),SimpleHelp Remote Management tool,3,True,True
+T1021.002,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True
+T1021.003,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True
+T1021.004,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True
+T1021.005,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True
+T1021.006,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True

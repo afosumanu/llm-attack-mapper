@@ -1,0 +1,70 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1555.002,Credential Dumping,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,3,True,True
+T1027.001,Brute Force,"Akira threat actors gain initial access through compromised VPN credentials, potentially by using initial access brokers or brute-forcing VPN endpoints.",3,True,False
+T1555.003,Pass-the-Hash,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials.",3,True,False
+T1098.001,Credential Access,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials.",3,True,False
+T1027.002,Pass-the-Ticket,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials.",3,True,False
+T1098.002,Lateral Movement,"Akira threat actors deploy payloads to target Nutanix Acropolis Hypervisor (AHV) systems; this is the first observed instance in which Akira threat actors encrypted Nutanix AHV virtual machine (VM) disk files, indicating that they targeted hypervisors beyond the historical targeting of VMware ESXi.",3,True,False
+T1028.001,Remote Services,"Akira threat actors also use techniques that leverage external-facing services, like Remote Desktop Protocol (RDP).",3,False,False
+T1555.004,Pass-the-Session,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials.",3,True,False
+T1098.003,Token Manipulation,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials.",3,True,False
+T1098.004,Token Impersonation,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials.",3,True,False
+T1098.005,Token Relaying,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials.",3,True,False
+T1098.006,Token Forgery,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials.",3,True,False
+T1098.004,Kerberoasting,"Akira threat actors leverage post-exploitation techniques, such as Kerberoasting,8 to extract credentials stored in the process memory of the Local Security Authority Subsystem Service (LSASS)9.",4,True,False
+T1003.001,Credential Dumping,"Akira threat actors also use credential scraping tools, like Mimikatz and LaZagne, to aid in privilege escalation.",4,True,False
+T1018,Network Scanning,"For network discovery and reconnaissance, actors use tools like SoftPerfect, Advanced IP Scanner, and NetScan.",4,True,False
+T1018.001,Windows Command and Scripting Interpreter,Windows commands are used to identify domain controllers and gather information on domain trust relationships.,4,False,False
+T1028,Remote Services,"Update Nov. 13, 2025: In addition, the authoring organizations observed Akira threat actors abusing remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.",4,False,True
+T1047,Remote Code Execution,Akira threat actors leverage Impacket (an open source tool designed for network protocol manipulation) to execute the remote command wmiexec.py.,4,True,False
+T1070.001,Virtualization Host Exploitation,"To evade detection, Akira threat actors implement techniques such as uninstalling endpoint detection and response (EDR) systems.",4,False,False
+T1098.001,Credential Access,"Akira threat actors also use credential scraping tools, like Mimikatz and LaZagne, to aid in privilege escalation.",4,True,False
+T1543.003,Virtual Machine (VM) Fling,"In a reported incident, Akira threat actors bypassed Virtual Machine Disk (VMDK) file protection by temporarily powering down the domain controller’s VM, copying the VMDK files, and",4,True,True
+T1059.001,Command and Scripting Interpreter,Windows commands are used to identify domain controllers and gather information on domain trust relationships.,4,True,False
+T1543.001,Virtual Machine (VM) Fling,"In a reported incident, Akira threat actors bypassed Virtual Machine Disk (VMDK) file protection by temporarily powering down the domain controller’s VM, copying the VMDK files, and",4,True,True
+T1098.002,Pass-the-Ticket,Akira threat actors leverage Impacket (an open source tool designed for network protocol manipulation) to execute the remote command wmiexec.py.,4,True,False
+T1028.001,Remote Services,Akira threat actors have also been observed leveraging services like Veeam.Backup.MountService.exe for privilege escalation (CVE- 2024-40711).,5,False,False
+T1097,Remote Desktop Protocol (RDP),"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1028,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1029,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,True,False
+T1028.001,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1029,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,True,False
+T1028.001,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1029,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,True,False
+T1028.001,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1029,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,True,False
+T1028.001,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1029,Remote Services,"To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn. They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",5,True,False
+T1059.001,Command and Scripting Interpreter: PowerShell,Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems.,6,True,False
+T1048,Exfiltration over C2 Channel,"Akira threat actors threaten to publish exfiltrated data on the Tor network, and in some instances have called victimized companies, according to FBI reporting.",6,True,True
+T1098.004,Data Encrypted for Impact,Akira threat actors use a sophisticated hybrid encryption scheme to lock data. This involves combining a ChaCha20 stream cipher with an RSA public-key cryptosystem for a fast and secure key exchange. Encrypted files are appended with a .akira or .powerranges extension.,6,True,False
+T1070.004,Defense Evasion: Disable or Modify Tools,"To further inhibit system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems.",6,True,False
+T1040,Indicator Removal on Host,"To further inhibit system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems.",6,True,False
+T1048,Exfiltration over C2 Channel,"Akira threat actors threaten to publish exfiltrated data on the Tor network, and in some instances have called victimized companies, according to FBI reporting.",6,True,True
+T1090,Lateral Movement,"The Akira ransom note provides each company with a unique code and instructions to contact the threat actors via a .onion URL, which is accessible through the Tor network.",6,True,False
+T1040,Indicator Removal on Host,"To further inhibit system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems.",6,True,False
+T1018.001,Port Scanning,Akira threat actors use the tool maliciously for reconnaissance.,9,False,False
+T1091.004,Secure Connection Establishment: Reverse Proxy,Akira threat actors maliciously use this tool to create secure tunnels to servers they use for data exfiltration.,9,False,False
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,PSEXESVC.exe A Windows executable file potentially used by Akira threat actors for remote execution and payload deployments.,9,True,False
+T1059.003,Command and Scripting Interpreter: PowerShell,PowerTool A tool used by Akira threat actors to exploit the Zemana AntiMalware driver and terminate antivirus processes.,9,True,False
+T1059.004,Command and Scripting Interpreter: Custom,PowerTool A tool used by Akira threat actors to exploit the Zemana AntiMalware driver and terminate antivirus processes.,9,True,False
+T1059.005,Command and Scripting Interpreter: Windows Management Instru,Vssadmin.exe A Windows executable used by Akira threat actors to delete VSS copies.,9,True,False
+T1059.006,Command and Scripting Interpreter: Custom,SharpDomainSpray A password spraying tool used by Akira threat actors.,9,True,True
+T1021.001,Remote Services: Remote Desktop Protocol (RDP),PSEXESVC.exe A Windows executable file potentially used by Akira threat actors for remote execution and payload deployments.,9,True,False
+T1021.002,Remote Services: Remote Desktop Protocol (RDP) - Other,PuTTY/PSCP Variants of Secure Copy Protocol (SCP)/SFTP tools that can be used for data exfiltration or remote management.,9,True,False
+T1021.003,Remote Services: Remote Desktop Protocol (RDP) - Other,OpenSSH An open source SSH tool used by Akira threat actors for cross-platform remote management.,9,True,True
+T1021.004,Remote Services: Remote Desktop Protocol (RDP) - Other,"CLOUDFLARED A legitimate, publicly available command-line client for Cloudflare Tunnel, a tunneling daemon that serves as a proxy for traffic from the Cloudflare network to the endpoints.",9,True,True
+T1021.005,Remote Services: Remote Desktop Protocol (RDP) - Other,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,9,True,True
+T1059.001,Command and Scripting Interpreter - PowerShell,Veeam-Get-Creds.ps1 18051333e658c4816ff3576a2e9d97fe2a1196ac0 ea5ed9ba386c46defafdb88 PowerShell script for obtaining and decrypting accounts from Veeam servers.,10,True,False
+T1003.002,Exfiltration Over Alternative Protocol - FTP,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1003.003,Exfiltration Over Alternative Protocol - HTTP,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1003.004,Exfiltration Over Alternative Protocol - HTTPS,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1003.005,Exfiltration Over Alternative Protocol - SMTP,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1003.006,Exfiltration Over Alternative Protocol - Other,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1005,Query Registry,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1006,File and Directory Permissions Modification,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1007,System Information Discovery,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1008,System Network Configuration Discovery,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1009,System Owner/Operator Information Discovery,N/A (Not explicitly mentioned in the excerpt),10,False,False
+T1010,Process Discovery,N/A (Not explicitly mentioned in the excerpt),10,True,False
+T1069.001,Discovery: Query Registry,net localgroup “Administrators” /dom,11,True,True

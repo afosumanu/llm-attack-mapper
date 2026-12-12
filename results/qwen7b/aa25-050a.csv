@@ -1,0 +1,32 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1262.001,Exploit Public-Facing Application,The FBI has observed Ghost actors obtaining initial access to networks by exploiting public facing applications that are associated with multiple CVEs.,1,False,False
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,Execution Ghost actors have been observed uploading a web shell to a compromised server and leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,True,True
+T1059.002,Command and Scripting Interpreter: PowerShell,Execution Ghost actors have been observed uploading a web shell to a compromised server and leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,True,True
+T1059.004,Command and Scripting Interpreter: WMI Command Shell,N/A (not explicitly mentioned in the excerpt),2,True,False
+T1003.002,System Owner/User Discovery,N/A (not explicitly mentioned in the excerpt),2,True,False
+T1003.003,System Information Discovery,Persistence Ghost actors sporadically create new local and domain accounts and change passwords for existing accounts.,2,True,False
+T1003.004,Network Service Discovery,N/A (not explicitly mentioned in the excerpt),2,True,False
+T1003.005,System Information Discovery: System Logs,N/A (not explicitly mentioned in the excerpt),2,True,False
+T1003.006,System Information Discovery: System Network Information,N/A (not explicitly mentioned in the excerpt),2,True,False
+T1003.007,System Information Discovery: System Network Configuration,N/A (not explicitly mentioned in the excerpt),2,True,False
+T1003.008,System Information Discovery: System Network Services,N/A (not explicitly mentioned in the excerpt),2,True,False
+T1003.009,System Information Discovery: System Network Services: Port,N/A (not explicitly mentioned in the excerpt),2,False,False
+T1003.010,System Information Discovery: System Network Services: Host,N/A (not explicitly mentioned in the excerpt),2,False,False
+T1003.001,Lateral Movement,Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,3,True,True
+T1021.001,Exfiltration Over Alternative Protocol,The FBI has observed limited downloading of data to Cobalt Strike Team Servers.,3,True,False
+T1059.001,Command and Scripting Interpreter: PowerShell,The associated encoded string is a base 64 PowerShell command that always begins with: powershell -nop -w hidden -encodedcommand JABzAD0ATgBlAHcALQBPAGIAagBlAGMAdAAgAEkATwAuAE0AZQBtAG8AcgB5AFMAdAByAGUAYQBtACgALA BbAEMAbwBuAHYAZQByAHQAXQA6ADoARgByAG8AbQBCAGEAcwBlADYANABTAHQAcgBpAG4AZwAoACIA… . This [,3,True,False
+T1098.001,Data from Local System,"Exfiltration Ghost ransom notes often claim exfiltrated data will be sold if a ransom is not paid. However, Ghost actors do not frequently exfiltrate a significant amount of information or files, such as intellectual property or personally identifiable information (PII), that would cause significant",3,True,True
+T1071.001,Remote Services,"Ghost actors rely heavily on Cobalt Strike Beacon malware and Cobalt Strike Team Servers for command and control (C2) operations, which function using hypertext transfer protocol (HTTP) and hypertext transfer protocol secure (HTTPS) .",3,True,True
+T1059.001,Using Proxy Servers,"Ghost actors use an unauthorized version of Cobalt Strike, which includes the use of IOX, an open-source proxy, to establish a reverse proxy to a Ghost C2 server from an internal victim device.",4,True,False
+T1048,Proxy-Aware Adversary,"Ghost actors use an unauthorized version of Cobalt Strike, which includes the use of IOX, an open-source proxy, to establish a reverse proxy to a Ghost C2 server from an internal victim device.",4,True,False
+T1497,Data Encrypted for Impact,Ghost variants can be used to encrypt specific directories or the entire system’s storage. The nature of executables’ operability is based on command line arguments used when executing the ransomware file. Various file extensions and system folders are excluded during the encryption process to avoid,4,True,False
+T1090.004,Data Encrypted for Impact - File Deletion,Data encrypted with Ghost ransomware variants cannot be recovered without the decryption key. Ghost actors hold the encrypted data for ransom and typically demand anywhere from tens to hundreds of thousands of dollars in cryptocurrency in exchange for decryption software.,4,True,False
+T1070.004,Data Encrypted for Impact - System Compromise,Data encrypted with Ghost ransomware variants cannot be recovered without the decryption key. Ghost actors hold the encrypted data for ransom and typically demand anywhere from tens to hundreds of thousands of dollars in cryptocurrency in exchange for decryption software.,4,True,False
+T1074.003,Data Encrypted for Impact - System Compromise - Clear Event,"These ransomware payloads clear Windows Event Logs, disable the Volume Shadow Copy Service, and delete shadow copies to inhibit system recovery attempts.",4,False,False
+T1566,Ransomware,"Ghost actors use Cring.exe, Ghost.exe, ElysiumO.exe, and Locker.exe, which are all ransomware executables that share similar functionality.",4,True,True
+T1018.001,Network Share Discovery,SharpShares is used to enumerate accessible network shares in a domain.,5,False,False
+T1097.004,Service Principal Name (SPN) Discovery,"SpnDump.exe is used to list service principal name identifiers, which Ghost actors use for service and hostname enumeration.",5,False,True
+T1010.001,Port Scan,"A compiled version of SharpNBTScan, a NetBIOS scanner. Ghost actors use this tool for hostname and IP address enumeration.",5,False,True
+T1028.001,Exploitation for Privilege Escalation,BadPotato.exe is an exploitation tool used for privilege escalation.,5,False,True
+T1028.002,Exploitation for Privilege Escalation,God.exe is a compiled version of GodPotato and is used for privilege escalation.,5,False,True
+T1132.001,Web Shell,"Web Shell, a backdoor installed on a web server that allows for the execution of commands and facilitates persistent access.",5,True,False

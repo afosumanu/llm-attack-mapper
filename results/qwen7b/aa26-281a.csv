@@ -1,0 +1,57 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1012.003,Cross-Site Scripting (XSS),"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers.",0,False,False
+T1098.004,Password Spraying,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers.",0,True,False
+T1028,Valid Accounts,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers.",0,False,False
+T1573.003,Exfiltration Over Alternative Protocol,while establishing persistence through VPN software and exfiltrating emails and credentials using scripts.,0,False,True
+T1543.003,Exfiltration Over Encrypted Channel,while establishing persistence through VPN software and exfiltrating emails and credentials using scripts.,0,True,True
+T1543.001,Exfiltration Over Non-Standard Port,while establishing persistence through VPN software and exfiltrating emails and credentials using scripts.,0,True,True
+T1099.003,Persistence via Valid Accounts,while establishing persistence through VPN software and exfiltrating emails and credentials using scripts.,0,False,True
+T1018.001,Port Scan,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications, including: BBScan, dirsearch, Fscan, ksubdomain, masscan, NMAP, OneForAll, ShuiZe, and wpscan.",3,False,False
+T1018.001,Port and Service Scanning,"When scanning websites with dirsearch, the threat actors attempt to enumerate PHP and ASP (.NET) pages.",4,False,True
+T1588,Web Application Scanning,"MicroScan As early as 2017, these threat actors have also used a malicious application known as “MicroScan.” This Python-based web application contains over 1,300 penetration testing scripts written to scan websites for specific vulnerabilities.",4,True,True
+T1190,Web Shell,"MicroScan As early as 2017, these threat actors have also used a malicious application known as “MicroScan.” This Python-based web application contains over 1,300 penetration testing scripts written to scan websites for specific vulnerabilities.",4,True,True
+T1192,XSS,"Additionally, the threat actors have used JavaScript and HTML code to execute cross-site scripting (XSS) attacks.",4,False,True
+T1190.001,Web-based Exfiltration,"The .zip file’s contents originate from encoded bytes within the XSS payload and contain the executable file live700_v1.exe. Analysis of live700_v1.exe demonstrated the executable begins a process named DiagTrack.exe, which shares its name with legitimate Windows software . DiagTrack.exe then ... ex",5,False,False
+T1003.001,Exfiltration Over Alternative Protocol,"DiagTrack.exe then establishes encrypted communications over the HTTP protocol with the domain dns.studiocloud.xyz, which the FBI attributes to Integrity Tech.",5,True,True
+T1552.003,Use of Obfuscated Files or Information,The .zip file’s contents originate from encoded bytes within the XSS payload and contain the executable file live700_v1.exe.,5,True,True
+T1552.001,Use of Encrypted Channels,"DiagTrack.exe then establishes encrypted communications over the HTTP protocol with the domain dns.studiocloud.xyz, which the FBI attributes to Integrity Tech.",5,True,True
+T1098.001,External Exfiltration via Compromised Host,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration.",5,True,True
+T1589.001,Use of Exfiltration Tools,"EBurst The threat actors use EBurst, an open source Python-based tool, to target accounts in the Microsoft Office365 Cloud environment.",5,True,True
+T1003.002,Exfiltration Over Encrypted Channels,"DiagTrack.exe then establishes encrypted communications over the HTTP protocol with the domain dns.studiocloud.xyz, which the FBI attributes to Integrity Tech.",5,True,True
+T1555.001,Use of Proxy Servers,"To establish persistence, the threat actors install virtual private network (VPN) software clients on victim devices to obfuscate command and control (C2) communications or other actions, further preventing victims from attributing malicious network activity.",5,True,True
+T1021.001,Virtualization,"To establish persistence, the threat actors install virtual private network (VPN) software clients on victim devices to obfuscate command and control (C2) communications or other actions, further preventing victims from attributing malicious network activity.",5,True,True
+T1059.001,Command and Scripting Interpreter,"To establish persistence, the threat actors install virtual private network (VPN) software clients on victim devices to obfuscate command and control (C2) communications or other actions, further preventing victims from attributing malicious network activity.",5,True,True
+T1573.001,Use of Proxy Servers for C2,"To establish persistence, the threat actors install virtual private network (VPN) software clients on victim devices to obfuscate command and control (C2) communications or other actions, further preventing victims from attributing malicious network activity.",5,True,True
+T1021.002,Virtualization Host,"To establish persistence, the threat actors install virtual private network (VPN) software clients on victim devices to obfuscate command and control (C2) communications or other actions, further preventing victims from attributing malicious network activity.",5,True,True
+T1059.001,Command and Scripting Interpreter,The FBI observed the threat actors creating a bot using the PHP script Curlc4.txt to obtain emails from victims.,6,True,False
+T1041.001,Exfiltration over C2 Channel,"The script uploaded emails to a remote server, obfuscating many of the directories and files it created, and changed the name of the child process to crypto.",6,False,False
+T1021.001,Data from Local System,The FBI observed the threat actors downloading databases or manually pulling data from the victim emails.,6,True,False
+T1043.001,Exfiltration Over Non-C2 Channel,The script downloaded the original file from https://upl.natcloudservice[.]com using IP address 149.28.132[.]137.,6,False,False
+T1044.001,Data from Local System,The FBI observed the threat actors downloading databases or manually pulling data from the victim emails.,6,False,False
+T1021.002,Data from Local System,The FBI observed the threat actors downloading databases or manually pulling data from the victim emails.,6,True,False
+T1041.002,Exfiltration over C2 Channel,"The script uploaded emails to a remote server, obfuscating many of the directories and files it created, and changed the name of the child process to crypto.",6,False,False
+T1044.002,Data from Local System,The FBI observed the threat actors downloading databases or manually pulling data from the victim emails.,6,False,False
+T1059.001,Command and Scripting Interpreter: Remote Command,The script stored the second command-line argument in a variable saved to the targeted system.,7,True,True
+T1105,Remote File Copy,The script searched the directories listed in Table 1 until it found a writeable one.,7,True,True
+T1132,Remote System Information,The file used the Directory Replication Service to retrieve data from the victim’s AD.,7,True,False
+T1041.001,Remote Code Execution: Web Shell,"The following is a list of unique strings found in the script:  $dir/storage/fm/.run;  $dir/.run;  public $password='jh4jnryw76ikmh';  public $file='/var/tmp/.sess.zip';  https://upl.natcloudservice[.]com.ews;  public $key='rhnr5m54pk65wertc';  $this->enc=""r"";this->cipher=""rc4"";this->iv=""""; T",7,False,True
+T1136,Remote Service Management,The file used the Directory Replication Service to retrieve data from the victim’s AD.,7,True,False
+T1133,Remote System Discovery,The file used the Directory Replication Service to retrieve data from the victim’s AD.,7,True,False
+T1071.001,Remote System Discovery: Active Directory,The file used the Directory Replication Service to retrieve data from the victim’s AD.,7,True,False
+T1071.002,Remote System Discovery: DNS,The file used the Directory Replication Service to retrieve data from the victim’s AD.,7,True,False
+T1071.003,Remote System Discovery: Group Policy,The file used the Directory Replication Service to retrieve data from the victim’s AD.,7,True,False
+T1071.004,Remote System Discovery: Kerberos,The file used the Directory Replication Service to retrieve data from the victim’s AD.,7,True,False
+T1071.005,Remote System Discovery: LDAP,The file used the Directory Replication Service to retrieve data from the victim’s AD.,7,True,False
+T1071.006,Remote System Discovery: NetBIOS,The file used the Directory Replication Service to retrieve data from the victim’s AD.,7,False,False
+T1003.004,Exfiltration Over Alternative Protocol,The threat actors use a command-line utility office-cli to continuously target and access Microsoft Outlook 365 email accounts to exfiltrate emails across different time periods.,8,True,True
+T1059.001,Command and Scripting Interpreter: Bash,The FBI observed the threat actors executing office-cli from the command line or by running it from a Bash script.,8,True,True
+T1059.003,Command and Scripting Interpreter: Command Line,The FBI observed the threat actors executing office-cli from the command line or by running it from a Bash script.,8,True,True
+T1020.001,Configuration Discovery,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,True,True
+T1020.002,Data from Local System,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,False,True
+T1020.003,Data from Local System: Configuration Files,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,False,True
+T1020.004,Data from Local System: Credentials,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,False,True
+T1020.005,Data from Local System: Network Configuration,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,False,True
+T1020.006,Data from Local System: System Information,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,False,True
+T1020.007,Data from Local System: User Account Information,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,False,True
+T1020.008,Data from Local System: User Configuration,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,False,True
+T1020.009,Data from Local System: User Environment,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,False,True

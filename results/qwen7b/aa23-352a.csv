@@ -1,0 +1,49 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1555.001,Credential Dumping,"Actors also use tools like GMER, IOBit, and PowerTool to disable anti-virus software and remove log files.",2,True,False
+T1028.001,Remote Services,Play ransomware actors have been observed using external-facing services such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN) for initial access.,2,False,True
+T1097.001,Proxy Execution,Play ransomware actors have been observed using external-facing services such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN) for initial access.,2,False,True
+T1043.001,External Component,Play ransomware actors have been observed using external-facing services such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN) for initial access.,2,False,True
+T1098.001,Remote Code Execution,"Multiple ransomware groups, including initial access brokers with ties to Play ransomware operators, exploited CVE-2024-57727 in remote monitoring and management (RMM) tool SimpleHelp to conduct remote code execution at many U.S.-based entities following the vulnerabilities’ disclosure on 16 January",2,True,True
+T1059.001,Command and Scripting Interpreter,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",2,True,True
+T1028.001,Remote Services,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",2,False,True
+T1078.001,System Binary Proxy Execution,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",2,True,True
+T1003.001,Pass the Hash,"Once established on a network, the ransomware actors search for unsecured credentials and use the Mimikatz credential dumper to gain domain administrator access.",2,True,False
+T1059.002,Remote Services,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",2,True,True
+T1028.001,Remote Services,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",2,False,True
+T1059.001,Command and Scripting Interpreter,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",2,True,True
+T1021.001,Data Compressed,like WinRAR to compress files into .RAR format for exfiltration.,3,True,True
+T1098.001,Exfiltration Over C2 Channel,The actors then use WinSCP to transfer data from a compromised network to actor-controlled accounts.,3,True,True
+T1040.001,Data Encrypted,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,False,True
+T1098.004,Data Encrypted for Exfiltration,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,True,True
+T1040.002,Data Encrypted for Persistence,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,False,True
+T1098.002,Data Encrypted for Command and Control,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,True,True
+T1098.003,Data Encrypted for Command and Control,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,True,True
+T1040.003,Data Encrypted for Command and Control,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,False,True
+T1040.004,Data Encrypted for Command and Control,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,False,True
+T1040.005,Data Encrypted for Command and Control,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,False,True
+T1040.006,Data Encrypted for Command and Control,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,False,True
+T1040.007,Data Encrypted for Command and Control,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,False,True
+T1059.001,Command and Scripting Interpreter - PowerShell,"PowerShell A cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",4,True,True
+T1003.003,System Information Discovery - Query Active Directory,AdFind Used to query and retrieve information from Active Directory. Bloodhound Used to query and retrieve information from Active Directory.,4,True,True
+T1003.004,System Information Discovery - Query AD for Group Membership,AdFind Used to query and retrieve information from Active Directory. Bloodhound Used to query and retrieve information from Active Directory.,4,True,True
+T1021.001,Execution of Command or Script - PsExec,PsExec A tool designed to run programs and execute commands on remote systems.,4,True,True
+T1021.003,Execution of Command or Script - PowerShell,"PowerShell A cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",4,True,True
+T1027.001,Lateral Movement - PsExec,Play ransomware actors have used it to assist with lateral movement and file execution.,4,True,True
+T1027.003,Lateral Movement - PowerShell,Play ransomware actors have used it to assist with lateral movement and file execution.,4,True,True
+T1003.001,System Information Discovery - System Information,Play ransomware actors have used it to assist with lateral movement and file execution.,4,True,True
+T1003.002,System Information Discovery - System Network Information,Play ransomware actors have used it to assist with lateral movement and file execution.,4,True,True
+T1003.004,System Information Discovery - Query AD for Group Membership,Play ransomware actors have used it to assist with lateral movement and file execution.,4,True,True
+T1003.005,System Information Discovery - System Network Configuration,Play ransomware actors have used it to assist with lateral movement and file execution.,4,True,True
+T1003.006,System Information Discovery - System Service Discovery,Play ransomware actors have used it to assist with lateral movement and file execution.,4,True,True
+T1021.001,Data from Remote Systems,Play ransomware actors have used it to transfer data from a compromised network to actor-controlled accounts.,5,True,True
+T1016,Port Knocking,Plink Used to establish persistent SSH tunnels.,5,True,True
+T1059.001,Command and Scripting Interpreter: Remote Execution,Nltest Used by Play ransomware actors for network discovery.,5,True,True
+T1546.002,Privilege Escalation: Modify Registry,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1546.003,Privilege Escalation: Modify Object Permissions,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1546.004,Privilege Escalation: Modify Registry Key Permissions,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1546.005,Privilege Escalation: Modify File Permissions,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1546.006,Privilege Escalation: Modify File Ownership,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1546.007,Privilege Escalation: Modify File Attributes,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1546.008,Privilege Escalation: Modify File ACLs,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1546.009,Privilege Escalation: Modify File Ownership and Permissions,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1546.010,Privilege Escalation: Modify File Ownership and Attributes,Process Hacker Used to enumerate running processes on a system.,5,True,True

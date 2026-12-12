@@ -1,0 +1,30 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1018.001,Port and Service Scanning,"Unit 29155 cyber actors leveraged both Acunetix and Nmap to identify open ports, services, and vulnerabilities for networks.",3,False,False
+T1018.003,Network Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.,3,False,True
+T1018.004,Service Discovery,Unit 29155 cyber actors further used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1018.005,Network Mapping,Unit 29155 cyber actors used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1018.006,Network Traffic Analysis,Unit 29155 cyber actors used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1018.007,Network Traffic Capture,Unit 29155 cyber actors used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1018.008,Network Traffic Decryption,Unit 29155 cyber actors used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1018.009,Network Traffic Obfuscation,Unit 29155 cyber actors used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1018.010,Network Traffic Encryption,Unit 29155 cyber actors used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1018.011,Network Traffic Tampering,Unit 29155 cyber actors used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1018.012,Network Traffic Interception,Unit 29155 cyber actors used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1018.013,Network Traffic Analysis,Unit 29155 cyber actors used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines.,3,False,False
+T1059.001,Command and Scripting Interpreter: PowerShell,"Cyber actors performed lateral movement from compromised web servers to exploit a corporate Microsoft Windows network, commonly using psexec.py from the Impacket framework. The script secretsdump.py from the Impacket framework was used to obtain domain credentials.",6,True,True
+T1132.003,Reverse Shell,A reverse shell over HTTPS was used to communicate over listening host on port 8081.,6,False,True
+T1046.001,Port Knocking,Nmap scans on localized web servers.,6,False,True
+T1028.001,Lateral Movement,"Cyber actors performed lateral movement from compromised web servers to exploit a corporate Microsoft Windows network, commonly using psexec.py from the Impacket framework.",6,False,True
+T1588.001,Access Broker,Cyber actors may have used Raspberry Robin malware in the role of an access broker.,6,True,False
+T1005.001,Pass the Hash,The script secretsdump.py from the Impacket framework was used to obtain domain credentials.,6,False,True
+T1552.001,Credential Access,The script secretsdump.py from the Impacket framework was used to obtain domain credentials.,6,True,True
+T1566.001,Credential Dumping,The script secretsdump.py from the Impacket framework was used to obtain domain credentials.,6,True,True
+T1555.001,Brute Force,Cyber actors targeted victims’ Microsoft Outlook Web Access (OWA) infrastructure with password spraying to obtain valid usernames and passwords.,6,True,False
+T1021.001,DNS Tunneling,"Using Domain Name System (DNS) tunneling tools, such as dnscat/2 and Iodine, to tunnel IPv4 network traffic.",7,True,False
+T1090.004,Proxy,Configuring a proxy within the victim infrastructure and executing commands within the network via ProxyChains.,7,True,True
+T1573.001,Proxy for Evading Network Defense,ProxyChains—a tool used to route internal traffic through a series of proxies —has been used to provide further anonymity and modify system configuration to force network traffic through chains of SOCKS5 proxies and respective ports.,7,True,False
+T1021.003,DNS Tunneling,"Using Domain Name System (DNS) tunneling tools, such as dnscat/2 and Iodine, to tunnel IPv4 network traffic.",7,True,False
+T1573.001,Proxy for Evading Network Defense,ProxyChains—a tool used to route internal traffic through a series of proxies —has been used to provide further anonymity and modify system configuration to force network traffic through chains of SOCKS5 proxies and respective ports.,7,True,False
+T1090.004,Proxy,"The use of the following ports for proxying: 1080, 1333, 13381, 13391, 13666, 13871, 1448, 1888, 3130, 3140, 4337, 50001, 8079.",7,True,False
+T1090.003,SOCKS Proxy,Using the GOST open source tunneling tool (via SOCKS5 proxy) named java.,7,True,False
+T1059.001,Command and Scripting Interpreter,usr/local/www/apache24 /data/-redacted- /plugins/extension/10ooml a/10oomla.php if (isset($ POST [,8,True,True

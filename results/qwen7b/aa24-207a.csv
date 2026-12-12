@@ -1,0 +1,53 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1210.001,Exploitation of Remote Services,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",1,False,True
+T1543.003,Scheduled Task/Job,"The actors then employ standard system discovery and enumeration techniques, establish persistence using Scheduled Tasks, and perform privilege escalation using common credential stealing tools such as Mimikatz.",1,True,True
+T1003.001,Pass the Hash,"The actors then employ standard system discovery and enumeration techniques, establish persistence using Scheduled Tasks, and perform privilege escalation using common credential stealing tools such as Mimikatz.",1,True,True
+T1021.001,Remote Services,"The actors deploy and leverage custom malware implants, remote access tools (RATs), and open source tooling for execution, lateral movement, and data exfiltration.",1,True,True
+T1078.001,Exfiltration Over Alternative Protocol,"The actors deploy and leverage custom malware implants, remote access tools (RATs), and open source tooling for execution, lateral movement, and data exfiltration.",1,True,True
+T1566.001,Phishing,"The actors also conduct phishing activity using malicious attachments, including Microsoft Windows Shortcut File (LNK) files or HTML Application (HTA) script files inside encrypted or unencrypted zip archives.",1,True,True
+T1018.001,Publically Available Vulnerability Databases,The actors gather open source information about their victims for use in targeting and research Common Vulnerabilities and Exposures (CVEs) when published to the National Institute of Standards and Technology (NIST) National Vulnerability Database.,3,False,False
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,"They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",5,True,True
+T1059.002,Command and Scripting Interpreter: PowerShell,"They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",5,True,True
+T1003.002,Network Service Scan: Netstat,"Example commands used by the actors include the following: netstat –naop, netstat –noa",5,True,False
+T1003.001,Network Service Scan,"Example commands used by the actors include the following: netstat –naop, netstat –noa",5,True,False
+T1003.003,Network Service Discovery: Service Enumeration,"Example commands used by the actors include the following: netstat –naop, netstat –noa",5,True,False
+T1005,Execution: Windows Management Instrumentation Command Line (,"They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",5,True,True
+T1002,Execution: OS Command Execution,Example commands used by the actors include the following: C:\windows\system32\cmd.exe /c systeminfo | findstr Logon,5,False,False
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,The actors used the vssadmin command-line utility to back up a volume to retrieve a copy of the NTDS.dit file containing Active Directory data.,6,True,True
+T1018,File and Directory Permissions Modification,The authoring agencies assess the actors change settings on compromised systems to force the system to store credentials and then use the aforementioned tools to steal credentials.,6,True,True
+T1003.003,File and Directory Discovery: File and Directory Enumerators,The actors used customized file system enumeration tooling written in .NET. The tool is capable of receiving and executing command line arguments to enumerate directories and files and compress output files.,6,True,True
+T1021.001,Remote Services: SMB Protocol,"The actors also enumerate directories and files of connected devices using Server Message Block (SMB) protocol, which enables network file sharing and the ability to request services and programs from a network.",6,True,False
+T1020,Lateral Movement: Remote Services,"The actors also use system logging for discovery to move laterally. The group logs active window changes, clipboard data, and keystrokes and saves the collected logging information to the %Temp% directory.",6,True,True
+T1028.001,Remote Desktop Protocol (RDP) Lateral Movement,have also used Remote Desktop Protocol (RDP) to move laterally.,7,False,False
+T1071.006,Proxy Tunneling,"They also use tunneling tools such as 3Proxy, PLINK, and Stunnel as well as custom proxy tunneling tools to tunnel traffic over a variety of protocols from inside a network back to a C2 server.",7,False,True
+T1041.003,Data from Local System,The actors identify data for theft by enumerating files and folders across many directories and servers using command-line activity or functionality built into custom tools.,7,False,True
+T1041.001,Data from Local System,The actors identify data for theft by enumerating files and folders across many directories and servers using command-line activity or functionality built into custom tools.,7,False,True
+T1040.003,Data Staging,"The actors have also been identified staging files for exfiltration on victim machines, establishing Remote Desktop Protocol connections, and conducting HTTP GET requests on port 80 to receive information.",7,False,False
+T1042.001,Exfiltration Over Alternative Protocol,The actors have also been observed using the utilities PuTTY and WinSCP to exfiltrate data to North Korea-controlled servers via File Transfer Protocol (FTP) and other protocols.,7,False,False
+T1031.003,Exfiltration Over HTTP,"The actors have also been identified staging files for exfiltration on victim machines, establishing Remote Desktop Protocol connections, and conducting HTTP GET requests on port 80 to receive information.",7,False,False
+T1059.001,Obfuscated Files or Information - User-Agent,The following include a list of user agent strings used by the actors:  Mozilla/5.0 (X11; Linux x86_64; rv:91.0) Gecko/20100101 Firefox/91.0  Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:59.0) Gecko/20100101 Firefox/59.0  Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:48.0) Gecko/20100101 Firefox/48.0,8,True,True
+T1059.001,Command and Scripting Interpreter - PowerShell,renmae,11,True,True
+T1059.004,Command and Scripting Interpreter - Command Shell,renmae,11,True,True
+T1136,Proxy Execution,sub_140001280,11,True,True
+T1136.001,Proxy Execution - Dynamic Code Execution,sub_140001280,11,True,True
+T1136.002,Proxy Execution - Dynamic Code Execution via Process Inherit,sub_140001280,11,True,True
+T1136.003,Proxy Execution - Dynamic Code Execution via Process Inherit,sub_140001280,11,True,True
+T1136.004,Proxy Execution - Dynamic Code Execution via Process Inherit,sub_140001280,11,False,True
+T1136.005,Proxy Execution - Dynamic Code Execution via Process Inherit,sub_140001280,11,False,True
+T1136.006,Proxy Execution - Dynamic Code Execution via Process Inherit,sub_140001280,11,False,True
+T1136.007,Proxy Execution - Dynamic Code Execution via Process Inherit,sub_140001280,11,False,True
+T1136.008,Proxy Execution - Dynamic Code Execution via Process Inherit,sub_140001280,11,False,True
+T1136.009,Proxy Execution - Dynamic Code Execution via Process Inherit,sub_140001280,11,False,True
+T1059.001,Execution: Create Process,"rule Andariel_bindshell { strings: $str_comspec = ""COMSPEC"" $str_consolewindow = ""GetConsoleWindow"" $str_ShowWindow = ""ShowWindow"" $str_WSASocketA = ""WSASocketA"" $str_CreateProcessA = ""CreateProcessA"" $str_port = {B9 4D 05 00 00 89} condition: uint16(0) == 0x5A4D and all of them }",13,True,True
+T1002.001,Execution: Create Process,"rule Andariel_grease2 { strings: $str_rdpconf = ""c:\windows\temp\RDPConf.exe"" fullword nocase $str_rdpwinst = ""c:\windows\temp\RDPWInst.exe"" fullword nocase $str_net_user = ""net user"" $str_admins_add = ""net localgroup administrators"" condition: uint16(0) == 0x5A4D and all of them }",13,False,False
+T1003.001,Execution: Create Process,"rule Andariel_dtrack_unpacked { strings: $str_mutex = ""MTX_Global"" $str_cmd_1 = ""/c net use \\",13,True,True
+T1003.001,Execution: Create Process,"rule Andariel_dtrack_unpacked { strings: $str_mutex = ""MTX_Global"" $str_cmd_1 = ""/c net use \\",13,True,True
+T1059.001,Process Injection - Create Remote Thread,52 8b4508 50 e8???????? 83c414 8b4d10 51,16,True,True
+T1059.002,Process Injection - Reflective DLL Injection,50 ff15???????? a3???????? 68???????? e8???????? 83c404 50,16,True,True
+T1059.003,Process Injection - Atomically Redirigible Transient Windows,8d8dd4faffff 51 e8???????? 83c408 8b15????????,16,True,True
+T1059.004,Process Injection - DLL Side-Loading,8855f5 6a5c 8b450c 50 e8????????,16,True,True
+T1106,Exploitation for Privilege Escalation,3a4101 7523 83854cf6ffff02 838550f6ffff02 80bd4af6ffff00 75ae c78544f6ffff00000000,16,True,True
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,"dword ptr [ebp - 0x74] // 52 | push edx $sequence_6 = { 8b4d0c 51 68???????? 8d9560eaffff 52 e8???????? } // n = 6, score = 300",17,True,True
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,"8b4d0c | mov ecx, dword ptr [ebp + 0xc] // 51 | push ecx",17,True,True
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,"8b4df8 | mov ecx, dword ptr [ebp - 8]",17,True,True
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,"8b4df0 | mov ecx, dword ptr [ebp - 0x10]",17,True,True
