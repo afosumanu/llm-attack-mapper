@@ -1,0 +1,134 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1011,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210,Lateral Movement,None,0,True,False
+T1210.001,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.002,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.003,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.004,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.005,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.006,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.007,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.008,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.009,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.010,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.011,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.012,Network Scanning,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",1,False,True
+T1210.001,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.002,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.003,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.004,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.005,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.006,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.007,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.008,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.009,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.010,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.011,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.012,Network Service Scanning,"mostly using known Common Vulnerabilities and Exposures (CVEs), including:  CVE-2020-3259 [Common Weakness Enumeration (CWE)-200: Exposure of",2,False,False
+T1210.001,Network Service Scanning,exploiting vulnerabilities like CVE-2024-40766,3,False,True
+T1210.002,Network Service Exploitation,exploiting vulnerabilities like CVE-2024-40766,3,False,True
+T1210.003,Network Service Scanning,exploiting vulnerabilities like CVE-2023-27532,3,False,False
+T1210.004,Network Service Exploitation,exploiting vulnerabilities like CVE-2023-27532,3,False,False
+T1210.005,Network Service Scanning,exploiting vulnerabilities like CVE-2024-40711,3,False,False
+T1210.006,Network Service Exploitation,exploiting vulnerabilities like CVE-2024-40711,3,False,False
+T1210.007,Network Service Scanning,using initial access brokers or brute-forcing VPN endpoints,3,False,True
+T1210.008,Network Service Exploitation,using initial access brokers or brute-forcing VPN endpoints,3,False,True
+T1210.009,Network Service Scanning,stealing login credentials,3,False,True
+T1210.010,Network Service Exploitation,stealing login credentials,3,False,True
+T1210.011,Network Service Scanning,abusing valid credentials,3,False,True
+T1210.012,Network Service Exploitation,abusing valid credentials,3,False,True
+T1210.001,Network Discovery,"For network discovery and reconnaissance, actors use tools like SoftPerfect, Advanced IP Scanner, and NetScan .",4,False,True
+T1210.002,Network Discovery,net Windows commands are used to identify domain controllers and gather information on domain trust relationships .,4,False,True
+T1210.003,Network Discovery,"Update Nov. 13, 2025: The authoring organizations observed Akira threat actors using nltest /dclist: and nltest /DOMAIN_TRUSTS [ for network and domain discovery.",4,False,True
+T1001.001,Lateral Movement,"Akira threat actors prepare for lateral movement, they commonly disable security software to avoid detection.",4,True,True
+T1001.002,Lateral Movement,Cybersecurity researchers observed Akira threat actors using PowerTool to exploit the Zemana AntiMalware driver10 and terminate antivirus-related processes .,4,True,True
+T1001.003,Lateral Movement,"Update Nov. 13, 2025: In addition, the authoring organizations observed Akira threat actors abusing remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.",4,True,True
+T1210.004,Privilege Escalation,"Akira threat actors leverage post- exploitation techniques, such as Kerberoasting,8 to extract credentials stored in the process memory of the Local Security Authority Subsystem Service (LSASS)9 .",4,False,True
+T1210.005,Privilege Escalation,"Akira threat actors also use credential scraping tools , like Mimikatz and LaZagne, to aid in privilege escalation.",4,False,True
+T1210.006,Privilege Escalation,"Update Nov. 13, 2025: The authoring organizations observed Akira threat actors creating new user accounts and adding them to the administrator group to establish a foothold in the environment .",4,False,True
+T1210.007,Privilege Escalation,"In a reported incident, Akira threat actors bypassed Virtual Machine Disk (VMDK) file protection by temporarily powering down the domain controller’s VM, copying the VMDK files, and",4,False,True
+T1210.001,Network Service Scanning,11 Akira threat actors have also been observed leveraging services like Veeam.Backup.MountService.exe for privilege escalation (CVE- 2024-40711),5,False,True
+T1210.002,Network Service Exploitation,11 Akira threat actors have also been observed leveraging services like Veeam.Backup.MountService.exe for privilege escalation (CVE- 2024-40711),5,False,True
+T1210.003,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1210.004,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1210.005,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1210.006,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1210.007,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1210.008,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1210.009,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1210.010,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1210.011,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1210.012,Network Service Exploitation,"They also employ RDP , SSH , and MobaXterm to expand their presence within the compromised network.",5,False,False
+T1010.001,Use of Tor Network,"The Akira ransom note provides each company with a unique code and instructions to contact the threat actors via a .onion URL, which is accessible through the Tor network .",6,False,True
+T1070.001,Use of Cryptocurrencies,Victims make ransom payments by using Bitcoin to cryptocurrency-wallet addresses provided by the Akira threat actors.,6,False,True
+T1083.001,Encryption,Encryption Akira threat actors use a sophisticated hybrid encryption scheme to lock data.,6,False,True
+T1085.001,Customized Encryption,"This multilayered approach customizes encryption methods based on file type and size, and enables full or partial encryption.",6,False,True
+T1085.002,Customized Encryption,Encrypted files are appended with a .akira or .powerranges extension.,6,False,True
+T1085.003,Customized Encryption,"With the new Akira_v2 variant, encrypted files are appended either with an .akira or .powerranges extension, or with .akiranew or .aki.",6,False,True
+T1071.001,Use of PowerShell,Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems .,6,True,True
+T1071.002,Use of PowerShell,"Additionally, a ransom note named fn.txt or akira_readme.txt appears in both the root directory (C:) and each user’s home directory (C:\Users).",6,True,True
+T1059.001,Use of Encrypted Lateral Communication,"The Akira_v2 encryptor also adds a layer of protection, using the Build ID as a run condition to hinder dynamic analysis.",7,True,True
+T1210.001,Use of Encrypted Communication Channel,The Akira_v2 encryptor is an upgrade from its previous version and includes additional functionalities because it is written in Rust.,7,False,True
+T1210.002,Use of Encrypted Communication Channel,"The Akira_v2 encryptor also adds a layer of protection, using the Build ID as a run condition to hinder dynamic analysis.",7,False,True
+T1210.003,Use of Encrypted Communication Channel,The Akira_v2 encryptor is unable to successfully execute without the specific Build ID.,7,False,False
+T1210.004,Use of Encrypted Communication Channel,The Akira_v2 encryptor also can deploy against only VMs using vmonly and stop running VMs with stopvm functionalities.,7,False,False
+T1210.005,Use of Encrypted Communication Channel,The Akira_v2 encryptor also can deploy against only VMs using vmonly and stop running VMs with stopvm functionalities.,7,False,False
+T1210.006,Use of Encrypted Communication Channel,The Akira_v2 encryptor also can deploy against only VMs using vmonly and stop running VMs with stopvm functionalities.,7,False,False
+T1210.007,Use of Encrypted Communication Channel,The Akira_v2 encryptor also can deploy against only VMs using vmonly and stop running VMs with stopvm functionalities.,7,False,False
+T1210.008,Use of Encrypted Communication Channel,The Akira_v2 encryptor also can deploy against only VMs using vmonly and stop running VMs with stopvm functionalities.,7,False,False
+T1210.009,Use of Encrypted Communication Channel,The Akira_v2 encryptor also can deploy against only VMs using vmonly and stop running VMs with stopvm functionalities.,7,False,False
+T1210.010,Use of Encrypted Communication Channel,The Akira_v2 encryptor also can deploy against only VMs using vmonly and stop running VMs with stopvm functionalities.,7,False,False
+T1210.011,Use of Encrypted Communication Channel,The Akira_v2 encryptor also can deploy against only VMs using vmonly and stop running VMs with stopvm functionalities.,7,False,False
+T1059.001,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,True,True
+T1071.001,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,True,True
+T1210.001,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.002,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.003,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.004,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.005,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.006,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.007,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.008,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.009,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.010,Use credentials from previous logon session,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets .",8,False,True
+T1210.001,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.002,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.003,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.004,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.005,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.006,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.007,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.008,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.009,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.010,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.011,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1210.012,Network Service Exploitation,NetExec Linux-based network service exploitation tool that automates the assessment of large network security.,9,False,True
+T1059.001,Exfiltration over HTTP,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description w.exe d2fd0654710c27dcf37b6c1437880020824e161dd0bf28e3a133ed777242a0ca Akira ransomware encryptor.,10,True,True
+T1003.001,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description w.exe dcfa2800754e5722acf94987bb03e814edcb9acebda37df6da1987bf48e5b05e Akira ransomware encryptor.,10,True,False
+T1003.002,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description Akira_v2 3298d203c2acb68c474e5fdad8379181890b4403d 6491c523c13730129be3f75 0ee1d284ed663073872012c7bde7fac5ca1121403 f1a5d2d5411317df282796c Akira_v2 ransomware.,10,True,False
+T1003.003,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description f1a5d2d5411317df282796c Akira_v2 ransomware.,10,True,False
+T1003.004,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description f1a5d2d5411317df282796c Akira_v2 ransomware.,10,True,False
+T1003.005,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description Akira_v2 ransomware.,10,True,False
+T1003.006,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description Akira_v2 ransomware.,10,True,False
+T1003.007,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description Akira_v2 ransomware.,10,True,False
+T1003.008,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description Akira_v2 ransomware.,10,True,False
+T1003.009,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description Akira_v2 ransomware.,10,False,False
+T1003.010,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description Akira_v2 ransomware.,10,False,False
+T1003.011,Data Steganography,Table 2. Malicious Files and SHA-256 Hash File Name Hash (SHA-256) Description Akira_v2 ransomware.,10,False,False
+T1059.001,Use of Lateral Movement,net localgroup “Domain admins” /dom,11,True,False
+T1069.001,Use of Lateral Movement,net group “Domain admins” /dom,11,True,True
+T1070.001,Use of Lateral Movement,tasklist,11,False,True
+T1190.001,Data Exfiltration,cmd.exe /Q /c esentutl.exe /y “C:\Users\<username>\AppData\Roaming\Mozilla\Firefox\Profiles\<firefox_profile_id>.defaultrelease\key4.db” /d “C:\Users\<username>\AppData\Roaming\Mozilla\Firefox\Profiles\<firefox_profile_id>.defaultrelease\key4.db.tmp”,11,False,False
+T1190.002,Data Exfiltration,cmd.exe /Q /c esentutl.exe /y “C:\Users\<username>\AppData\Local\Google\Chrome\User Data\Default\Login Data” /d “C:\Users\<username>\AppData\Local\Google\Chrome\User Data\Default\Login Data.tmp”,11,False,False
+T1190.003,Data Exfiltration,powershell.exe -Command “Get-WmiObject Win32_Shadowcopy | Remove-WmiObject”,11,False,False
+T1190.004,Data Exfiltration,"rundll32.exe c:\Windows\System32\comsvcs.dll, MiniDump ((Get-Process lsass).Id) C:\windows\temp\lsass.dmp full",11,False,True

@@ -1,0 +1,78 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1210.001,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.002,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.003,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.004,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.005,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.006,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.007,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.008,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.009,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.010,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.011,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.012,Network Service Scanning,Pro-Russia Hacktivists Conduct Opportunistic Attacks Against US and Global Critical Infrastructure,0,False,True
+T1210.001,Network Service Scanning,"These attacks use minimally secured, internet-facing virtual network computing (VNC) connections to infiltrate (or gain access to) OT control devices within critical infrastructure systems.",1,False,True
+T1210.002,Network Service Exploitation,"These attacks use minimally secured, internet-facing virtual network computing (VNC) connections to infiltrate (or gain access to) OT control devices within critical infrastructure systems.",1,False,True
+T1210.003,Network Service Exploitation,"These attacks use minimally secured, internet-facing virtual network computing (VNC) connections to infiltrate (or gain access to) OT control devices within critical infrastructure systems.",1,False,True
+T1210.001,Network Service Scanning,Actors suspected to be from GRU unit 74455 likely funded the tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks,2,False,True
+T1210.002,Network Service Scanning,Actors suspected to be from GRU unit 74455 likely funded the tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks,2,False,True
+T1210.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,False,True
+T1211.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,False,True
+T1212.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,False,True
+T1213.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,True,True
+T1214.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,False,True
+T1215.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,False,True
+T1216.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,True,True
+T1217.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,False,True
+T1218.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,True,True
+T1219.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,True,True
+T1220.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,False,True
+T1221.001,Use of Malware,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",3,False,True
+T1210.001,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.002,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.003,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.004,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.005,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.006,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.007,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.008,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.009,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.010,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.011,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.012,Network Service Scanning,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,4,False,True
+T1210.001,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.002,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.003,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.004,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.005,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.006,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.007,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.008,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.009,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.010,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.011,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.012,Network Scanning,Scan for vulnerable devices on the internet,5,False,True
+T1210.001,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.002,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.003,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.004,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.005,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.006,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.007,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.008,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.009,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.010,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.011,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.012,Brute Force,"Brute force the password, if required.",6,False,False
+T1210.001,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.002,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.003,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.004,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.005,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.006,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.007,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.008,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.009,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.010,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.011,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True
+T1210.012,Data Exfiltration,"Regardless of outcome, pro-Russia hacktivist groups often post images and screen recordings to their social media platforms, boasting the compromises and exaggerating impacts to garner attention from their peers and the media.",7,False,True

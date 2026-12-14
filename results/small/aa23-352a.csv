@@ -1,0 +1,62 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1010.001,Network Scanning,"Since June 2022, the Play (also known as Playcrypt) ransomware group has impacted a wide range of businesses and critical infrastructure in North America, South America, and Europe.",0,False,True
+T1210.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,False,True
+T1211.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,False,True
+T1212.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,False,True
+T1213.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,True,True
+T1214.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,False,True
+T1215.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,False,True
+T1216.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,True,True
+T1217.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,False,True
+T1218.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,True,True
+T1219.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,True,True
+T1220.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,False,True
+T1221.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,False,True
+T1210.001,Network Service Scanning,Play ransomware actors have been observed using external-facing services such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN) for initial access.,2,False,True
+T1210.002,Network Service Exploitation,Play ransomware actors have been observed using external-facing services such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN) for initial access.,2,False,True
+T1210.003,Network Service Scanning,"Play ransomware actors use tools like AdFind to run Active Directory queries and Grixba, an information-stealer, to enumerate network information and scan for anti-virus software.",2,False,False
+T1210.004,Network Service Exploitation,"Play ransomware actors use tools like GMER, IOBit, and PowerTool to disable anti-virus software and remove log files.",2,False,False
+T1210.005,Network Service Scanning,"Play ransomware actors use tools like GMER, IOBit, and PowerTool to disable anti-virus software and remove log files.",2,False,False
+T1210.006,Network Service Exploitation,Play ransomware actors use tools like PsExec to assist with lateral movement and file execution.,2,False,False
+T1210.007,Network Service Scanning,"According to open source reporting, Play ransomware actors use Windows Privilege Escalation Awesome Scripts (WinPEAS) to search for additional privilege escalation paths.",2,False,False
+T1210.008,Network Service Exploitation,Actors then distribute executables via Group Policy Objects.,2,False,False
+T1001.001,Lateral Movement,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",2,True,True
+T1001.002,Lateral Movement,"Once established on a network, the ransomware actors search for unsecured credentials and use the Mimikatz credential dumper to gain domain administrator access.",2,True,False
+T1001.003,Lateral Movement,"According to open source reporting, Play ransomware actors use Windows Privilege Escalation Awesome Scripts (WinPEAS) to search for additional privilege escalation paths.",2,True,False
+T1001.004,Lateral Movement,Actors then distribute executables via Group Policy Objects.,2,False,False
+T1210.001,Use of encryption,"Following exfiltration, files are encrypted with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file",3,False,True
+T1001.001,Use of encryption,A .PLAY extension is added to file names once encrypted.,3,True,True
+T1002.001,Use of encryption,The ransomware binary employs AES-256 as its encryption algorithm.,3,False,True
+T1210.002,Use of encryption,"The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of",3,False,False
+T1210.003,Use of encryption,"The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of",3,False,False
+T1210.004,Use of encryption,"The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of",3,False,False
+T1210.005,Use of encryption,"The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of",3,False,False
+T1210.006,Use of encryption,"The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of",3,False,False
+T1210.007,Use of encryption,"The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of",3,False,False
+T1210.008,Use of encryption,"The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of",3,False,False
+T1210.009,Use of encryption,"The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of",3,False,False
+T1210.010,Use of encryption,"The ransomware binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of",3,False,False
+T1210.001,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.002,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.003,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.004,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.005,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.006,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.007,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.008,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.009,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.010,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.011,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1210.012,Use of Command-Line Tools,"the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",4,False,True
+T1059.001,Establishing a persistent SSH tunnel,Plink Used to establish persistent SSH tunnels.,5,True,True
+T1210.001,Network discovery,Microsoft Nltest Used by Play ransomware actors for network discovery.,5,False,True
+T1210.002,Privilege escalation,Nekto / PriviCMD Used by Play ransomware actors for privilege escalation.,5,False,True
+T1003.001,Process enumeration,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1003.002,Custom data gathering tool,GRIXBA Gt_net.exe Custom data gathering tool,5,True,True
+T1003.003,Custom tool,Play “psexesvc”,5,True,True
+T1003.004,Disabling endpoint protection,HRsword.exe Disables endpoint protection,5,True,True
+T1003.005,System certificate manipulation,Usysdiag.exe Associated with HRsword; changes settings of System certificates,5,True,True
+T1003.006,Malware EXE,SystemBC Malware EXE,5,True,True
+T1003.007,Malware DLL,SystemBC malware DLL,5,True,True
+T1003.008,Public ECDSA key,SHA256 Hash of public ECDSA key,5,True,True
+T1003.009,Public ED25519 key,SHA-256 Hash of public ED25519 Key for WinSCP Server,5,False,True

@@ -1,0 +1,44 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1210.001,Network Scanning,The FBI assesses a significant percentage of these threat actors’ operations against US organizations are intended to obtain and develop network access to then collaborate with ransomware affiliate actors to deploy ransomware.,0,False,True
+T1210.001,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.002,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.003,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.004,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.005,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.006,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.007,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.008,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.009,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.010,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.011,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.012,Network Service Scanning,"The actors offer full domain control privileges, as well as domain admin credentials, to numerous networks worldwide.",1,False,True
+T1210.001,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.002,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.003,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.004,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.005,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.006,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.007,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.008,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.009,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.010,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.011,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.012,Network Service Scanning,The Iranian cyber actors’ involvement in these ransomware attacks goes beyond providing access; they work closely with ransomware affiliates to lock victim networks and strategize on approaches to extort victims.,2,False,True
+T1210.001,Capture login credentials using webshells on compromised Cit,Capture login credentials using webshells on compromised Netscaler devices and append to file named netscaler.1 in the same directory as the webshell .,3,False,True
+T1210.002,Create the directory /var/vpn/themes/imgs/ on Citrix Netscal,Create the directory /var/vpn/themes/imgs/ on Citrix Netscaler devices to deploy a webshell .,3,False,True
+T1210.001,Use credentials from compromised credentials from exploiting,"Repurpose compromised credentials from exploiting networking devices, such as Citrix Netscaler, to log into other applications (i.e., Citrix XenDesktop).",4,False,False
+T1210.002,Use administrative credentials of network administrators to,Repurpose administrative credentials of network administrators to log into domain controllers and other infrastructure on victim networks.,4,False,False
+T1210.003,Use administrator credentials to disable antivirus and,"Use administrator credentials to disable antivirus and security software, and lower PowerShell policies to a less secure level.",4,False,False
+T1210.004,Attempt to enter security exemption tickets to the network,Attempt to enter security exemption tickets to the network security device or contractor to get the actor’s tools allowlisted.,4,False,False
+T1210.005,Use a compromised administrator account to initiate a,Use a compromised administrator account to initiate a remote desktop session to another server on the network.,4,False,True
+T1210.006,Use a scheduled task to load malware through installed,Use a scheduled task to load malware through installed backdoors.,4,False,False
+T1210.007,Place a malicious backdoor version.dll in,Place a malicious backdoor version.dll in C:\Windows\ADFS\ directory.,4,False,False
+T1210.008,Create the directory /xui/common/images/ on,Create the directory /xui/common/images/ on targeted IP addresses.,4,False,False
+T1210.009,Create accounts on victim networks; observed names,"Create accounts on victim networks; observed names include “sqladmin$,” “adfsservice,” “IIS_Admin,” “iis-admin,” and “John McCain”.",4,False,False
+T1210.010,Request exemptions to the zero-trust application and,Request exemptions to the zero-trust application and security policies for tools they intend to deploy on a victim network.,4,False,False
+T1210.011,Create the directory /xui/common/images/ on,Create the directory /xui/common/images/ on targeted IP addresses.,4,False,False
+T1210.012,Create the directory /xui/common/images/ on,Create the directory /xui/common/images/ on targeted IP addresses.,4,False,False
+T1210.001,Use of Command and Control Tools,Use the open source tunneling tool Ligolo (ligolo/ligolo-ng),5,False,True
+T1210.002,Use of Command and Control Tools,Use NGROK (ngrok[.]io) deployment to create outbound connections to a random subdomain,5,False,True
+T1210.003,Use of Command and Control Tools,Enable servers to use Windows PowerShell Web Access,5,False,True
+T1210.004,Use of Command and Control Tools,Install “AnyDesk” remote access program as a backup access method,5,False,True

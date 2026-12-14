@@ -1,0 +1,72 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1011.001,Reconnaissance,"Prevent initial access by implementing domain name system (DNS) filtering and web access firewalls, and training users to spot social engineering attempts.",0,True,True
+T1212.001,Data Exfiltration,,0,False,True
+T1071.001,Network Scanning,,0,True,True
+T1210.001,Data Exfiltration,,0,False,True
+T1210.001,Data Exfiltration,,0,False,True
+T1210.001,Data Exfiltration,,0,False,True
+T1210.001,Data Exfiltration,,0,False,True
+T1210.001,Data Exfiltration,,0,False,True
+T1210.001,Data Exfiltration,,0,False,True
+T1210.001,Data Exfiltration,,0,False,True
+T1210.001,Data Exfiltration,,0,False,True
+T1210.001,Data Exfiltration,,0,False,True
+T1210.001,ClickFix,"Actors were also observed using the ClickFix social engineering technique for initial access, in which victims are tricked into executing a malicious payload under the guise of fixing an issue on the victim’s system.",1,False,True
+T1210.002,Drive-by Download,"FBI observed actors obtaining initial access via drive-by download from compromised legitimate websites, which is an uncommon method among ransomware groups.",1,False,True
+T1210.001,ClickFix,"In so me instances, FBI has observed Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA).",2,False,False
+T1210.002,ClickFix,"The CAPTCHA contains instructions for users to open the Windows Run window, paste the clipboard contents, and then execute a malicious Base64-encoded PowerShell process.",2,False,False
+T1210.003,ClickFix,"Note: This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1210.004,ClickFix,"This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1210.005,ClickFix,"This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1210.006,ClickFix,"This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1210.007,ClickFix,"This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1210.008,ClickFix,"This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1210.009,ClickFix,"This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1210.010,ClickFix,"This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1210.011,ClickFix,"This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1210.012,ClickFix,"This ClickFix technique has been used in several other malware campaigns, including Lumma Stealer and DarkGate.",2,False,True
+T1059.001,Establishing Persistence via Run Key Value Modification,Interlock actors used a PowerShell command designed to add a run key value named “Chrome Updater” that uses a specific log file as an argument upon user login.,3,True,True
+T1210.001,Command and Control (C2) Application,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,3,False,True
+T1210.002,Command and Control (C2) Application,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,3,False,True
+T1210.003,Command and Control (C2) Application,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,3,False,True
+T1210.004,Command and Control (C2) Application,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,3,False,True
+T1210.005,Command and Control (C2) Application,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,3,False,True
+T1210.006,Command and Control (C2) Application,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,3,False,True
+T1210.007,Command and Control (C2) Application,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,3,False,True
+T1210.008,Command and Control (C2) Application,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,3,False,True
+T1210.009,Command and Control (C2) Application,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,3,False,True
+T1210.010,Command and Control (C2) Application,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,3,False,True
+T1210.011,Command and Control (C2) Application,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,3,False,True
+T1210.001,Data Exfiltration,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,4,False,True
+T1210.002,Data Exfiltration,"According to open source reporting, Interlock actors execute AzCopy to exfiltrate data by uploading it to the Azure storage blob .",4,False,True
+T1210.003,Data Exfiltration,"Interlock actors also exfiltrate data over file transfer tools, including WinSCP.",4,False,False
+T1210.004,Data Exfiltration,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,4,False,True
+T1210.005,Data Exfiltration,"According to open source reporting, Interlock actors execute AzCopy to exfiltrate data by uploading it to the Azure storage blob .",4,False,True
+T1210.006,Data Exfiltration,"Interlock actors also exfiltrate data over file transfer tools, including WinSCP.",4,False,False
+T1210.007,Data Exfiltration,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,4,False,True
+T1210.008,Data Exfiltration,"According to open source reporting, Interlock actors execute AzCopy to exfiltrate data by uploading it to the Azure storage blob .",4,False,True
+T1210.009,Data Exfiltration,"Interlock actors also exfiltrate data over file transfer tools, including WinSCP.",4,False,False
+T1210.010,Data Exfiltration,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,4,False,True
+T1210.011,Data Exfiltration,"According to open source reporting, Interlock actors execute AzCopy to exfiltrate data by uploading it to the Azure storage blob .",4,False,True
+T1210.012,Data Exfiltration,"Interlock actors also exfiltrate data over file transfer tools, including WinSCP.",4,False,False
+T1210.001,Use of Obfuscated Command and Control,instructions to contact the ransomware actors via a .onion URL.,5,False,True
+T1210.002,Use of Tor Network,The actors instruct victims to make ransom payments in Bitcoin to cryptocurrency wallet addresses provided by the actors. The actors threaten to publish the victim’s exfiltrated data to their leak site on the Tor network unless the victim pays the ransom demand;,5,False,True
+T1003.001,Use of Legitimate Tools for Malicious Purposes,AnyDesk A common legitimate remote monitoring and management (RMM) tool maliciously used by Interlock actors to obtain remote access and maintain persistence.,5,True,True
+T1003.002,Use of Legitimate Tools for Malicious Purposes,Cobalt Strike A penetration testing tool used by security professionals to test the security of networks and systems.,5,True,True
+T1003.003,Use of Legitimate Tools for Malicious Purposes,"PowerShell A cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",5,True,True
+T1003.004,Use of Legitimate Tools for Malicious Purposes,PSExec A tool designed to run programs and execute commands on remote systems.,5,True,True
+T1003.005,Use of Legitimate Tools for Malicious Purposes,PuTTY.exe An open source file transfer application commonly used to remotely connect to systems via Secure Shell (SSH).,5,True,True
+T1003.006,Use of Legitimate Tools for Malicious Purposes,"ScreenConnect A remote support, access, and meeting software that allows users to control devices remotely over the internet.",5,True,True
+T1003.007,Use of Legitimate Tools for Malicious Purposes,"SystemBC Enables Interlock actors to compromise systems, run commands, download",5,True,True
+T1210.001,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.002,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.003,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.004,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.005,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.006,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.007,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.008,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.009,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.010,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.011,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True
+T1210.012,Proxy Tool,Proxy Tool e4d6fe517cdf3790dfa51c62457f5acd8cb961ab1f083de37b15fd2fddeb9b8f,6,False,True

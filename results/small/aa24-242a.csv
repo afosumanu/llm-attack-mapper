@@ -1,0 +1,57 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1010.001,Network Scanning,RansomHub is a ransomware-as-a-service variant—formerly known as Cyclops and Knight—that has established itself as an efficient and successful service model (recently attracting high-profile affiliates from other prominent variants such as LockBit and ALPHV).,0,False,True
+T1210.001,Data Exfiltration,The affiliates leverage a double-extortion model by encrypting systems and exfiltrating data to extort victims.,1,False,True
+T1211.001,Data Exfiltration,The authoring organizations encourage network defenders to implement the recommendations in the Mitigations section of this cybersecurity advisory to reduce the likelihood and impact of ransomware incidents.,1,False,True
+T1210.001,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.002,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.003,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.004,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.005,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.006,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.007,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.008,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.009,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.010,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.011,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.012,Network Service Scanning,"Initial Access RansomHub affiliates typically compromise internet facing systems and user endpoints by using methods such as phishing emails , exploitation of known vulnerabilities , and password spraying .",2,False,True
+T1210.001,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.002,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.003,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.004,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.005,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.006,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.007,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.008,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.009,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.010,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.011,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1210.012,Network Scanning,"Discovery RansomHub affiliates conduct network scanning with tools such as AngryIPScanner, Nmap, and PowerShell-based living off the land methods with PowerShell to conduct network scanning",3,False,True
+T1059.001,Privilege Escalation,"instances, RansomHub-specific tools were deployed to disable endpoint detection and response (EDR) tooling.",4,True,False
+T1210.001,Lateral Movement,"instances, RansomHub affiliates created user accounts for persistence , reenabled disabled accounts , and used Mimikatz [S0002] on Windows systems to gather credentials and escalate privileges to SYSTEM .",4,False,False
+T1210.002,Lateral Movement,"Affiliates then moved laterally inside the network through methods including Remote Desktop Protocol (RDP) , PsExec [S0029], Anydesk",4,False,True
+T1210.003,Lateral Movement,"Connectwise, N-Able, Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",4,False,True
+T1001.001,Data Exfiltration,"Data exfiltration has been observed through the usage of tools such as PuTTY , Amazon AWS S3 buckets/tools , HTTP POST requests , WinSCP, Rclone, Cobalt Strike, Metasploit, and other methods.",4,True,True
+T1059.001,Exfiltration over HTTP,The ransomware executable does not typically encrypt executable files.,5,True,True
+T1059.002,Exfiltration over HTTP,The ransomware executable does not typically encrypt executable files.,5,True,True
+T1011.001,Lateral Movement,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.001,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.002,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.003,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.004,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.005,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.006,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,False,True
+T1071.007,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,False,True
+T1071.008,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,False,True
+T1071.009,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,False,True
+T1210.001,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.002,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.003,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.004,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.005,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.006,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.007,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.008,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.009,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.010,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.011,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True
+T1210.012,Network Service Scanning,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,False,True

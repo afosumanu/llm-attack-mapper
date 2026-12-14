@@ -1,0 +1,271 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1210.001,Network Scanning,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations, and the U.S. authoring agencies assess with high confidence that Volt Typhoon actors are pre-positioning themselves on IT networks to enable",0,False,True
+T1210.001,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.002,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.003,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.004,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.005,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.006,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.007,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.008,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.009,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.010,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.011,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.012,Lateral movement,lateral movement to OT assets to disrupt functions.,1,False,True
+T1210.001,Network Scanning,"Volt Typhoon conducts extensive pre-compromise reconnaissance to learn about the target organization’s network architecture and operational protocols. This reconnaissance includes identifying network topologies,",3,False,True
+T1210.001,Use of Valid Credentials,Volt Typhoon uses valid administrator credentials to move laterally to the domain controller (DC) and other devices via remote access services such as Remote Desktop Protocol (RDP).,4,False,True
+T1210.002,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.003,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.004,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.005,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.006,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.007,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.008,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.009,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.010,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.011,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1210.012,Use of Privilege Escalation,"Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",4,False,True
+T1059.001,Offline Password Cracking,"This process involves extracting the hashes from the NTDS.dit file and then applying various password cracking methods, such as brute force attacks, dictionary attacks, or more sophisticated techniques like rainbow tables to uncover the plaintext passwords.",5,True,True
+T1210.001,Brute Force Attack,,5,False,True
+T1210.002,Dictionary Attack,,5,False,True
+T1190.001,Rainbow Table Attack,,5,False,True
+T1210.003,Brute Force Attack,,5,False,True
+T1210.004,Dictionary Attack,,5,False,True
+T1190.002,Rainbow Table Attack,,5,False,True
+T1210.005,Brute Force Attack,,5,False,True
+T1210.006,Dictionary Attack,,5,False,True
+T1190.003,Rainbow Table Attack,,5,False,True
+T1210.007,Brute Force Attack,,5,False,True
+T1210.008,Dictionary Attack,,5,False,True
+T1210.001,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.002,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.003,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.004,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.005,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.006,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.007,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.008,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.009,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.010,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.011,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.012,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",6,False,True
+T1210.001,Network Service Exploitation,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,7,False,False
+T1210.002,Buffer Overflow,There is evidence of a buffer overflow attack identified within the Secure Sockets Layer (SSL)-VPN crash logs.,7,False,True
+T1210.003,Network Service Exploitation,"They often use VPN sessions to securely connect to victim environments , enabling discreet follow-on intrusion activities.",7,False,True
+T1210.004,Network Service Exploitation,"This tactic not only provides a stable foothold in the network but also allows them to blend in with regular traffic, significantly reducing their chances of detection.",7,False,True
+T1210.005,Network Service Exploitation,Execution Volt Typhoon actors rarely use malware for post-compromise execution.,7,False,True
+T1210.006,Network Service Exploitation,"Instead, once Volt Typhoon actors gain access to target environments, they use hands-on-keyboard activity via the command-line and other native tools and processes on systems (often referred to as “LOLBins”), known as LOTL, to maintain and expand access to the victim networks.",7,False,True
+T1210.007,Network Service Exploitation,"According to industry reporting, some “commands appear to be exploratory or experimental, as the operators [i.e., malicious actors] adjust and repeat them multiple times.”",7,False,True
+T1210.008,Network Service Exploitation,"Similar to LOTL, Volt Typhoon actors also use legitimate but outdated versions of network admin tools.",7,False,True
+T1210.009,Network Service Exploitation,"For example, in one confirmed compromise, actors downloaded an outdated version of comsvcs.dll on the DC in a non-standard folder.",7,False,True
+T1210.010,Network Service Exploitation,comsvcs.dll is a legitimate Microsoft Dynamic Link Library (DLL) file normally found in the System32 folder.,7,False,True
+T1210.011,Network Service Exploitation,The actors used this DLL with MiniDump and the process ID of the Local Security Authority Subsystem Service (LSASS) to dump the LSASS process memory and obtain credentials,7,False,True
+T1210.012,Network Service Exploitation,The actors also use legitimate non-native network admin and forensic tools.,7,False,True
+T1070.001,Impersonation,Credential Access Volt Typhoon actors first obtain credentials from public-facing appliances after gaining initial access by exploiting privilege escalation vulnerabilities in the operating system or network services.,8,False,True
+T1071.001,Lateral Movement,,8,True,True
+T1072.001,Data Exfiltration,,8,False,True
+T1074.001,Data Staging,,8,True,True
+T1075.001,Data Exfiltration via Cloud Storage,,8,False,True
+T1083.001,Obfuscation,"FRP client applications support encryption, compression, and easy token authentication and work across multiple protocols—including transmission control protocol (TCP), user datagram protocol (UDP), hypertext transfer protocol (HTTP), and hypertext transfer protocol secure (HTTPS). The FRP client ",8,False,True
+T1084.001,Code Obfuscation,"In one confirmed compromise, Volt Typhoon obfuscated FRP client files (BrightmetricAgent.exe and SMSvcService.exe) and the command- line port scanning utility ScanLine by packing the files with Ultimate Packer for Executables (UPX) .",8,False,True
+T1085.001,Fileless Malware,,8,False,True
+T1086.001,Fileless Malware,,8,False,True
+T1087.001,Fileless Malware,,8,True,True
+T1090.001,Lateral Movement,,8,True,True
+T1091.001,Lateral Movement,,8,False,True
+T1059.001,Move laterally to the domain controller via an interactive R,M ove laterally to the domain controller via an interactive RDP session using a compromised account with domain administrator privileges ;,9,True,True
+T1070.001,Execute a Windows command or script,E xecute the Windows-native vssadmin command to create a volume shadow copy;,9,False,True
+T1070.002,Execute a Windows command or script,Use Windows Management Instrumentation Console (WMIC) commands to execute ntdsutil (a LOTL utility) to copy NTDS.dit and SYSTEM registry hive from the volume shadow copy;,9,False,True
+T1070.003,Execute a Windows command or script,E xfiltrate NTDS.dit and SYSTEM registry hive to crack passwords offline),9,True,True
+T1210.001,Use a credential dumping tool,"The U.S. authoring agencies have observed Volt Typhoon actors leveraging Mimikatz to harvest credentials,",9,False,True
+T1210.002,Use a credential dumping tool,Mimikatz is a credential dumping tool and Volt Typhoon actors use it to obtain credentials.,9,False,True
+T1210.003,Use a credential dumping tool,"In one confirmed compromise, the Volt Typhoon used RDP to connect to a server and run Mimikatz after leveraging a compromised administrator account to deploy it.",9,False,True
+T1210.004,Use a credential dumping tool,industry partners have observed Volt Typhoon leveraging Impacket.[2],9,False,True
+T1210.005,Use a credential dumping tool,Mimikatz is a credential dumping tool and Volt Typhoon actors use it to obtain credentials.,9,False,True
+T1210.006,Use a credential dumping tool,Impacket is an open source Python toolkit,9,False,True
+T1059.001,Use of Command-Line Tools,"Some observed specific examples of discovery include: • Capturing successful logon events . o Specifically, in one incident, analysis of the PowerShell console history of a domain controller indicated that security event logs were directed to a file named user.dat, as evidenced by the executed  Get-",10,True,False
+T1070.001,Data Exfiltration,The presence of these activities suggests a methodical approach by Volt Typhoon actors in collecting and then possibly removing traces of sensitive log information from the compromised system.,10,False,True
+T1071.001,Data Exfiltration,The presence of these activities suggests a methodical approach by Volt Typhoon actors in collecting and then possibly removing traces of sensitive log information from the compromised system.,10,True,True
+T1072.001,Data Staging,"The rult3uil.log file contained user activities on a compromised system, showcasing a combination of window title information and focus shifts, keypresses, and command executions across Google Chrome and Windows PowerShell, with corresponding timestamps.",10,False,True
+T1074.001,Data Staging,"The rult3uil.log file contained user activities on a compromised system, showcasing a combination of window title information and focus shifts, keypresses, and command executions across Google Chrome and Windows PowerShell, with corresponding timestamps.",10,True,True
+T1075.001,Data Staging,"The rult3uil.log file contained user activities on a compromised system, showcasing a combination of window title information and focus shifts, keypresses, and command executions across Google Chrome and Windows PowerShell, with corresponding timestamps.",10,False,True
+T1076.001,Data Staging,"The rult3uil.log file contained user activities on a compromised system, showcasing a combination of window title information and focus shifts, keypresses, and command executions across Google Chrome and Windows PowerShell, with corresponding timestamps.",10,False,True
+T1077.001,Data Staging,"The rult3uil.log file contained user activities on a compromised system, showcasing a combination of window title information and focus shifts, keypresses, and command executions across Google Chrome and Windows PowerShell, with corresponding timestamps.",10,False,True
+T1078.001,Data Staging,"The rult3uil.log file contained user activities on a compromised system, showcasing a combination of window title information and focus shifts, keypresses, and command executions across Google Chrome and Windows PowerShell, with corresponding timestamps.",10,True,True
+T1079.001,Data Staging,"The rult3uil.log file contained user activities on a compromised system, showcasing a combination of window title information and focus shifts, keypresses, and command executions across Google Chrome and Windows PowerShell, with corresponding timestamps.",10,False,True
+T1080.001,Data Staging,"The rult3uil.log file contained user activities on a compromised system, showcasing a combination of window title information and focus shifts, keypresses, and command executions across Google Chrome and Windows PowerShell, with corresponding timestamps.",10,False,True
+T1081.001,Data Staging,"The rult3uil.log file contained user activities on a compromised system, showcasing a combination of window title information and focus shifts, keypresses, and command executions across Google Chrome and Windows PowerShell, with corresponding timestamps.",10,False,True
+T1210.001,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.002,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.003,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.004,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.005,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.006,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.007,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.008,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.009,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.010,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.011,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.012,Network Service Scanning,Employing ping with various IP addresses to check network connectivity and net start to list running services.,11,False,False
+T1210.001,Lateral Movement,Volt Typhoon actors have been observed predominantly employing RDP with compromised valid administrator credentials.,12,False,True
+T1210.002,Lateral Movement,"Note: With a full on-premises Microsoft Active Directory identity compromise (see the Credential Access section), the group may be capable of using other methods such as Pass the Hash or Pass the Ticket for lateral movement .",12,False,True
+T1210.003,Lateral Movement,"In one confirmed compromise of a Water and Wastewater Systems Sector entity, after obtaining initial access, Volt Typhoon actors connected to the network via a VPN with administrator credentials they obtained and opened an RDP session with the same credentials to move laterally.",12,False,True
+T1210.004,Lateral Movement,"Over a nine-month period, they moved laterally to a file server, a domain controller, an Oracle Management Server (OMS), and a VMware vCenter server.",12,False,True
+T1210.005,Lateral Movement,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server (see the Discovery and Collection and Exfiltration sections).",12,False,True
+T1210.006,Lateral Movement,Volt Typhoon’s movement to the vCenter server was likely strategic for pre-positioning to OT assets.,12,False,True
+T1210.007,Lateral Movement,"The vCenter server was adjacent to OT assets, and Volt Typhoon actors were observed interacting with the PuTTY application on the server by enumerating existing stored sessions.",12,False,True
+T1210.008,Lateral Movement,"With this TLP:CLEAR Page 14 of 45 | Product ID: AA24-038A TLP:CLEAR information, Volt Typhoon potentially had access to a range of critical PuTTY profiles, including those for water treatment plants, water wells, an electrical substation, OT systems, and network security devices.",12,False,True
+T1210.009,Lateral Movement,This would enable them to access these critical systems . See Figure 2.,12,False,True
+T1210.010,Lateral Movement,"Additionally, Volt Typhoon actors have been observed using PSExec to execute remote processes, including the automated acceptance of the end-user license agreement (EULA) through an administrative account, signified by the accepteula command flag.",12,False,True
+T1210.011,Lateral Movement,Volt Typhoon actors may have attempted to move laterally to a cloud environment in one victim’s network but direct attribution to the Volt Typhoon group was inconclusive.,12,False,True
+T1210.012,Lateral Movement,"During the period of the their known network presence, there were anomalous login attempts to an Azure tenant potentially",12,False,True
+T1210.001,Use of Privilege Escalation,using credentials previously compromised from theft of NTDS.dit.,13,False,True
+T1210.002,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.003,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.004,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.005,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.006,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.007,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.008,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.009,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.010,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.011,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.012,Use of Privilege Escalation,"These attempts, coupled with misconfigured virtual machines with open RDP ports, suggested a potential for cloud-based lateral movement.",13,False,True
+T1210.001,Use of Elevation,The FRP client can locate servers behind a network firewall or obscured through Network Address Translation (NAT) .,14,False,True
+T1210.002,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.003,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.004,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.005,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.006,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.007,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.008,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.009,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.010,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.011,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1210.012,Use of Privilege Escalation,"The FRP client can leverage command shells such as PowerShell, Windows Management Instrumentation (WMI), and Z Shell (zsh) .",14,False,False
+T1059.001,Exfiltration over HTTP/HTTPS,A change in the NTDS.dit database location is detected. This could suggest an initial step in NTDS credential dumping where the database is being prepared for extraction.,15,True,True
+T1059.002,Exfiltration over HTTP/HTTPS,Often a sign of data staging for exfiltration. Monitor for unusual database operations in temp directories.,15,True,True
+T1059.003,Exfiltration over HTTP/HTTPS,"A new flush map file is being created for NTDS.dit. This may suggest ongoing operations related to NTDS credential dumping, potentially capturing uncommitted changes to the NTDS.dit file.",15,True,True
+T1059.004,Exfiltration over HTTP/HTTPS,"Represents the mounting of an NTDS.dit file from a volume shadow copy. This is a critical step in NTDS credential dumping, indicating active manipulation of a domain controller’s data.",15,True,True
+T1059.005,Exfiltration over HTTP/HTTPS,"The detachment of a database, particularly in a temp directory, could indicate the completion",15,True,True
+T1059.001,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.002,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.003,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.004,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.005,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.006,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.007,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.008,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.009,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.010,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.011,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1059.012,Exfiltration over HTTP/HTTPS,"of a credential dumping process, potentially as part of exfiltration preparations.",16,True,True
+T1010.001,Network Traffic Monitoring,network traffic for the industrial control system (ICS) and assess traffic anomalies for malicious activity.,17,False,True
+T1021.001,Intrusion Detection System (IDS) Rule,Configure intrusion detection systems (IDS) to create alarms for any ICS network traffic outside normal operations.,17,True,True
+T1022.001,Security Incident and Event Monitoring (SIEM),"Set up security incident and event monitoring (SIEM) to monitor, analyze, and correlate event logs from across the ICS network to identify intrusion attempts.",17,False,True
+T1070.001,Network Proxy Activity Detection,Use gait to detect network proxy activities.,17,False,False
+T1071.001,Lateral Movement,distant locations within a short timeframe from a single user may indicate an account is being used maliciously.,18,True,True
+T1071.002,Lateral Movement,Logons of unusual frequency or duration may indicate a threat actor attempting to access a system repeatedly or maintain prolonged sessions for the purpose of data extraction.,18,True,True
+T1071.003,Lateral Movement,"Review directories, such as C:\	emp\ and C:\\public\, for unexpected or unusual files.",18,True,False
+T1071.004,Lateral Movement,"Monitor these temporary file storage directories for files typically located in standard system paths, such as the System32 directory.",18,True,True
+T1210.001,Lateral Movement,"For example, Volt Typhoon has been observed downloading comsvcs.dll to a non-standard folder (this file is normally found in the System32 folder).",18,False,True
+T1210.002,Lateral Movement,"Incident Response If compromise, or potential compromise, is detected, organizations should assume full domain compromise because of Volt Typhoon’s known behavioral pattern of extracting the NTDS.dit from TLP:CLEAR Page 21 of 45 | Product ID: AA24-038A TLP:CLEAR the DCs.",18,False,True
+T1210.003,Lateral Movement,"Incident Response If compromise, or potential compromise, is detected, organizations should assume full domain compromise because of Volt Typhoon’s known behavioral pattern of extracting the NTDS.dit from TLP:CLEAR Page 21 of 45 | Product ID: AA24-038A TLP:CLEAR the DCs.",18,False,True
+T1210.004,Lateral Movement,"Incident Response If compromise, or potential compromise, is detected, organizations should assume full domain compromise because of Volt Typhoon’s known behavioral pattern of extracting the NTDS.dit from TLP:CLEAR Page 21 of 45 | Product ID: AA24-038A TLP:CLEAR the DCs.",18,False,True
+T1210.005,Lateral Movement,"Incident Response If compromise, or potential compromise, is detected, organizations should assume full domain compromise because of Volt Typhoon’s known behavioral pattern of extracting the NTDS.dit from TLP:CLEAR Page 21 of 45 | Product ID: AA24-038A TLP:CLEAR the DCs.",18,False,True
+T1210.006,Lateral Movement,"Incident Response If compromise, or potential compromise, is detected, organizations should assume full domain compromise because of Volt Typhoon’s known behavioral pattern of extracting the NTDS.dit from TLP:CLEAR Page 21 of 45 | Product ID: AA24-038A TLP:CLEAR the DCs.",18,False,True
+T1210.007,Lateral Movement,"Incident Response If compromise, or potential compromise, is detected, organizations should assume full domain compromise because of Volt Typhoon’s known behavioral pattern of extracting the NTDS.dit from TLP:CLEAR Page 21 of 45 | Product ID: AA24-038A TLP:CLEAR the DCs.",18,False,True
+T1210.008,Lateral Movement,"Incident Response If compromise, or potential compromise, is detected, organizations should assume full domain compromise because of Volt Typhoon’s known behavioral pattern of extracting the NTDS.dit from TLP:CLEAR Page 21 of 45 | Product ID: AA24-038A TLP:CLEAR the DCs.",18,False,True
+T1059.001,Privilege Escalation,to temporarily revoke privileges/access for affected accounts/devices.,19,True,True
+T1071.001,Lateral Movement,"i) Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",19,True,True
+T1085.001,Network Configuration Modification,3. Audit all network appliance and edge device configurations with indicators of malicious activity for signs of unauthorized or malicious configuration changes.,19,False,True
+T1089.001,Network Configuration Modification,"a. Change all credentials being used to manage network devices, to include keys and strings used to secure network device functions (SNMP strings/user credentials, IPsec/IKE preshared keys, routing secrets, TACACS/RADIUS secrets, RSA keys/certificates, etc.).",19,False,True
+T1090.001,Network Configuration Modification,b. Update all firmware and software to the latest version.,19,True,True
+T1015.001,Data Exfiltration,None,19,False,False
+T1016.001,Data Exfiltration,None,19,True,False
+T1030.001,Data Exfiltration,None,19,False,False
+T1031.001,Data Exfiltration,None,19,False,False
+T1032.001,Data Exfiltration,None,19,False,False
+T1033.001,Data Exfiltration,None,19,False,False
+T1034.001,Data Exfiltration,None,19,False,False
+T1010.001,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.001,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.002,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.003,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.004,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.005,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.006,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.007,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.008,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.009,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.010,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1210.011,Network Service Scanning,Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E].,20,False,True
+T1059.001,Use of Privilege Escalation,Change default passwords [CPG 2A] and ensure they meet the policy requirements for complexity.,22,True,True
+T1059.002,Use of Privilege Escalation,"o Administrators should never use administrator accounts for actions and activities not associated with the administrator role (e.g., checking email, web browsing).",22,True,True
+T1059.003,Use of Privilege Escalation,o Ensure administrator accounts only have the minimum permissions necessary to complete their tasks.,22,True,True
+T1059.004,Use of Privilege Escalation,"o Review account permissions for default/accounts for edge appliances/devices and remove domain administrator privileges, if identified.",22,True,True
+T1059.005,Use of Privilege Escalation,o Significantly limit the number of users with elevated privileges.,22,True,True
+T1059.006,Use of Privilege Escalation,o Remove accounts from high-privilege groups like Enterprise Admins and Schema Admins.,22,True,True
+T1059.007,Use of Privilege Escalation,o Temporarily reinstate these privileges only when necessary and under strict auditing to reduce the risk of privilege abuse.,22,True,False
+T1059.008,Use of Privilege Escalation,o Transition to Group Managed Service Accounts (gMSAs) where suitable for enhanced management and security of service account credentials.,22,True,True
+T1059.009,Use of Privilege Escalation,o Enforce strict policies via Group Policy and User Rights Assignments to limit high-privilege service accounts.,22,True,False
+T1059.010,Use of Privilege Escalation,o Consider using a privileged access management (PAM) solution to manage access to privileged accounts and resources [CPG 2L].,22,True,False
+T1059.001,Create a new credential,Regularly roll NTLM hashes of accounts that support token-based authentication.,23,True,True
+T1070.001,Create a new credential,Regularly roll NTLM hashes of accounts that support token-based authentication.,23,False,True
+T1190.001,Use credential stuffing,,23,False,True
+T1190.002,Use credential stuffing,,23,False,True
+T1190.003,Use credential stuffing,,23,False,True
+T1190.004,Use credential stuffing,,23,False,True
+T1190.005,Use credential stuffing,,23,False,True
+T1190.006,Use credential stuffing,,23,False,True
+T1190.007,Use credential stuffing,,23,False,True
+T1190.008,Use credential stuffing,,23,False,True
+T1190.009,Use credential stuffing,,23,False,True
+T1190.010,Use credential stuffing,,23,False,True
+T1059.001,RDP login attempts,RDP login attempts.,24,True,True
+T1210,Securely store sensitive data,"Securely store sensitive data (including operational technology documentation, network diagrams, etc.), ensuring that only authenticated and authorized users can access the data.",24,True,True
+T1211,Implement Network Segmentation,Implement network segmentation to isolate federation servers from other systems and limit allowed traffic to systems and protocols that require access in accordance with Zero Trust principles.,24,True,True
+T1212,Secure Cloud Assets,Harden cloud assets in accordance with vendor-provided or industry standard hardening guidance.,24,True,True
+T1213,Disable public access to cloud environment,"Revoke unnecessary public access to cloud environment. This involves reviewing and restricting public endpoints and ensuring that services like storage accounts, databases, and virtual machines are not publicly accessible unless absolutely necessary.",24,True,True
+T1011.001,Use of Privilege Escalation,"Regularly monitor and audit privileged cloud-based accounts, including service accounts, which are frequently abused to enable broad cloud resource access and persistence.",25,True,True
+T1070.001,Network Traffic Analysis,"For OT assets where logs are non-standard or not available, collect network traffic and communications between those assets and other assets.",25,False,True
+T1085.001,File Integrity Monitoring,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,25,False,True
+T1089.001,Log Analysis,"Store logs in a central system, such as a security information and event management (SIEM) tool or central database.",25,False,True
+T1090.001,Network Traffic Analysis,"For OT assets where logs are non-standard or not available, collect network traffic and communications between those assets and other assets.",25,True,True
+T1101.001,Establishing Baseline,"Establish and continuously maintain a baseline of installed tools and software, account behavior, and network traffic.",25,False,True
+T1010.001,Network Service Unsanctioned,"Denying all connections to the OT network by default unless explicitly allowed (e.g., by IP address and port) for specific system functionality.",26,False,True
+T1010.002,Network Service Unsanctioned,Requiring necessary communications paths between OT assets and IT environments.,26,False,False
+T1070.001,Exfiltration Over HTTP/HTTPS,PowerShell command extracts security log entries with the Event ID 4624 after a specified date. The output is formatted (fl *) and saved to user.dat.,29,False,True
+T1071.001,Exfiltration Over File Share,The output is formatted (fl *) and saved to user.dat,29,True,True
+T1210.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,False,True
+T1211.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,False,True
+T1212.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,False,True
+T1213.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,True,True
+T1214.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,False,True
+T1215.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,False,True
+T1216.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,True,True
+T1217.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,False,True
+T1218.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,True,True
+T1219.001,Lateral Movement,Potentially used to analyze logon patterns and identify potential targets for lateral movement.,29,True,True
+T1059.001,Exfiltration over HTTP/HTTPS,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,True,True
+T1070.001,Data Exfiltration,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,False,True
+T1210.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,False,True
+T1071.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,True,True
+T1212.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,False,True
+T1072.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,False,True
+T1213.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,True,True
+T1074.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,True,True
+T1214.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,False,True
+T1075.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,False,True
+T1215.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,False,True
+T1076.001,Data Staging,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",30,False,True
+T1059.001,Command and File Injection,"ipconfig Retrieves network configuration details, helpful for discovery and mapping the victim's network.",31,True,True
+T1071.001,Network Service Scanning,"net time /dom Queries or sets the network time for a domain, potentially used for reconnaissance or to manipulate system time.",31,True,True
+T1071.002,Network Service Scanning,"netstta -ano Lists active network connections and processes, helpful for identifying communication channels and potential targets.",31,True,False
+T1003.001,Data Exfiltration,The script is designed for user logon discovery in a Windows Active Directory environment. It retrieves a list of DCs and then queries security logs on these DCs for successful logon events (Event ID 4624) within the last day.,31,True,True
+T1003.002,Data Exfiltration,The script differentiates # Store successful logon events from security logs with the specified dates and workstation/IP in an array,31,True,False
+T1003.003,Data Exfiltration,foreach ($DC in $DCs){ $slogonevents = Get-Eventlog -LogName Security -ComputerName $DC.Hostname - after $startDate | where {$_.eventID -eq 4624 }},31,True,True
+T1003.004,Data Exfiltration,"foreach ($e in $slogonevents){ # Logon Successful Events # Local (Logon Type 2) if (($e.EventID -eq 4624 ) -and ($e.ReplacementStrings[8] -eq 2)){ write-host ""Type: Local Logon\ntDate: ""$e.TimeGenerated \tStatus: Success\tUser: ""$e.ReplacementStrings[5] \tWorkstation: ""$e.ReplacementStrings[11] } #",31,True,False
+T1003.005,Data Exfiltration,"foreach ($e in $slogonevents){ # Logon Successful Events # Remote (Logon Type 10) if (($e.EventID -eq 4624 ) -and ($e.ReplacementStrings[8] -eq 10)){ write-host ""Type: Remote Logon\ntDate: ""$e.TimeGenerated \tStatus: Success\tUser: ""$e.ReplacementStrings[5] \tWorkstation: ""$e.ReplacementStrings[11] ",31,True,False
+T1003.006,Data Exfiltration,"between local (Logon Type 2) and remote (Logon Type 10) logon events. For each event,",31,True,True
+T1059.001,Exfiltration over HTTP,"it extracts and displays details including the logon type, date/time of logon, status, account name, and the workstation or IP address used for the logon.",32,True,True

@@ -1,0 +1,89 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1210.001,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.002,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.003,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.004,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.005,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.006,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.007,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.008,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.009,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.010,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.011,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.012,Network Scanning,"GRU Unit 29155 cyber actors began deploying the destructive WhisperGate malware against multiple Ukrainian victim organizations as early as January 13, 2022.",0,False,True
+T1210.001,Network Service Scanning,GRU Unit 29155 expanded their tradecraft to include offensive cyber operations since at least 2020.,1,False,False
+T1211.001,Network Scanning,GRU Unit 29155 expanded their tradecraft to include offensive cyber operations since at least 2020.,1,False,False
+T1212.001,Network Exploration,GRU Unit 29155 expanded their tradecraft to include offensive cyber operations since at least 2020.,1,False,False
+T1213.001,Network Reconnaissance,GRU Unit 29155 expanded their tradecraft to include offensive cyber operations since at least 2020.,1,True,False
+T1214.001,Network Infiltration,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,False,True
+T1215.001,Network Exploitation,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,False,True
+T1216.001,Network Exfiltration,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,True,True
+T1217.001,Network Creation,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,False,True
+T1218.001,Network Maintenance,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,True,True
+T1219.001,Network Operations,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,True,True
+T1220.001,Network Exploitation,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,False,True
+T1221.001,Network Infiltration,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,False,True
+T1210.001,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.002,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.003,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.004,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.005,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.006,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.007,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.008,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.009,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.010,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.011,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.012,Network Scanning,"The FBI has observed more than 14,000 instances of domain scanning across at least 26 NATO members and several additional European Union (EU) countries.",2,False,True
+T1210.001,Network Service Scanning,"Unit 29155 cyber actors leveraged both Acunetix and Nmap to identify open ports, services, and vulnerabilities for networks .[6]",3,False,True
+T1210.002,Network Service Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.[10],3,False,True
+T1210.003,Network Service Scanning,"Once Unit 29155 cyber actors gained access to victim internal networks, they further used Nmap (via the Nmap Scripting Engine [NSE]) to write custom scripts for discovering and scanning other machines .",3,False,True
+T1210.004,Network Service Scanning,Unit 29155 cyber actors used Shodan to identify hosts with a specific set of vulnerabilities or device types .[12],3,False,True
+T1210.005,Network Service Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.[10],3,False,True
+T1210.006,Network Service Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.[10],3,False,True
+T1210.007,Network Service Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.[10],3,False,True
+T1210.008,Network Service Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.[10],3,False,True
+T1210.009,Network Service Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.[10],3,False,True
+T1210.010,Network Service Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.[10],3,False,True
+T1210.011,Network Service Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.[10],3,False,True
+T1210.012,Network Service Scanning,Unit 29155 cyber actors used MASSCAN and Nmap to discover other machines once inside victim networks.[10],3,False,True
+T1210.001,Network Service Scanning,"These cyber actors commonly attempt to exploit weaknesses in internet-facing systems, like the CVEs listed above, to initially access networks.",4,False,True
+T1210.002,Network Service Exploitation,"Attempts are then made to perform remote command execution via web to vulnerable IP cameras; if successful, cyber actors would dump configuration settings and credentials in plaintext",4,False,True
+T1003.001,Malware Analysis,Technical analysis can be found in Appendix A: WhisperGate Malware Analysis.,4,True,True
+T1003.002,Malware Analysis,Technical analysis can be found in Appendix A: WhisperGate Malware Analysis.,4,True,True
+T1210.003,Network Service Scanning,"These cyber actors commonly attempt to exploit weaknesses in internet-facing systems, like the CVEs listed above, to initially access networks.",4,False,True
+T1210.004,Network Service Exploitation,"Attempts are then made to perform remote command execution via web to vulnerable IP cameras; if successful, cyber actors would dump configuration settings and credentials in plaintext",4,False,True
+T1210.005,Network Service Scanning,"These cyber actors commonly attempt to exploit weaknesses in internet-facing systems, like the CVEs listed above, to initially access networks.",4,False,True
+T1210.006,Network Service Exploitation,"Attempts are then made to perform remote command execution via web to vulnerable IP cameras; if successful, cyber actors would dump configuration settings and credentials in plaintext",4,False,True
+T1210.007,Network Service Scanning,"These cyber actors commonly attempt to exploit weaknesses in internet-facing systems, like the CVEs listed above, to initially access networks.",4,False,True
+T1210.008,Network Service Exploitation,"Attempts are then made to perform remote command execution via web to vulnerable IP cameras; if successful, cyber actors would dump configuration settings and credentials in plaintext",4,False,True
+T1210.009,Network Service Scanning,"These cyber actors commonly attempt to exploit weaknesses in internet-facing systems, like the CVEs listed above, to initially access networks.",4,False,True
+T1210.010,Network Service Exploitation,"Attempts are then made to perform remote command execution via web to vulnerable IP cameras; if successful, cyber actors would dump configuration settings and credentials in plaintext",4,False,True
+T1210.001,Data Exfiltration,intended to dump configuration settings and credentials : hxxp://<IP>:<port>/PictureCatch.cgi?username=<NAME>&password= %3becho%20%22%3c%21--%23include%20file=%22SYS_CFG%22-- %3e%22%3etmp/Login.htm%3b&data_type=1&attachment=1&channel=1& secret=1&key=PWNED,5,False,True
+T1211.001,Data Exfiltration,hxxp://<IP>:<port>/ssi.cgi/tmp/Login.htm POST requests sent to victims with payloads,5,False,True
+T1212.001,Data Exfiltration,URL encoded values from txtUser for both commands decoded to embedded bash commands,5,False,True
+T1213.001,Data Exfiltration,${@print(system(,5,True,True
+T1210.001,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.002,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.003,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.004,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.005,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.006,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.007,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.008,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.009,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.010,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.011,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.012,Network Service Scanning,Cyber actors initiated Nmap scans on localized web servers.,6,False,True
+T1210.001,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.002,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.003,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.004,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.005,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.006,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.007,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.008,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.009,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.010,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.011,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True
+T1210.012,Exfiltration over HTTP,"Exfiltration In several instances, analysis identified Unit 29155 cyber actors compressing victim data (e.g., the entire filesystem, select file system artifacts or user data, and/or database dumps) to send back to their infrastructure.",8,False,True

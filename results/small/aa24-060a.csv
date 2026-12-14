@@ -1,0 +1,47 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1210.001,Network Scanning,"Phobos ransomware incidents impacting state, local, tribal, and territorial (SLTT) governments have been regularly reported to the MS-ISAC.",0,False,True
+T1210.001,Command and Control,Phobos actors run executables like 1saas.exe or cmd.exe to deploy additional Phobos payloads that have elevated privileges enabled .,2,False,True
+T1210.002,Command and Control,Phobos actors can use the previous commands to perform various windows shell functions.,2,False,True
+T1210.003,Command and Control,"Phobos actors can evade detection by using the following tools: Universal Virus Sniffer, Process Hacker, and PowerTool .",2,False,True
+T1210.004,Command and Control,Phobos actors have been observed bypassing organizational network defense protocols by modifying system firewall configurations using commands like netsh firewall set opmode mode=disable.,2,False,False
+T1210.005,Command and Control,"Phobos actors use the Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for different subsets of commands.",2,False,False
+T1210.006,Command and Control,"Phobos actors use the Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for different subsets of commands.",2,False,False
+T1210.007,Command and Control,"Phobos actors use the Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for different subsets of commands.",2,False,False
+T1210.008,Command and Control,"Phobos actors use the Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for different subsets of commands.",2,False,False
+T1210.009,Command and Control,"Phobos actors use the Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for different subsets of commands.",2,False,False
+T1210.010,Command and Control,"Phobos actors use the Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for different subsets of commands.",2,False,False
+T1210.011,Command and Control,"Phobos actors use the Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for different subsets of commands.",2,False,False
+T1210.012,Command and Control,"Phobos actors use the Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for different subsets of commands.",2,False,False
+T1210.001,Use of built-in Windows API functions to steal tokens,Phobos actors have been observed using built-in Windows API functions to steal tokens,3,False,True
+T1210.002,Use of built-in Windows API functions to bypass access,"Phobos actors have been observed using built-in Windows API functions to steal tokens, bypass access controls",3,False,False
+T1210.003,Use of built-in Windows API functions to create new process,"Phobos actors have been observed using built-in Windows API functions to steal tokens, bypass access controls, and create new processes",3,False,False
+T1210.004,Use of built-in Windows API functions to escalate privileges,"Phobos actors have been observed using built-in Windows API functions to steal tokens, bypass access controls, and create new processes to escalate privileges",3,False,False
+T1210.005,Use of cached password hashes for authentication,Phobos actors attempt to authenticate using cached password hashes on victim machines until they reach domain administrator access,3,False,True
+T1001.001,Use of open source tools to enumerate active directory,Phobos actors additionally use open source tools such as Bloodhound and Sharphound to enumerate the active directory,3,True,True
+T1001.002,Use of open source tools to export browser client,"Mimikatz and NirSoft, as well as Remote Desktop Passview to export browser client credentials , have also been used",3,True,True
+T1001.003,Use of open source tools to export files,"Phobos actors use open source tools such as Bloodhound and Sharphound to enumerate the active directory . Mimikatz and NirSoft, as well as Remote Desktop Passview to export browser client credentials , have also been used",3,True,False
+T1002.001,Use of WinSCP for file exfiltration,Phobos actors have been observed using WinSCP and Mega.io for file exfiltration,3,False,True
+T1002.002,Use of Mega.io for file exfiltration,Phobos actors install Mega.io and use it to export victim files directly to a cloud storage provider,3,False,True
+T1002.003,Use of Mega.io to archive files,Data is typically archived as either a .rar or .zip file to be later exfiltrated,3,False,True
+T1003.001,Use of vssadmin.exe to discover and delete volume shadow,Phobos actors use vssadmin.exe and Windows Management Instrumentation command-line utility (WMIC) to discover and delete volume shadow copies in Windows environments,3,True,False
+T1070.001,Exfiltration over HTTP,"The Phobos actors use various instant messaging applications such as ICQ, Jabber, and QQ to communicate.",4,False,False
+T1003.001,Data Stolen,and host stolen victim data.,4,True,True
+T1071.001,Data Stolen,"See Figure 2 for a list of email providers used by the following Phobos affiliates: Devos, Eight, Elbie, Eking, and Faust.[6]",4,True,True
+T1071.002,Data Stolen,Figure 1: Phobos Affiliate Providers List,4,True,True
+T1071.003,Data Stolen,See Table 1 through 6 for IOCs obtained from CISA and the FBI investigations from September through November 2023.,4,True,True
+T1071.004,Data Stolen,Table 1: Associated Phobos Domains,4,True,True
+T1071.005,Data Stolen,Table 2: Observed Phobos Shell Commands,4,True,True
+T1071.006,Data Stolen,Table 3: Observed Phobos Registry Keys,4,False,True
+T1071.007,Data Stolen,Table 4: Observed Phobos Actor Email Addresses,4,False,True
+T1210.001,Network Service,185.202.0[.]111 (September 2023) Win32.exe,5,False,True
+T1210.002,Network Service,185.202.0[.]111 (December 2023) .txt,5,False,True
+T1210.003,Network Service,185.202.0[.]111 (December 2023) cobaltstrike_shellcode[.]exe (C2 activity),5,False,False
+T1210.004,Network Service,185.202.0[.]111 (December 2023) 147.78.47[.]224,5,False,False
+T1210.005,Network Service,194.165.16[.]4 (October 2023) Win32.exe,5,False,True
+T1210.006,Network Service,45.9.74[.]14 (December 2023) 147.78.47[.]224,5,False,True
+T1210.007,Network Service,185.202.0[.]111 (December 2023) 185.202.0[.]111,5,False,False
+T1210.008,Network Service,185.202.0[.]111 (December 2023) 185.202.0[.]111,5,False,False
+T1210.009,Network Service,185.202.0[.]111 (December 2023) 185.202.0[.]111,5,False,False
+T1210.010,Network Service,185.202.0[.]111 (December 2023) 185.202.0[.]111,5,False,False
+T1210.011,Network Service,185.202.0[.]111 (December 2023) 185.202.0[.]111,5,False,False
+T1210.012,Network Service,185.202.0[.]111 (December 2023) 185.202.0[.]111,5,False,False

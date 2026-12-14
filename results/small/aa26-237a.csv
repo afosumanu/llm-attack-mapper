@@ -1,0 +1,152 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1010.001,Network Search,"In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",0,False,True
+T1210.001,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.002,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.003,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.004,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.005,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.006,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.007,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.008,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.009,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.010,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.011,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.012,Network Scanning,"Emulating cyber threat actor tradecraft, the red team attempts to gain and maintain persistent access to an organization’s network and sensitive business systems (SBSs) while avoiding detection.",2,False,True
+T1210.001,Use of default credentials,The team used the internal email address to send phishing emails and gained initial access to four workstations.,3,False,True
+T1210.002,Use of stolen credentials,,3,False,True
+T1210.003,Use of privilege escalation,"The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",3,False,True
+T1210.004,Use of certificate impersonation,The team identified multiple templates with,3,False,True
+T1003.001,Reconnaissance,"During reconnaissance, CISA’s red team identified a web application with default credentials for multiple built-in user accounts",3,True,True
+T1003.002,Reconnaissance,The team used the internal email address to send phishing emails and gained initial access to four workstations.,3,True,True
+T1003.003,Reconnaissance,The team queried the organization’s Active Directory Certificate Service (ADCS) certificate templates.,3,True,False
+T1003.004,Reconnaissance,The team queried the organization’s Active Directory Certificate Service (ADCS) certificate templates.,3,True,False
+T1003.005,Reconnaissance,The team identified multiple templates with,3,True,True
+T1003.006,Reconnaissance,The team identified multiple templates with,3,True,True
+T1003.007,Reconnaissance,The team identified a web application with default credentials for multiple built-in user accounts that allowed the team to send emails from an internal email address.,3,True,False
+T1003.008,Reconnaissance,The team used the internal email address to send phishing emails and gained initial access to four workstations.,3,True,True
+T1059.001,Privilege Escalation,The red team exploited the misconfigured MAQ to create a machine account and then exploited a misconfigured ADCS template to request a certificate for the newly created machine account .,4,True,True
+T1210,Lateral Movement,"They could then obtain certificates for any user account, providing means for lateral movement.",4,True,True
+T1211,Lateral Movement,The team’s plan to achieve SBS access included the following steps: 1. Use previously acquired AD data to identify users and groups related to the SBS. 2. Query system center configuration manager (SCCM) servers to enumerate user-device relationships and identify the workstations assigned to each  ,4,True,True
+T1212,Lateral Movement,3. Move laterally from the SCCM server to the target users’ workstations.,4,True,True
+T1213,Lateral Movement,4. Find credential material on the target user’s workstation to access the SBS.,4,True,True
+T1214,Lateral Movement,"5. Verify administrative access to the SBS would allow compromise of the availability, integrity, and/or confidentiality of the system and its data.",4,False,True
+T1215,Lateral Movement,"For SBS 1, a database, the team located cleartext credentials on an administrative user’s workstation providing access to the system .",4,False,True
+T1216,Lateral Movement,"For SBS 2, also a database, the red team searched the targeted user’s workstations for connections.json and product-preferences.xml files for a Structured Query Language (SQL) developer tool.",4,True,True
+T1217,Lateral Movement,The team decrypted these files to obtain the cleartext password to the database .,4,True,True
+T1218,Lateral Movement,"For SBS 3, an automated processing system, the red team acquired long-lived static Amazon Web Service (AWS) identity and access management (IAM) user credentials saved in configuration files in targeted users’ home directories.",4,True,True
+T1210.001,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.002,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.003,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.004,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.005,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.006,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.007,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.008,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.009,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.010,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.011,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1210.012,Network Service Unaccounted For,The red team obtained administrative access to all targeted SBSs without defensive intervention by proxying tools through compromised workstations and using the collected credentials.,5,False,True
+T1059.001,Mail.Read,Read Outlook emails.,6,True,True
+T1059.002,Mail.ReadWrite,Read and write Outlook emails.,6,True,True
+T1059.003,Chat.Read.All,Access Teams messages.,6,True,True
+T1059.004,Files.Read.All,Access OneDrive.,6,True,True
+T1059.005,Application.ReadWrite.All,Add Client Secrets to any application or SP.,6,True,True
+T1059.006,AppRoleAssignment.ReadWrite.All,Lets an SP grant itself powerful Graph application permissions such as Chat.Read.All or RoleManagement.ReadWrite.Directory.,6,True,True
+T1210.001,Identify By Owner,Identifying the owner of an application with Mail.ReadWrite permissions.,6,False,True
+T1210.002,Lateral Movement,Moving laterally to the owner’s machine.,6,False,True
+T1210.003,Obtain Primary Refresh Token,Obtaining access to the user’s primary refresh token (PRT).,6,False,True
+T1210.004,Use Primary Refresh Token,Using the PRT to request access and refresh tokens for the targeted application’s owner.,6,False,True
+T1210.005,Use Access Token,Using the access token to add a new client secret to the target application.,6,False,True
+T1210.006,Use New Client Secret,Using the new client secret to request a new access token for the target application.,6,False,True
+T1011.001,Reconnaissance,"The CISA red team gathered email addresses from public websites and sent phishing emails that eventually led to three users clicking on a malicious link, giving the red team access to three workstations.",7,True,False
+T1071.001,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,True,True
+T1210.001,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.002,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.003,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.004,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.005,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.006,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.007,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.008,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.009,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.010,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,False,True
+T1210.001,Domain Compromise,"Domain Compromise With persistent access to the internal network, the red team searched for ways to escalate their privileges over the domain to facilitate lateral movement and access SBSs.",8,False,True
+T1210.002,Domain Compromise,The red team created a new machine account with a hostname designed to resemble a legitimate host. The creation of the machine account provided the red team with a domain account and a password that they controlled.,8,False,True
+T1210.003,Domain Compromise,"The tool’s traffic was proxied through the assume breach host, circumventing restrictions imposed by host-based EDR.",8,False,True
+T1210.004,Domain Compromise,"AD data showed that the newly acquired service account had outbound object control over almost 1,000 accounts within the domain due to its group membership.",8,False,True
+T1210.005,Domain Compromise,"Most notably, the service account had TLP:CLEAR AllExtendedRights permission over a domain controller, which enabled the team to conduct a resource- based constrained delegation attack, granting them DCSync privileges and the ability to obtain AD account credentials.",8,False,False
+T1210.006,Domain Compromise,The team used these credentials throughout the remainder of their assessment to access servers and workstations.,8,False,True
+T1210.007,Domain Compromise,"One of the first accounts the red team DCSynced was the krbtgt account, which a malicious cyber actor could use to forge Golden Tickets that allow for impersonation of any user in Organization B’s domain.",8,False,True
+T1002.001,Post Exploitation Sensitive Business Systems,"To do this, the team",8,False,True
+T1002.002,Post Exploitation Sensitive Business Systems,"The TAs provided the names of two SBSs, one of which the red team successfully compromised.",8,False,True
+T1002.003,Post Exploitation Sensitive Business Systems,"To do this, the team",8,False,True
+T1210.001,Impersonation,"Because the red team had already compromised the on-premises (on-prem) AD environment, they could impersonate this user to access the server.",9,False,True
+T1070.001,Password-Hashing,The team: 1. Used DCSync to acquire the user’s AES256 password hash.,9,False,True
+T1070.002,Password-Hashing,The team: 1. Used the password hash to request a Kerberos ticket-granting ticket (TGT) for the user.,9,False,False
+T1070.003,Password-Hashing,The team: 1. Used the TGT to request a Kerberos service ticket for the web server’s service principal name (SPN).,9,True,False
+T1211.001,Proxy,The red team configured their VM to proxy any traffic to Organization B’s network through a SOCKS proxy that tunneled traffic through a compromised host.,9,False,True
+T1211.002,Proxy,The red team imported it into a Windows virtual machine (VM) on their infrastructure.,9,False,True
+T1211.003,Proxy,The red team configured their VM to proxy any traffic to Organization B’s network through a SOCKS proxy that tunneled traffic through a compromised host.,9,False,True
+T1211.004,Proxy,The red team imported it into a Windows virtual machine (VM) on their infrastructure.,9,False,True
+T1211.005,Proxy,The red team configured their VM to proxy any traffic to Organization B’s network through a SOCKS proxy that tunneled traffic through a compromised host.,9,False,True
+T1211.006,Proxy,The red team imported it into a Windows virtual machine (VM) on their infrastructure.,9,False,True
+T1211.007,Proxy,The red team configured their VM to proxy any traffic to Organization B’s network through a SOCKS proxy that tunneled traffic through a compromised host.,9,False,True
+T1211.008,Proxy,The red team imported it into a Windows virtual machine (VM) on their infrastructure.,9,False,True
+T1210.001,Use of Kerberos tickets for authentication,"To abuse Seamless SSO, the red team acquired encrypted credentials of a target user via DCSync and then used the Rubeus “asktgs” module to request service tickets used for SSO.",10,False,True
+T1211.001,Use of service tickets for authentication,The red team imported the service tickets to their workstation and proxied their traffic through Organization B’s network using a SOCKS proxy.,10,False,True
+T1059.001,Use of credentials obtained from a compromised account,"With cleartext credentials for Sync_[redacted], the red team logged into the Azure portal.",10,True,True
+T1070.001,Use of credentials obtained from a compromised account,With cleartext MSOL credentials and logged into the Azure portal because MSOL accounts used to have a large number of permissions;,10,False,False
+T1210.001,Use of Privilege Escalation,They reviewed the previously obtained Entra ID data and looked for applications that had excessive permissions and were accessible to AD-synced service accounts.,11,False,True
+T1210.002,Use of Privilege Escalation,The application was owned by an AD-Synced account that was disabled in AD.,11,False,True
+T1210.003,Use of Privilege Escalation,"Using a compromised host in the on-prem environment, they re-enabled this account, DCSynced its credentials, and used the AES256 hash to request Kerberos tickets.",11,False,True
+T1210.004,Use of Privilege Escalation,Using the tickets to authenticate to Entra ID and were then able to add a client secret to the application.,11,False,False
+T1210.005,Use of Privilege Escalation,This gave them the ability to retrieve the emails of every user within Organization B’s environment from the public internet.,11,False,True
+T1210.006,Use of Privilege Escalation,Using the tickets to authenticate to Entra ID and were then able to add a client secret to the application.,11,False,False
+T1210.007,Use of Privilege Escalation,This gave them the ability to retrieve the emails of every user within Organization B’s environment from the public internet.,11,False,True
+T1210.008,Use of Privilege Escalation,Using the tickets to authenticate to Entra ID and were then able to add a client secret to the application.,11,False,False
+T1210.009,Use of Privilege Escalation,This gave them the ability to retrieve the emails of every user within Organization B’s environment from the public internet.,11,False,True
+T1210.010,Use of Privilege Escalation,Using the tickets to authenticate to Entra ID and were then able to add a client secret to the application.,11,False,False
+T1210.011,Use of Privilege Escalation,This gave them the ability to retrieve the emails of every user within Organization B’s environment from the public internet.,11,False,True
+T1210.012,Use of Privilege Escalation,Using the tickets to authenticate to Entra ID and were then able to add a client secret to the application.,11,False,False
+T1059.001,Use credentials to access a system,Red team compromised a different account and accessed Entra ID by abusing Seamless SSO.,12,True,True
+T1210.001,Use alternative credentials,Red team compromised a different account and accessed Entra ID by abusing Seamless SSO.,12,False,True
+T1210.002,Use stolen credentials,,12,False,True
+T1210.003,Use privilege escalation,"Organization B had excessive permissions and misconfigurations in AD and service accounts, which the red team leveraged for privilege escalation.",12,False,True
+T1210.004,Use weak or default credentials,"The account did not have MFA and had overly permissive application permissions, indicating the need for more mature cloud security processes.",12,False,True
+T1210.005,Use plaintext credentials,"Organization B could improve credential hygiene, as the red team found credentials for OT systems stored in plaintext on jump servers.",12,False,True
+T1210.006,Use weak or default passwords,,12,False,True
+T1210.007,Use weak or default authentication mechanisms,,12,False,True
+T1210.008,Use weak or default encryption mechanisms,,12,False,True
+T1210.009,Use weak or default access controls,,12,False,True
+T1210.010,Use weak or default network services,,12,False,True
+T1210.011,Use weak or default protocols,,12,False,True
+T1010.001,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1070.001,Lateral Movement,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.001,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.002,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.003,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.004,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.005,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.006,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.007,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.008,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.009,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1210.010,Network Service Scanning,"while segmentation and egress controls were effective, ongoing review and tightening of IT/OT connectivity and access architectures would reduce opportunities for lateral movement.",13,False,True
+T1059.001,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.002,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.003,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.004,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.005,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.006,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.007,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.008,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.009,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.010,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.011,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.012,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.001,Abusing Active Directory Certificate Services,Pre- Owned: Abusing Active Directory Certificate Services for information about the ESC1 misconfiguration.,15,True,True
+T1059.002,Abusing Active Directory Certificate Services,▪ Workstations where MAQ was misconfigured.,15,True,True
+T1059.003,Abusing Active Directory Certificate Services,▪ Service accounts with excessive permissions.,15,True,True
+T1059.004,Abusing Active Directory Certificate Services,▪ Cleartext credentials.,15,True,True
+T1059.005,Abusing Active Directory Certificate Services,▪ Endpoint management systems that lacked additional security controls.,15,True,True
+T1059.006,Abusing Active Directory Certificate Services,▪ AD misconfigurations and user accounts with excessive permissions.,15,True,True

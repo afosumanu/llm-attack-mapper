@@ -1,0 +1,77 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1011.001,Reconnaissance,"Rhysida has predominately been deployed against the education, healthcare, manufacturing, information technology, and government sectors since May 2023.",0,True,True
+T1071.001,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1071.002,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1071.003,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1071.004,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1071.005,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1071.006,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,False,True
+T1071.007,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,False,True
+T1071.008,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,False,True
+T1071.009,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,False,True
+T1071.010,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,False,True
+T1071.011,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,False,True
+T1059.001,Create Child Process,Prioritize remediating known exploited vulnerabilities.,1,True,True
+T1071.001,Use Pseudonymous or Anonymized Network Service,"Enable multifactor authentication (MFA) for all services to the extent possible, particularly for webmail, VPN, and accounts that access critical systems.",1,True,True
+T1012.001,Segment Networks,Segment networks to prevent the spread of ransomware.,1,False,True
+T1210.001,Initial Access via External Remote Services,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist within a network.,2,False,True
+T1210.002,Initial Access via VPN,Rhysida actors have commonly been observed authenticating to internal VPN access points with compromised valid credentials,2,False,True
+T1210.003,Initial Access via Gootloader Malware,Rhysida actors have also used Gootloader malware at times for initial access,2,False,True
+T1210.004,Living off the Land - RDP Connections,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations. This allows the actors to evade detection by blending in with normal Windows systems and network activities.,2,False,True
+T1210.005,Living off the Land - VPN Access,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations. This allows the actors to evade detection by blending in with normal Windows systems and network activities.,2,False,True
+T1210.006,Living off the Land - PowerShell,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations. This allows the actors to evade detection by blending in with normal Windows systems and network activities.,2,False,True
+T1210.007,Living off the Land - Enumerating Victim Environments,"Ipconfig , whoami , nltest , and several net commands have been used to enumerate victim environments and gather information about domains.",2,False,True
+T1210.008,Living off the Land - Gathering Information about Network,"In one instance of using compromised credentials, actors leveraged net commands within PowerShell to identify logged-in users and perform reconnaissance on network accounts within the victim environment.",2,False,True
+T1210.001,Network Service,Rhysida actors have been observed launching Windows PowerShell Integrated Scripting Environment (ISE) prior to executing a malicious script (1.ps1 from a folder in %AppData%\!\Temp%),3,False,False
+T1210.002,Network Service,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,3,False,True
+T1210.003,Network Service,Rhysida actors have been observed creating Secure Shell (SSH) PuTTy connections for lateral movement.,3,False,True
+T1210.004,Network Service,"In one example, analysis of PowerShell console host history for a compromised user account revealed Rhysida actors leveraged PuTTy to remotely connect to systems via SSH",3,False,True
+T1210.005,Network Service,Rhysida actors have been observed launching Windows PowerShell Integrated Scripting Environment (ISE) prior to executing a malicious script (1.ps1 from a folder in %AppData%\!\Temp%),3,False,False
+T1059.001,Exfiltration over HTTP,Rhysida actors have been observed using this for NTDS dumping in various instances.,4,True,True
+T1071.001,Malicious/Unwanted Software,AnyDesk A common software that can be maliciously used by threat actors to obtain remote access and maintain persistence .,4,True,True
+T1071.002,Malicious/Unwanted Software,AnyDesk also supports remote file transfer.,4,True,True
+T1071.003,Malicious/Unwanted Software,AnyDesk A common software that can be maliciously used by threat actors to obtain remote access and maintain persistence .,4,True,True
+T1071.004,Malicious/Unwanted Software,AnyDesk also supports remote file transfer.,4,True,True
+T1071.005,Malicious/Unwanted Software,AnyDesk A common software that can be maliciously used by threat actors to obtain remote access and maintain persistence .,4,True,True
+T1071.006,Malicious/Unwanted Software,AnyDesk also supports remote file transfer.,4,False,True
+T1071.007,Malicious/Unwanted Software,AnyDesk A common software that can be maliciously used by threat actors to obtain remote access and maintain persistence .,4,False,True
+T1071.008,Malicious/Unwanted Software,AnyDesk also supports remote file transfer.,4,False,True
+T1071.009,Malicious/Unwanted Software,AnyDesk A common software that can be maliciously used by threat actors to obtain remote access and maintain persistence .,4,False,True
+T1071.010,Malicious/Unwanted Software,AnyDesk also supports remote file transfer.,4,False,True
+T1071.011,Malicious/Unwanted Software,AnyDesk A common software that can be maliciously used by threat actors to obtain remote access and maintain persistence .,4,False,True
+T1210.001,Data Exfiltration,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",5,False,True
+T1210.002,Data Exfiltration,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",5,False,False
+T1210.003,Data Exfiltration,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",5,False,True
+T1210.004,Data Exfiltration,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",5,False,False
+T1210.005,Data Exfiltration,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",5,False,True
+T1210.006,Data Exfiltration,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",5,False,False
+T1210.007,Data Exfiltration,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",5,False,True
+T1210.008,Data Exfiltration,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",5,False,False
+T1210.009,Data Exfiltration,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",5,False,True
+T1210.010,Data Exfiltration,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",5,False,False
+T1210.011,Data Exfiltration,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",5,False,True
+T1210.012,Data Exfiltration,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",5,False,False
+T1210.001,Data Exfiltration,sensitive exfiltrated data unless the ransom is paid.,6,False,True
+T1211.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,False,True
+T1212.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,False,True
+T1213.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1214.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,False,True
+T1215.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,False,True
+T1216.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1217.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,False,True
+T1218.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1219.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1220.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,False,True
+T1221.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,False,True
+T1059.001,Use of PsExec,PsExec64.exe edfae1a69522f87b12c6dac3225d930e4848832e3c551ee1e7d31736bf4525ef,7,True,True
+T1210.001,Use of PsExec,psexec,7,False,True
+T1210.002,Use of PsExec,psexec,7,False,True
+T1210.003,Use of PsExec,psexec,7,False,True
+T1210.004,Use of PsExec,psexec,7,False,True
+T1210.005,Use of PsExec,psexec,7,False,True
+T1210.006,Use of PsExec,psexec,7,False,True
+T1210.007,Use of PsExec,psexec,7,False,True
+T1210.008,Use of PsExec,psexec,7,False,True
+T1210.009,Use of PsExec,psexec,7,False,True
+T1210.010,Use of PsExec,psexec,7,False,True
+T1210.011,Use of PsExec,psexec,7,False,True

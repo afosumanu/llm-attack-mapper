@@ -1,0 +1,90 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1011.001,Reconnaissance,The Gunra ransomware variant first appeared in 2025 and expanded to RaaS operations in 2026.,0,True,True
+T1071.001,Network Scanning,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1072.001,Network System Scanning,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,False,True
+T1074.001,Network System Scanning,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1190.001,Lateral Movement,,0,False,True
+T1059,Segment networks to restrict lateral movement from an,Segment networks to restrict lateral movement from an initially compromised device to other systems in the organization.,1,True,True
+T1210.001,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.002,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.003,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.004,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.005,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.006,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.007,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.008,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.009,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.010,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.011,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.012,Network Service Scanning,"As of early 2026, Gunra expanded its operations through a structured ransomware-as-a-service (RaaS) affiliate program advertised on dark web forums to financially motivated cybercriminals.",2,False,True
+T1210.001,Network Service Scanning,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.002,Network Service Exploitation,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.003,Network Service Scanning,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.004,Network Service Exploitation,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.005,Network Service Scanning,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.006,Network Service Exploitation,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.007,Network Service Scanning,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.008,Network Service Exploitation,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.009,Network Service Scanning,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.010,Network Service Exploitation,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.011,Network Service Scanning,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1210.012,Network Service Exploitation,"The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices, including firewall and VPN appliances.",3,False,False
+T1059.001,Bypass Software Restriction Policies,Authentication bypass vulnerability affecting specific FortiOS and FortiProxy versions (see CVE record for more details).,4,True,True
+T1210.001,Use Alternate Authentication Methods,KNPA observed Gunra actors exploit credential-exposure and Secure Shell (SSH) access control vulnerabilities in internet-facing VPN gateways to gain unauthorized remote access.,4,False,True
+T1210.002,Use Privilege Escalation,"KPNA observed that against one victim, Gunra actors gained access to an administrator account for a secure socket layer (SSL)-VPN appliance by exploiting default credentials when account lockout controls were not present.",4,False,False
+T1210.003,Use Privilege Escalation,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,4,False,False
+T1210.004,Use Privilege Escalation,The actors modified the account configuration to bypass the mandatory password change requirement enforced on the account and subsequently leveraged it for malicious activities.,4,False,False
+T1210.005,Use Privilege Escalation,"Using stolen session information, Gunra actors gained initial access to the internal virtual desktop infrastructure (VDI) environment and conducted lateral movement via RDP.",4,False,False
+T1210.006,Use Privilege Escalation,"The actors pivoted to multiple critical systems, including the VDI authentication web server, the internal Active Directory (AD) server, and virtual desktops assigned to IT personnel.",4,False,True
+T1210.007,Use Privilege Escalation,The actors modified the account configuration to bypass the mandatory password change requirement enforced on the account and subsequently leveraged it for malicious activities.,4,False,False
+T1210.008,Use Privilege Escalation,The actors modified the account configuration to bypass the mandatory password change requirement enforced on the account and subsequently leveraged it for malicious activities.,4,False,False
+T1210.009,Use Privilege Escalation,The actors modified the account configuration to bypass the mandatory password change requirement enforced on the account and subsequently leveraged it for malicious activities.,4,False,False
+T1210.010,Use Privilege Escalation,The actors modified the account configuration to bypass the mandatory password change requirement enforced on the account and subsequently leveraged it for malicious activities.,4,False,False
+T1210.011,Use Privilege Escalation,The actors modified the account configuration to bypass the mandatory password change requirement enforced on the account and subsequently leveraged it for malicious activities.,4,False,False
+T1210.001,Impersonation,"The actors then used stolen session cookies to conduct session hijacking, impersonating legitimate users to gain access to the internal network.",5,False,False
+T1211.001,Session Hijacking,"The actors then used stolen session cookies to conduct session hijacking, impersonating legitimate users to gain access to the internal network.",5,False,False
+T1071.001,Password-Hashing,observed multiple instances of Gunra actors using secretsdump.py (another Impacket library) to conduct OS credential dumping against compromised domain controllers to extract password hashes of user accounts from the NT Directory Services (NTDS) file.,5,True,True
+T1210.002,Pass-the-Hash,This enabled pass-the-hash or pass-the-ticket attacks for lateral movement into other privileged systems.,5,False,True
+T1210.003,Pass-the-Ticket,This enabled pass-the-hash or pass-the-ticket attacks for lateral movement into other privileged systems.,5,False,True
+T1212.001,Session Cookie Theft,"For one victim, Gunra actors manipulated the network traffic control functionality of an SSL-VPN appliance to collect credentials and session information transmitted by users authenticating to a corporate VDI authentication portal.",5,False,False
+T1212.002,Session Cookie Impersonation,"The actors then used stolen session cookies to conduct session hijacking, impersonating legitimate users to gain access to the internal network.",5,False,False
+T1211.002,Session Hijacking (Impersonation),"The actors then used stolen session cookies to conduct session hijacking, impersonating legitimate users to gain access to the internal network.",5,False,False
+T1210.004,OTP Bypass,"For the same victim, the Gunra actors modified authentication processing files on the corporate VDI authentication portal server to allow successful authentication when a specific, Gunra-designated one time password (OTP) value was entered, thereby enabling the continuous bypass of multi-factor",5,False,True
+T1071.001,Reconnaissance,"filtering logic to exclude common system directories (e.g., C:\Windows, C:\Program Files, C:\Program Files (x86)) from the file system reconnaissance",6,True,True
+T1071.002,Reconnaissance,"Prior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting",6,True,False
+T1003.001,Data Exfiltration,"Collection and Exfiltration Prior to data encryption, Gunra actors collect sensitive victim data as part of their double-extortion strategy.",6,True,True
+T1003.002,Data Exfiltration,"The FBI observed actors collecting files from victims that included business-critical documents, databases, personally identifiable information (PII), and internal email communications.",6,True,False
+T1003.003,Data Exfiltration,Gunra actors’ custom support for filtering redundant system files during initial discovery/file system reconnaissance streamlines the actors’ collection of user-specific data from local victim machines.,6,True,False
+T1003.004,Data Exfiltration,The FBI observed Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,6,True,False
+T1003.005,Data Exfiltration,"For at least one known Gunra victim, the actors generated compressed archives with sensitive data and exfiltrated the archives to the file-sharing service Mega;",6,True,False
+T1003.006,Data Exfiltration,The volume of exfiltrated data ranged up to tens of terabytes.,6,True,True
+T1003.007,Data Exfiltration,"In addition to collecting business-critical documents, the KNPA identified a victim case in which Gunra actors connected to the VDI environments of IT personnel and collected sensitive documents containing system and network configuration information.",6,True,False
+T1003.008,Data Exfiltration,"The actors then leveraged enterprise server credentials stolen from a system access control server to deploy ransomware to encrypt key assets, including database servers and network attached storage (NAS) systems.",6,True,False
+T1210.001,Lateral Movement,"In addition to collecting business-critical documents, the KNPA identified a victim case in which Gunra actors connected to the VDI environments of IT personnel and collected sensitive documents containing system and network configuration information.",6,False,False
+T1210.002,Lateral Movement,"The actors then leveraged enterprise server credentials stolen from a system access control server to deploy ransomware to encrypt key assets, including database servers and network attached storage (NAS) systems.",6,False,False
+T1490,Use of Windows Management Tools,"To increase the likelihood of ransom payment and prevent system recovery [T1490], Gunra actors also used Windows Management",7,True,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1070.001,Data Exfiltration,"against one Gunra victim, Gunra actor s deleted backup and archived data stored on backup infrastructure at both the primary data center and disaster recovery center before and after the ransomware deployment .",8,False,True
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,13 cmd.exe /c C:\\Windows\\System32\\wbem\\WMIC.exe shadowcopy where \,8,False,False
+T1210.001,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.002,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.003,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.004,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.005,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.006,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.007,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.008,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.009,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.010,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.011,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.012,Network Service,Gunra utilized several tools from this suite.,9,False,True
+T1210.001,Use of Privilege Escalation,"allow threat actors to exploit scheduled tasks on vulnerable FortiOS firewall devices to create a new, malicious persistent user forticloud-sync with super user privileges and a hard-coded password.",10,False,True

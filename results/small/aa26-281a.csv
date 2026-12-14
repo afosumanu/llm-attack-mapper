@@ -1,0 +1,81 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1210.001,Network Scanning,"Chinese government-linked cyber threat actors, enabled by the Integrity Technology Group, are combining automated scanning tools, large-scale botnets, and hands-on exploitation techniques to target and steal sensitive data from organizations worldwide, including US critical infrastructure sectors.",0,False,True
+T1210.002,Cross-Site Scripting (XSS),"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,False,True
+T1210.003,Password Spraying,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers,",0,False,True
+T1210.004,Establishing Persistence via VPN Software,These actors establish persistence through VPN software and exfiltrating emails and credentials using scripts.,0,False,False
+T1003.001,Exfiltration over HTTP,These actors exfiltrating emails and credentials using scripts.,0,True,False
+T1059.001,Disable unused services and ports,"Disable unused services and ports, such as automatic configuration, remote access, or file sharing protocols.",1,True,True
+T1210.001,Sanitize user input in web applications,Sanitize user input in web applications to prevent possible cross-site scripting (XSS) payload injection.,1,False,True
+T1071.001,"Implement identity, credential, and access management (ICAM)","Implement identity, credential, and access management (ICAM) policies, and then require multifactor authentication (MFA) for services (to the extent possible).",1,True,True
+T1210.001,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.002,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.003,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.004,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.005,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.006,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.007,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.008,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.009,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.010,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.011,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.012,Network Service Scanning,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",2,False,True
+T1210.001,Network Scanning,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications, including: BBScan, dirsearch, Fscan, ksubdomain, masscan, NMAP, OneForAll, ShuiZe, and wpscan .",3,False,False
+T1210.002,Network Service Scan,,3,False,True
+T1210.003,Network Service Probe,,3,False,True
+T1210.004,Network Service Exploitation,,3,False,True
+T1210.005,Network Service Use,,3,False,True
+T1210.006,Network Service Disable,,3,False,True
+T1210.007,Network Service Uninstall,,3,False,True
+T1210.008,Network Service Deactivate,,3,False,True
+T1210.009,Network Service Reboot,,3,False,True
+T1210.010,Network Service Reinstall,,3,False,True
+T1210.011,Network Service Update,,3,False,True
+T1210.012,Network Service Patch,,3,False,True
+T1210.001,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.002,Web Application Scanning,"When scanning websites with dirsearch, the threat actors attempt to enumerate PHP and ASP (.NET) pages.",4,False,True
+T1210.003,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.004,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.005,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.006,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.007,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.008,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.009,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.010,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.011,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.012,Network Scanning,"The threat actors focus on scanning ports 21 (file transfer protocol [FTP]), 22 (SSH), 53 (domain name system [DNS]), 80 (HTTP), 443 (HTTPS), and 1080 (SOCKS).",4,False,True
+T1210.001,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.002,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.003,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.004,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.005,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.006,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.007,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.008,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.009,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.010,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.011,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.012,Use of Elevation,"The executable file live700_v1.exe begins a process named DiagTrack.exe, which shares its name with legitimate Windows software.",5,False,False
+T1210.001,Use of Malware to Access Compromised System,"The FBI observed the threat actors installing the client on the end-user’s system, which connected to the C2 server using one of the identified domains, subdomains, or the server’s IP address.",6,False,True
+T1211.001,Use of Malware to Access Compromised System,"The FBI observed the threat actors installing the client on the end-user’s system, which connected to the C2 server using one of the identified domains, subdomains, or the server’s IP address.",6,False,True
+T1001.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,True,True
+T1002.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,False,True
+T1003.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,True,True
+T1004.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,False,True
+T1005.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,False,True
+T1006.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,False,True
+T1007.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,False,True
+T1008.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,False,True
+T1009.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,False,True
+T10010.01,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,False,True
+T1210.001,Data Exfiltration,The FBI recovered an archived email database the threat actors used to target email accounts of victim organizations.,7,False,True
+T1059.001,Data Exfiltration,The threat actors collect account credentials and exfiltrate victim email data from on-,7,True,True
+T1210.002,Data Exfiltration,The threat actors used an archived email database to target email accounts of victim organizations.,7,False,False
+T1210.003,Data Exfiltration,The threat actors collect account credentials and exfiltrate victim email data from on-,7,False,True
+T1210.001,Use of Command-Line Utilities,The threat actors use a command-line utility office-cli to continuously target and access Microsoft Outlook 365 email accounts to exfiltrate emails across different time periods.,8,False,True
+T1210.002,Use of Command-Line Utilities,"The threat actors use office-cli to automate access and exfiltration of mail content using configuration files, such as client_id, tenant_id, and secret.",8,False,True
+T1210.003,Use of Command-Line Utilities,The threat actors execute office-cli from the command line or by running it from a Bash script.,8,False,False
+T1210.004,Use of Command-Line Utilities,The threat actors place the JSON files required to access the mailboxes in the config directory.,8,False,True
+T1210.005,Use of Command-Line Utilities,office-cli saves data gathered from the victims in a subdirectory of the dump directory.,8,False,True
+T1210.006,Use of Command-Line Utilities,The threat actors evade detection when using this program by using legitimate access methods.,8,False,True
+T1210.007,Use of Command-Line Utilities,The threat actors maintain a custom web application that provides third-party access to stolen email content.,8,False,False
+T1210.008,Use of Command-Line Utilities,Users of this application can pass specific arguments in URLs to see email content for specific accounts.,8,False,True

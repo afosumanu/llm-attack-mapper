@@ -1,0 +1,53 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1210.001,Network Service Scanning,Ghost actors use publicly available code to exploit Common Vulnerabilities and Exposures (CVEs) and gain access to internet facing servers.,1,False,True
+T1210.002,Network Service Exploitation,Ghost actors use publicly available code to exploit Common Vulnerabilities and Exposures (CVEs) and gain access to internet facing servers.,1,False,True
+T1210.003,Network Service Scan,Ghost actors use publicly available code to exploit Common Vulnerabilities and Exposures (CVEs) and gain access to internet facing servers.,1,False,True
+T1210.004,Network Service Exploitation,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,False,True
+T1210.005,Network Service Exploitation,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,False,True
+T1210.006,Network Service Exploitation,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,False,True
+T1210.007,Network Service Exploitation,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,False,True
+T1210.008,Network Service Exploitation,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,False,True
+T1210.009,Network Service Exploitation,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,False,True
+T1210.010,Network Service Exploitation,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,False,True
+T1210.011,Network Service Exploitation,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,False,True
+T1210.012,Network Service Exploitation,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,1,False,True
+T1210.001,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.002,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.003,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.004,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.005,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.006,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.007,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.008,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.009,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.010,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.011,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.012,Network Service,Execution Ghost actors have been observed leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,2,False,False
+T1210.001,Lateral Movement,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,3,False,True
+T1211.001,Command and Control,"Command and Control Ghost actors rely heavily on Cobalt Strike Beacon malware and Cobalt Strike Team Servers for command and control (C2) operations, which function using hypertext transfer protocol (HTTP) and hypertext transfer protocol secure (HTTPS).",3,False,False
+T1070.001,Network Sharing,"Discovery Ghost actors have been observed using other built-in Cobalt Strike commands for domain account discovery , open-source tools such as “SharpShares” for network share discovery , and “Ladon 911” and “SharpNBTScan” for remote systems discovery.",3,False,False
+T1212.001,C2 Communication,"Connections made to a uniform resource identifier (URI) of a C2 server, for the purpose of downloading and executing Beacon malware, directly reference the C2",3,False,True
+T1210.001,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.002,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.003,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.004,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.005,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.006,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.007,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.008,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.009,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.010,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.011,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.012,Network Service,Ghost actors use legitimate email services that include traffic encryption features.,4,False,True
+T1210.001,Network Service Scanning,Ghost actors use this tool for hostname and IP address enumeration.,5,False,True
+T1210.002,Service Principal Name (SPN) Scanning,"SpnDump.exe is used to list service principal name identifiers, which Ghost actors use for service and hostname enumeration.",5,False,True
+T1210.003,NetBIOS Scanner,Ghost actors use this tool for hostname and IP address enumeration.,5,False,True
+T1210.004,HTTP File Server,HFS (HTTP File Server) A portable web server program that Ghost actors use to host files for remote access and exfiltration.,5,False,True
+T1210.005,Web Shell,Web Shell A backdoor installed on a web server that allows for the execution of commands and facilitates persistent access.,5,False,True
+T1210.006,Proxy,Slight variation of github[.]com/BeichenDream/Chunk-Proxy/blob/main/proxy.aspx,5,False,False
+T1210.007,Exploitation of CVE-2017-0143,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",5,False,True
+T1210.008,Exploitation of CVE-2020-1472,SharpZeroLogon.exe attempts to exploit CVE-2020-1472 and is run against a target Domain Controller.,5,False,True
+T1210.009,Exploitation of CVE-2014-1812,SharpGPPPass.exe attempts to exploit CVE-2014-1812 and targets XML files created through Group Policy Preferences that may contain passwords.,5,False,True
+T1210.010,Privilege Escalation,BadPotato.exe BadPotato.exe is an exploitation tool used for privilege escalation.,5,False,True
+T1210.011,Privilege Escalation,God.exe God.exe is a compiled version of GodPotato and is used for privilege escalation.,5,False,True
+T1210.001,Use of TOX IDs in ransom notes,Ghost actors began using TOX IDs in ransom notes as an alternative method for communicating with victims.,6,False,True
