@@ -39,7 +39,7 @@ Rules:
 Excerpt:
 {chunk}"""
 
-# NEW: same prompt, plus a shortlist of candidate techniques
+# Same prompt, plus a shortlist of candidate techniques
 PROMPT_WITH_CANDIDATES = PROMPT.replace(
     "Excerpt:", "Choose ONLY from these candidate techniques:\n{candidates}\n\nExcerpt:")
 
@@ -50,16 +50,15 @@ def chunks(text, size=350):
         yield " ".join(words[i:i + size])
 
 
-def ask(model, chunk, k=0):                                            # NEW: k = shortlist size
-    if k:                                                              # NEW
-        from candidates import top_candidates                          # NEW: loaded only when needed
-        content = PROMPT_WITH_CANDIDATES.format(                       # NEW
-            chunk=chunk, candidates=top_candidates(chunk, k))          # NEW
-    else:                                                              # NEW
-        content = PROMPT.format(chunk=chunk)                           # NEW
+def ask(model, chunk, k=0):
+    if k:
+        from candidates import top_candidates          # loaded only when needed
+        content = PROMPT_WITH_CANDIDATES.format(chunk=chunk, candidates=top_candidates(chunk, k))
+    else:
+        content = PROMPT.format(chunk=chunk)
     response = CLIENT.chat(
         model=model,
-        messages=[{"role": "user", "content": content}],               # NEW: uses content
+        messages=[{"role": "user", "content": content}],
         format=Findings.model_json_schema(),          # force the JSON shape
         options={
             "temperature": 0,                         # same answer every run
@@ -74,15 +73,15 @@ def squash(s):
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
-def map_report(path, model, valid_ids, k=0):                           # NEW: k
+def map_report(path, model, valid_ids, k=0, size=350):                 # NEW: size
     text = path.read_text(encoding="utf-8")
     rows = []
-    parts = list(chunks(text))
+    parts = list(chunks(text, size))                                   # NEW: uses size
     for n, chunk in enumerate(parts):
         start = time.time()
         print(f"    chunk {n + 1}/{len(parts)} ...", end=" ", flush=True)
         try:
-            found = ask(model, chunk, k)                               # NEW: pass k
+            found = ask(model, chunk, k)
         except Exception as err:
             print(f"skipped after {time.time() - start:.0f}s ({type(err).__name__})", flush=True)
             continue
@@ -106,16 +105,17 @@ if __name__ == "__main__":
     parser.add_argument("--run", required=True, help="name for this experiment")
     parser.add_argument("--model", default="llama3.1:8b")
     parser.add_argument("--only", help="test on one report_id")
-    parser.add_argument("--candidates", type=int, default=0,           # NEW
-                        help="shortlist size; 0 = no shortlist")       # NEW
+    parser.add_argument("--candidates", type=int, default=0, help="shortlist size; 0 = none")
+    parser.add_argument("--chunk", type=int, default=350, help="words per chunk")  # NEW
     args = parser.parse_args()
 
     valid_ids = set(load_techniques()["technique_id"])
     out = Path("results") / args.run
     out.mkdir(parents=True, exist_ok=True)
-    used_prompt = PROMPT_WITH_CANDIDATES if args.candidates else PROMPT       # NEW
-    (out / "config.txt").write_text(                                          # NEW: records settings
-        f"model: {args.model}\ncandidates: {args.candidates}\n\n{used_prompt}", encoding="utf-8")
+    used_prompt = PROMPT_WITH_CANDIDATES if args.candidates else PROMPT
+    (out / "config.txt").write_text(                                   # NEW: records chunk size
+        f"model: {args.model}\ncandidates: {args.candidates}\nchunk: {args.chunk}\n\n{used_prompt}",
+        encoding="utf-8")
 
     for path in sorted(TEXT.glob("*.txt")):
         if args.only and path.stem != args.only:
@@ -125,7 +125,7 @@ if __name__ == "__main__":
             print(f"{path.stem}: already done, skipping")
             continue
         print(f"{path.stem} ...")
-        df = map_report(path, args.model, valid_ids, args.candidates)         # NEW: pass k
+        df = map_report(path, args.model, valid_ids, args.candidates, args.chunk)  # NEW
         df.to_csv(out_file, index=False)
         print(f"    {df['technique_id'].nunique()} techniques, "
               f"{(~df['valid_id']).sum()} invalid IDs, "
