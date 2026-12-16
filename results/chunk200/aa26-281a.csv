@@ -1,0 +1,156 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control Server,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers, while establishing persistence through VPN software",1,True,True
+T1059,Command and Control,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers, while establishing persistence through VPN software",1,True,True
+T1056,Input Capture,exfiltrating emails and credentials using scripts,1,True,True
+T1052,Input Validation Error,cross-site scripting attacks,1,True,True
+T1110,Brute Force,password spraying on Microsoft Exchange servers,1,True,True
+T1210,Exploit Public-Facing Application,"exploiting vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers",1,True,False
+T1204,User Execution,password spraying on Microsoft Exchange servers,1,True,True
+T1053,Spoofing Identifiers,using scanning tools,1,True,True
+T1047,Web Shell,"using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers",1,True,True
+T1055,Programmable Proxy,using scripts,1,True,True
+T1054,Network Sniffing,using scanning tools,1,False,True
+T1057,Data Staged,exfiltrating emails and credentials using scripts,1,True,True
+T1059.001,Command and Control: Software Component,MicroScan,2,True,True
+T1059.002,Command and Control: C2 Server,EBurst,2,True,True
+T1059.003,Command and Control: C2 Server,DC.exe,2,True,True
+T1059.004,Command and Control: C2 Server,Office-cli Program,2,True,True
+T1059.005,Command and Control: C2 Server,Curlc4.txt,2,True,True
+T1047,Web Shell,Office-cli Program,2,True,True
+T1056,Input Capture,Office-cli Program,2,True,True
+T1056.001,Input Capture: Keylogging,Office-cli Program,2,True,True
+T1056.002,Input Capture: Screen Capture,Office-cli Program,2,True,True
+T1056.003,Input Capture: Audio Capture,Office-cli Program,2,True,True
+T1056.004,Input Capture: Video Capture,Office-cli Program,2,True,True
+T1056.005,Input Capture: Keystroke Macro,Office-cli Program,2,False,True
+T1059.001,Command and Control (C2) Server,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1071,Application Layer Protocol,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1210,Exploit Public-Facing Application,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1568,Dynamic Resolution Protocol,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1583,System Network Configuration Discovery,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1588,System Information Discovery,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1592,System Network Configuration Discovery,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1593,System Information Discovery,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1594,System Network Configuration Discovery,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1595,System Information Discovery,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1596,System Network Configuration Discovery,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1597,System Information Discovery,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure,",3,True,True
+T1059.001,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1041,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.002,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.003,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.004,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.005,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.006,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.007,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.008,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.009,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.010,Command and Control (C2) Server,"The information in this advisory originates from technical evidence recovered from, and observed during, multiple Federal Bureau of Investigation (FBI) investigations related to Integrity Technology Group.",4,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,acquiring or building cyber tools for use and sale,5,True,True
+T1071,Application Layer Protocol,acquiring and hosting infrastructure,5,True,True
+T1071.001,Web Protocols,acquiring and hosting infrastructure,5,True,True
+T1071.002,FTP and RCP,acquiring and hosting infrastructure,5,True,True
+T1071.003,SMB/Windows Admin Shares,acquiring and hosting infrastructure,5,True,True
+T1071.004,SSH,acquiring and hosting infrastructure,5,True,True
+T1071.005,SMTP,acquiring and hosting infrastructure,5,True,True
+T1071.006,SNMP,acquiring and hosting infrastructure,5,False,True
+T1071.007,NetBIOS,acquiring and hosting infrastructure,5,False,True
+T1071.008,HTTP,acquiring and hosting infrastructure,5,False,True
+T1071.009,HTTPS,acquiring and hosting infrastructure,5,False,True
+T1071.010,FTP,acquiring and hosting infrastructure,5,False,True
+T1047,Web Shell,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,True,False
+T1059,Network Scanning,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,True,False
+T1059.001,Network Scanning: Network Service Scanning,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,True,False
+T1046,Execution,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,True,False
+T1057,Process Discovery,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,True,False
+T1046.001,Execution: Command and Scripting Interpreter,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,False,False
+T1057.001,Process Discovery: Windows API,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,False,False
+T1057.002,Process Discovery: Windows API: Windows API: GetModuleHandle,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,False,False
+T1057.003,Process Discovery: Windows API: Windows API: GetProcAddress,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,False,False
+T1057.004,Process Discovery: Windows API: Windows API: GetModuleBase,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,False,False
+T1057.005,Process Discovery: Windows API: Windows API: GetModuleHandle,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,False,False
+T1057.006,Process Discovery: Windows API: Windows API: GetProcAddress,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,6,False,False
+T1059.001,Domain Name System (DNS) Resolution,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.002,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.003,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.004,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.005,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.006,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.007,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.008,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.009,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.010,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.011,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.012,DNS,"In general, the threat actors focus on scanning ports 53 (domain name system [DNS])",7,True,False
+T1059.001,Command and Control Server,"command line utilities built on exploit codes written in popular programming languages, such as Python and Go",8,True,True
+T1059.002,Command and Control Server,"command line utilities built on exploit codes written in popular programming languages, such as Python and Go",8,True,True
+T1190,Cross-Site Scripting,the threat actors have used JavaScript and HTML code to execute cross-site scripting (XSS) attacks,8,True,True
+T1190,Cross-Site Scripting,"When executed on a vulnerable website running JavaScript, this payload modifies webpage content to display username and password fields, facilitating user credential harvesting",8,True,True
+T1059.001,Command and Control Server Infrastructure,shares its name with legitimate Windows software . DiagTrack.exe then establishes encrypted communications over the HTTP protocol with the domain dns.studiocloud.xyz,9,True,True
+T1059.002,Tunneling,"Persistence To establish persistence, the threat actors install virtual private network (VPN) software clients on victim devices to obfuscate command and",9,True,True
+T1059.003,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.004,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.005,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.006,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.007,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.008,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.009,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.010,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.011,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.012,Exfiltration Over Command and Control Channel,"Given that the executable also contains functions designed to query data from user mailboxes, the FBI assesses the malware likely targets user email data for exfiltration",9,True,True
+T1059.001,Command and Control Server Infrastructure,The threat actors typically download SoftEther installers onto victim devices from threat actor-controlled infrastructure using PowerShell or LOTL binaries for Windows Systems.,10,True,False
+T1059.002,Command and Control Server Infrastructure,"For Linux/Unix distributions, the threat actors download SoftEther installers via curl or wget.",10,True,True
+T1059.003,Command and Control Server Infrastructure,"For either operating system, the actors configure the SoftEther client to automatically reconnect on startup.",10,True,True
+T1059.004,Command and Control Server Infrastructure,The threat actors use SoftEther to maintain persistent remote access to victim devices to enable data exfiltration.,10,True,True
+T1059.005,Command and Control Server Infrastructure,"The FBI observed the threat actors installing the client on the end-user’s system, which connected to the C2 server using one of the identified domains, subdomains, or the server’s IP address.",10,True,True
+T1036,Masquerading,They often name the installers conhost.exe or dllhost.exe to appear as common Windows executables.,10,True,False
+T1056,Input Capture,The threat actors use SoftEther to maintain persistent remote access to victim devices to enable data exfiltration.,10,True,True
+T1059.001,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.002,Command and Control Server Infrastructure,The main C2 domain for this campaign is upl.natcloudservice[.]com,11,True,False
+T1059.003,Command and Control Server Infrastructure,The script downloaded the original file from https://upl.natcloudservice[.]com,11,True,False
+T1059.004,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.005,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.006,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.007,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.008,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.009,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.010,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.011,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.012,Command and Control Server Infrastructure,The script uploaded emails to a remote server,11,True,True
+T1059.001,Command and Control (C2) Server,the bot was natcloudservice[.]com,12,True,True
+T1059.002,Command and Control (C2) Server,the domain communicated with https://natcloudservice[.]com/ews,12,True,True
+T1059.003,Command and Control (C2) Server,the domain communicated with upl.natcloudservice[.]com/ews,12,True,False
+T1059.004,Command and Control (C2) Server,the domain communicated with https://natcloudservice[.]com/ews,12,True,True
+T1059.005,Command and Control (C2) Server,the domain communicated with upl.natcloudservice[.]com/ews,12,True,False
+T1059.006,Command and Control (C2) Server,the domain communicated with https://natcloudservice[.]com/ews,12,True,True
+T1059.007,Command and Control (C2) Server,the domain communicated with upl.natcloudservice[.]com/ews,12,True,False
+T1059.008,Command and Control (C2) Server,the domain communicated with https://natcloudservice[.]com/ews,12,True,True
+T1059.009,Command and Control (C2) Server,the domain communicated with upl.natcloudservice[.]com/ews,12,True,False
+T1059.010,Command and Control (C2) Server,the domain communicated with https://natcloudservice[.]com/ews,12,True,True
+T1059.011,Command and Control (C2) Server,the domain communicated with upl.natcloudservice[.]com/ews,12,True,False
+T1059.012,Command and Control (C2) Server,the domain communicated with https://natcloudservice[.]com/ews,12,True,True
+T1059.001,Command and Control (C2) Server,DC.exe used a Remote Procedure Call (RPC) binding to the victim’s domain controller.,13,True,True
+T1021,Remote Services,DC.exe used a Remote Procedure Call (RPC) binding to the victim’s domain controller.,13,True,True
+T1041,Command and Control (C2) Server,DC.exe used a Remote Procedure Call (RPC) binding to the victim’s domain controller.,13,True,True
+T1055,Programmable Proxy,DC.exe used a Remote Procedure Call (RPC) binding to the victim’s domain controller.,13,True,True
+T1040,Network Service Discovery,DC.exe used a Remote Procedure Call (RPC) binding to the victim’s domain controller.,13,True,True
+T1027,Obfuscated Files or Information,The file then used the Directory Replication Service to retrieve data from the victim’s AD.,13,True,True
+T1027,Obfuscated Files or Information,The file then used the Directory Replication Service to retrieve data from the victim’s AD.,13,True,True
+T1027,Obfuscated Files or Information,The file then used the Directory Replication Service to retrieve data from the victim’s AD.,13,True,True
+T1027,Obfuscated Files or Information,The file then used the Directory Replication Service to retrieve data from the victim’s AD.,13,True,True
+T1027,Obfuscated Files or Information,The file then used the Directory Replication Service to retrieve data from the victim’s AD.,13,True,True
+T1027,Obfuscated Files or Information,The file then used the Directory Replication Service to retrieve data from the victim’s AD.,13,True,True
+T1027,Obfuscated Files or Information,The file then used the Directory Replication Service to retrieve data from the victim’s AD.,13,True,True
+T1059.001,Command and Control Server,The threat actors use a command-line utility office-cli to continuously target and access Microsoft Outlook 365 email accounts to exfiltrate emails across different time periods.,14,True,True
+T1059.002,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.003,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.004,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.005,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.006,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.007,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.008,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.009,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.010,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.011,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True
+T1059.012,Scheduled Task/Job,The threat actors occasionally update these accounts and swap them for the most recent accounts.,14,True,True

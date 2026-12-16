@@ -1,0 +1,487 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control (C2) Server,"CISA, NSA, FBI and the following partners are releasing this advisory to warn critical infrastructure organizations about this assessment, which is based on observations from the U.S. authoring agencies’ incident response activities at critical infrastructure organizations compromised by the PRC",0,True,True
+T1071,Application Layer Protocol,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,True,False
+T1071.001,Web Protocols,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,True,False
+T1071.002,Email Protocols,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,True,False
+T1071.003,File Transfer Protocols,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,True,False
+T1071.004,FTP,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,True,False
+T1071.005,SMB,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,True,False
+T1071.006,SSH,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,False,False
+T1071.007,SMTP,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,False,False
+T1071.008,SNMP,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,False,False
+T1071.009,NetBIOS,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,False,False
+T1071.010,HTTP,seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States,0,False,False
+T1210,Exploit Public-Facing Application,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,True,True
+T1210.001,MS17-010,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.002,ETERNALBLUE,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.003,SMBGhost,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.004,ZDI-20-1134,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.005,ZDI-20-1133,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.006,ZDI-20-1132,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.007,ZDI-20-1131,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.008,ZDI-20-1130,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.009,ZDI-20-1129,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.010,ZDI-20-1128,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210.011,ZDI-20-1127,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",1,False,True
+T1210,Exploit Public-Facing Application,Prioritize patching critical vulnerabilities in appliances known to be frequently exploited by Volt Typhoon.,2,True,True
+T1021,Remote Services,The group also relies on valid accounts,2,True,True
+T1212,Exploit Public-Facing Application,Prioritize patching critical vulnerabilities in appliances known to be frequently exploited by Volt Typhoon.,2,True,True
+T1078,Valid Accounts,The group also relies on valid accounts,2,True,True
+T1211,Exploit Public-Facing Application,Prioritize patching critical vulnerabilities in appliances known to be frequently exploited by Volt Typhoon.,2,True,True
+T1071,Valid Accounts,The group also relies on valid accounts,2,True,True
+T1074,Valid Accounts,The group also relies on valid accounts,2,True,True
+T1075,Valid Accounts,The group also relies on valid accounts,2,False,True
+T1076,Valid Accounts,The group also relies on valid accounts,2,False,True
+T1077,Valid Accounts,The group also relies on valid accounts,2,False,True
+T1078,Valid Accounts,The group also relies on valid accounts,2,True,True
+T1021.001,Remote Services,The group also relies on valid accounts,2,True,True
+T1046,Network Service Scanning,Volt Typhoon actors conduct extensive pre-exploitation reconnaissance to learn about the target organization and its environment;,3,True,True
+T1082,System Information Discovery,Volt Typhoon actors conduct extensive pre-exploitation reconnaissance to learn about the target organization and its environment;,3,True,True
+T1210,Exploit Public-Facing Application,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,True,True
+T1212,Exploit Use of Authorized Software,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,True,True
+T1216,Masquerading,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,True,True
+T1219,Lateral Movement Using Authorized Software,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,True,True
+T1071,Application Window Discovery,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,True,True
+T1083,System Owner/User Discovery,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,True,True
+T1211,Exploit Use of Social Engineering,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,True,True
+T1074,Contextual Keystroke Logging,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,True,True
+T1075,Activity Monitoring,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,False,True
+T1076,Device Facsimile,"The authoring agencies urge critical infrastructure organizations to apply the mitigations in this advisory and to hunt for similar malicious activity using the guidance herein provided, along with the recommendations found in joint guide Identifying and Mitigating Living Off the Land Techniques.",3,False,True
+T1059.001,Command and Control Server,Command and Control,4,True,True
+T1046,Network Service Scanning,Reconnaissance,4,True,True
+T1053,Spoofing,Defense Evasion,4,True,True
+T1053.003,Masquerading,Defense Evasion,4,True,True
+T1053.005,Code Signing,Defense Evasion,4,True,True
+T1053.006,Valid Accounts,Credential Access,4,True,True
+T1053.007,Impersonation,Credential Access,4,True,True
+T1053.008,Valid Accounts,Credential Access,4,False,True
+T1053.009,Impersonation,Credential Access,4,False,True
+T1053.010,Valid Accounts,Credential Access,4,False,True
+T1053.011,Impersonation,Credential Access,4,False,True
+T1053.012,Valid Accounts,Credential Access,4,False,True
+T1059.001,Command and Control (C2) Server,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,True,True
+T1059,Command and Control (C2) Server,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,True,True
+T1056,Input Capture,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,True,True
+T1053,Scheduled Task/Job,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,True,True
+T1052,Query Registry,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,True,True
+T1051,System Service Discovery,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,False,True
+T1050,Service Execution,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,False,True
+T1047,Windows Management Instrumentation (WMI),Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,True,True
+T1046,System Network Configuration Discovery,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,True,True
+T1045,Process Injection,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,False,True
+T1044,File and Directory Discovery,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,False,True
+T1043,Network Share Discovery,Appendix A: Volt Typhoon Observed Commands / LOTL Activity,5,False,True
+T1046,Network Service Scanning,"1. Volt Typhoon conducts extensive pre-compromise reconnaissance to learn about the target organization’s network architecture and operational protocols. This reconnaissance includes identifying network topologies,",6,True,True
+T1047,Network Map/ Diagram,"1. Volt Typhoon conducts extensive pre-compromise reconnaissance to learn about the target organization’s network architecture and operational protocols. This reconnaissance includes identifying network topologies,",6,True,True
+T1048,Network Discovery,"1. Volt Typhoon conducts extensive pre-compromise reconnaissance to learn about the target organization’s network architecture and operational protocols. This reconnaissance includes identifying network topologies,",6,True,True
+T1049,Spearphishing Link,None,6,True,False
+T1059,Command and Control,None,6,True,False
+T1059.001,Command and Control Server,None,6,True,False
+T1059.002,Command and Control Client,None,6,True,False
+T1059.003,Command and Control Channel,None,6,True,False
+T1059.004,Command and Control Server Software,None,6,True,False
+T1059.005,Command and Control Client Software,None,6,True,False
+T1059.006,Command and Control Channel Client,None,6,True,False
+T1059.007,Command and Control Channel Server,None,6,True,False
+T1210,Exploit Public-Facing Application,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,True,True
+T1210.001,Exploit Public-Facing Application: Web Application,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.002,Exploit Public-Facing Application: Network Service,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.003,Exploit Public-Facing Application: VPN,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.004,Exploit Public-Facing Application: Firewall,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.005,Exploit Public-Facing Application: Router,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.006,Exploit Public-Facing Application: VPN,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.007,Exploit Public-Facing Application: Firewall,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.008,Exploit Public-Facing Application: Router,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.009,Exploit Public-Facing Application: VPN,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.010,Exploit Public-Facing Application: Firewall,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1210.011,Exploit Public-Facing Application: Router,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",7,False,True
+T1059.001,Scheduled Task/Job: Windows,Volt Typhoon frequently employs the Volume Shadow Copy Service (VSS) using command-line utilities such as vssadmin to access NTDS.dit.,8,True,True
+T1053,Scheduled Task/Job,Volt Typhoon frequently employs the Volume Shadow Copy Service (VSS) using command-line utilities such as vssadmin to access NTDS.dit.,8,True,True
+T1021,Remote Services,Volt Typhoon achieves full domain compromise by extracting the Active Directory database (NTDS.dit) from the DC.,8,True,False
+T1552,Impair Defenses,"By leveraging this snapshot, Volt Typhoon actors effectively bypass the file locking mechanisms inherent in a live Windows environment, which typically prevent direct access to the NTDS.dit file while the domain controller is operational.",8,True,True
+T1003,OS Credential Dumping,"The NTDS.dit file is a centralized repository that contains critical Active Directory data, including user accounts, passwords (in hashed form), and other sensitive data, which can be leveraged for further exploitation.",8,True,True
+T1583,Credential Cracking,Volt Typhoon likely uses offline password cracking techniques to decipher these hashes.,8,True,False
+T1056,Input Capture,The successful decryption of these passwords allows Volt Typhoon actors to obtain elevated access and further infiltrate and manipulate the network.,9,True,True
+T1059.001,Brute Force,"cracking methods, such as brute force attacks, dictionary attacks, or more sophisticated techniques like rainbow tables to uncover the plaintext passwords.",9,True,True
+T1059.002,Password Spraying,"cracking methods, such as brute force attacks, dictionary attacks, or more sophisticated techniques like rainbow tables to uncover the plaintext passwords.",9,True,True
+T1059.003,Pass the Hash,"Volt Typhoon actors have been observed testing access to domain-joint OT assets using default OT vendor credentials, and in certain instances, they have possessed the capability to access OT systems whose credentials were compromised via NTDS.dit theft.",9,True,True
+T1021,Remote Services,Volt Typhoon actors exhibit lateral movement to a control system and were positioned to move to a second control system.,9,True,False
+T1210,Exploit Public-Facing Application,"In one confirmed compromise, Volt Typhoon actors moved laterally to a control system and were positioned to move to a second control system.",9,True,True
+T1059.001,NTDS.dit Stealing,"In one compromise, Volt Typhoon likely extracted NTDS.dit from three domain controllers in a four-year period. In another compromise, Volt Typhoon actors extracted NTDS.dit two times from a victim in a nine-month period.",10,True,False
+T1053,Credential Dumping,"In one confirmed compromise, an industry partner observed Volt Typhoon actors dumping credentials at regular intervals.",10,True,True
+T1016,Network Device Misuse,"Industry reporting—identifying that Volt Typhoon actors are silent on the network following credential dumping and perform discovery to learn about the environment, but do not exfiltrate data—is consistent with the U.S. authoring agencies’ observations.",10,True,False
+T1046,Network Service Scanning,"Industry reporting—identifying that Volt Typhoon actors are silent on the network following credential dumping and perform discovery to learn about the environment, but do not exfiltrate data—is consistent with the U.S. authoring agencies’ observations.",10,True,False
+T1021,Remote Services,Their strong reliance on LOTL techniques and avoidance of leaving malware artifacts on systems that would cause alerts.,10,True,False
+T1046,Network Service Scanning,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",11,True,True
+T1046.001,Network Service Scanning: Shodan,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",11,False,True
+T1046.002,Network Service Scanning: Censys,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",11,False,True
+T1046.003,Network Service Scanning: FOFA,"According to industry reporting, Volt Typhoon actors use FOFA[1], Shodan, and Censys for querying or searching for exposed infrastructure.",11,False,True
+T1059,Command and Control,"Historically, Volt Typhoon actors use multi-hop proxies for command and control (C2) infrastructure.",11,True,False
+T1059.001,Command and Control: Multi-hop Proxy,"Historically, Volt Typhoon actors use multi-hop proxies for command and control (C2) infrastructure.",11,True,False
+T1059.002,Command and Control: C2 Server,"Historically, Volt Typhoon actors use multi-hop proxies for command and control (C2) infrastructure.",11,True,False
+T1059.003,Command and Control: C2 Server: Web Service,"Historically, Volt Typhoon actors use multi-hop proxies for command and control (C2) infrastructure.",11,True,False
+T1059.004,Command and Control: C2 Server: Web Shell,"Historically, Volt Typhoon actors use multi-hop proxies for command and control (C2) infrastructure.",11,True,False
+T1059.005,Command and Control: C2 Server: Reverse HTTP,"Historically, Volt Typhoon actors use multi-hop proxies for command and control (C2) infrastructure.",11,True,False
+T1059.006,Command and Control: C2 Server: Reverse HTTPS,"Historically, Volt Typhoon actors use multi-hop proxies for command and control (C2) infrastructure.",11,True,False
+T1059.007,Command and Control: C2 Server: DNS,"Historically, Volt Typhoon actors use multi-hop proxies for command and control (C2) infrastructure.",11,True,False
+T1210,Exploit Public-Facing Application,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,True,False
+T1210.001,Exploit Public-Facing Application: Use Known Vulnerabilities,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.002,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.003,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.004,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.005,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.006,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.007,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.008,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.009,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.010,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1210.011,Exploit Public-Facing Application: Use Zero-Day Vulnerabilty,They often use publicly available exploit code for known vulnerabilities but are also adept at discovering and exploiting zero-day vulnerabilities.,12,False,False
+T1059.001,Command and Control: Standard Command and Control,actors used this DLL with MiniDump and the process ID of the Local Security Authority Subsystem Service (LSASS) to dump the LSASS process memory and obtain credentials,13,True,True
+T1059,Command and Control,actors used legitimate but outdated versions of network admin tools,13,True,False
+T1053,Command and Control: Commonly Used Port,actors used legitimate non-native network admin and forensic tools,13,True,False
+T1055,Command and Control: Web Command and Control,actors used legitimate non-native network admin and forensic tools,13,True,False
+T1056,Command and Control: Exfiltration Over Command and Control,actors used legitimate non-native network admin and forensic tools,13,True,False
+T1057,Command and Control: Data Encrypted,actors used legitimate non-native network admin and forensic tools,13,True,False
+T1058,Command and Control: Disguise as Operating System Component,actors used legitimate non-native network admin and forensic tools,13,False,False
+T1059,Command and Control,actors used legitimate but outdated versions of network admin tools,13,True,False
+T1021,Remote Services: Web Shell,actors used legitimate non-native network admin and forensic tools,13,True,False
+T1059.002,Command and Control: Standard Command and Control,actors used legitimate non-native network admin and forensic tools,13,True,False
+T1059.003,Command and Control: Standard Command and Control,actors used legitimate non-native network admin and forensic tools,13,True,False
+T1059.004,Command and Control: Standard Command and Control,actors used legitimate non-native network admin and forensic tools,13,True,False
+T1059.001,Command and Control Server Infrastructure,Volt Typhoon actors have also been observed implanting Fast Reverse Proxy (FRP) for command and control.,14,True,True
+T1071,Application Layer Protocol,"FRP client applications support encryption, compression, and easy token authentication and work across multiple protocols—including transmission control protocol (TCP), user datagram protocol (UDP),",14,True,True
+T1053,Print/Parse a File,"In one confirmed compromise, Volt Typhoon obfuscated FRP client files (BrightmetricAgent.exe and SMSvcService.exe) and the command-line port scanning utility ScanLine by packing the files with Ultimate Packer for Executables (UPX).",14,True,False
+T1027,Obfuscated Files or Information,"In one confirmed compromise, Volt Typhoon obfuscated FRP client files (BrightmetricAgent.exe and SMSvcService.exe) and the command-line port scanning utility ScanLine by packing the files with Ultimate Packer for Executables (UPX).",14,True,False
+T1059,Command and Control,Volt Typhoon actors have also been observed implanting Fast Reverse Proxy (FRP) for command and control.,14,True,True
+T1047,Windows Management Instrumentation,Typhoon actors have been observed using Magnet RAM Capture (MRC) version 1.20 on domain controllers.,14,True,True
+T1056,API Hooking,Typhoon actors have been observed using Magnet RAM Capture (MRC) version 1.20 on domain controllers.,14,True,True
+T1059.002,Scheduled Task/Job,Persistence Volt Typhoon primarily relies on valid credentials for persistence.,14,True,False
+T1071.001,Protocol Encryption,"FRP client applications support encryption, compression, and easy token authentication and work across multiple protocols—including transmission control protocol (TCP), user datagram protocol (UDP),",14,True,True
+T1053.001,File and Directory Discovery,"In one confirmed compromise, Volt Typhoon obfuscated FRP client files (BrightmetricAgent.exe and SMSvcService.exe) and the command-line port scanning utility ScanLine by packing the files with Ultimate Packer for Executables (UPX).",14,False,False
+T1053.002,File Discovery,"In one confirmed compromise, Volt Typhoon obfuscated FRP client files (BrightmetricAgent.exe and SMSvcService.exe) and the command-line port scanning utility ScanLine by packing the files with Ultimate Packer for Executables (UPX).",14,True,False
+T1053.003,File and Directory Discovery,"In one confirmed compromise, Volt Typhoon obfuscated FRP client files (BrightmetricAgent.exe and SMSvcService.exe) and the command-line port scanning utility ScanLine by packing the files with Ultimate Packer for Executables (UPX).",14,True,False
+T1053.005,Cloud Account Management,"In some cases, they have obtained credentials insecurely stored on the appliance.",15,True,False
+T1053.003,Cloud Account Management,Volt Typhoon compromised a domain admin account stored inappropriately on the device.,15,True,False
+T1053.001,Cloud Account Management,Volt Typhoon actors consistently obtains valid credentials by extracting the Active Directory database file (NTDS.dit),15,False,False
+T1027,Masquerading,masquerading file names,15,True,True
+T1003,OS Credential Dumping,extracting the Active Directory database file (NTDS.dit),15,True,True
+T1552.001,Impair Defenses,"selectively clearing Windows Event Logs, system logs, and other technical artifacts",15,True,False
+T1021.001,Remote Services: Remote Desktop Protocol,1. Move laterally to the domain controller via an interactive RDP session using a compromised account with domain administrator privileges;,16,True,False
+T1053,Scheduled Task/Job,2. Execute the Windows-native vssadmin command to create a volume shadow copy;,16,True,False
+T1053.001,Scheduled Task/Job: Scheduled Task,2. Execute the Windows-native vssadmin command to create a volume shadow copy;,16,False,False
+T1055,Process Injection,3. Use Windows Management Instrumentation Console (WMIC) commands to execute ntdsutil (a LOTL utility) to copy NTDS.dit and SYSTEM registry hive from the volume shadow copy;,16,True,True
+T1055.003,Process Injection: WMIC,3. Use Windows Management Instrumentation Console (WMIC) commands to execute ntdsutil (a LOTL utility) to copy NTDS.dit and SYSTEM registry hive from the volume shadow copy;,16,True,True
+T1041,Exfiltration Over Command and Control Channel,4. Exfiltrate NTDS.dit and SYSTEM registry hive to crack passwords offline,16,True,False
+T1212,User Execution: Malware,"Given this interaction and the exposure of cleartext-stored proxy passwords used in remote administration, Volt Typhoon actors potentially had access to PuTTY profiles that allow access",16,True,True
+T1212.001,User Execution: Malware: Malware,"Given this interaction and the exposure of cleartext-stored proxy passwords used in remote administration, Volt Typhoon actors potentially had access to PuTTY profiles that allow access",16,False,True
+T1059.001,Scheduled Task/Job: Windows,"In one confirmed compromise, the Volt Typhoon used RDP to connect to a server and run Mimikatz after leveraging a compromised administrator account to deploy it.",17,True,True
+T1052,Query Registry,Mimikatz is a credential dumping tool and Volt Typhoon actors use it to obtain credentials.,17,True,True
+T1052,Query Registry,Mimikatz is a credential dumping tool and Volt Typhoon actors use it to obtain credentials.,17,True,True
+T1055,Programmable Proxy,Impacket is an open source Python toolkit for programmatically constructing and manipulating network protocols.,17,True,True
+T1055,Programmable Proxy,Impacket is an open source Python toolkit for programmatically constructing and manipulating network protocols.,17,True,True
+T1055,Programmable Proxy,Impacket is an open source Python toolkit for programmatically constructing and manipulating network protocols.,17,True,True
+T1055,Programmable Proxy,Impacket is an open source Python toolkit for programmatically constructing and manipulating network protocols.,17,True,True
+T1055,Programmable Proxy,Impacket is an open source Python toolkit for programmatically constructing and manipulating network protocols.,17,True,True
+T1055,Programmable Proxy,Impacket is an open source Python toolkit for programmatically constructing and manipulating network protocols.,17,True,True
+T1055,Programmable Proxy,Impacket is an open source Python toolkit for programmatically constructing and manipulating network protocols.,17,True,True
+T1055,Programmable Proxy,Impacket is an open source Python toolkit for programmatically constructing and manipulating network protocols.,17,True,True
+T1055,Programmable Proxy,Impacket is an open source Python toolkit for programmatically constructing and manipulating network protocols.,17,True,True
+T1053.001,Scheduled Task/Job: Windows,Executing tasklist /v to gather a detailed process listing,18,False,True
+T1053.002,Scheduled Task/Job: Windows,Executing taskkill /f /im rdpservice.exe,18,True,True
+T1059.001,Scheduled Task/Job: Windows,Executing net user and quser for user enumeration,18,True,False
+T1040,Network Sniffing,Some observed specific examples of discovery include: Capturing successful logon events,18,True,False
+T1040,Network Sniffing,Capturing successful logon events,18,True,True
+T1040,Network Sniffing,Capturing successful logon events (event ID 4624) to analyze user authentication patterns within the network,18,True,True
+T1059.003,Scheduled Task/Job: Windows,Executing reg query/reg save,18,True,False
+T1059.003,Scheduled Task/Job: Windows,Executing systeminfo,18,True,False
+T1059.003,Scheduled Task/Job: Windows,Executing tasklist,18,True,True
+T1059.003,Scheduled Task/Job: Windows,Executing wevtutil,18,True,False
+T1059.003,Scheduled Task/Job: Windows,Executing whoami,18,True,False
+T1059.003,Scheduled Task/Job: Windows,Executing wmic,18,True,False
+T1059.001,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.002,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.003,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.004,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.005,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.006,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.007,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.008,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.009,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.010,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.011,Command and Control: RDP,"To obtain the history file, Volt Typhoon actors first executed an RDP session to the user’s workstation",19,True,True
+T1059.001,SMB/Windows Admin Shares,The threat actors then disconnected the RDP session to the workstation and accessed the file C:\Users\{redacted}\Downloads\History.zip.,20,True,True
+T1059.002,SMB/Windows Admin Shares,"About four months later, Volt Typhoon actors accessed the same user’s Chrome data C$ File Name: Users\{redacted}\AppData\Local\Google\Chrome\User Data\Local State and $ File Name: Users\{redacted}\AppData\Local\Google\Chrome\User Data\Default\Login Data via SMB.",20,True,True
+T1083,File and Directory Discovery,Directory interaction was observed over the network to paths such as C:\Users\{redacted}\AppData\Local\Google\Chrome\User Data\ and C:\Users\{redacted}\AppData\Local\Microsoft\Edge\User Data\,20,True,True
+T1083,File and Directory Discovery,"They also enumerated several directories, including directories containing vulnerability testing",20,True,True
+T1021.001,Remote Services: RDP,Volt Typhoon actors have been observed predominantly employing RDP with compromised valid administrator credentials.,21,True,True
+T1552.004,Pass the Hash,the group may be capable of using other methods such as Pass the Hash or Pass the Ticket for lateral movement,21,True,True
+T1552.008,Pass the Ticket,the group may be capable of using other methods such as Pass the Hash or Pass the Ticket for lateral movement,21,True,True
+T1021.002,Remote Services: VPN,The actors connected to the network via a VPN with administrator credentials they obtained,21,True,False
+T1059,Command and Control: Software Component,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server",21,True,True
+T1043,Command and Control: Uncommon C2 Channel,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server",21,False,True
+T1043,Command and Control: Uncommon C2 Channel,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server",21,False,True
+T1043,Command and Control: Uncommon C2 Channel,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server",21,False,True
+T1056,Discovery: Local Account,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server",21,True,True
+T1056,Discovery: Local Account,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server",21,True,True
+T1056,Discovery: Local Account,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server",21,True,True
+T1056,Discovery: Local Account,"The actors obtained domain credentials from the domain controller and performed discovery, collection, and exfiltration on the file server",21,True,True
+T1059.001,Command and Control: Standard Command and Control,Volt Typhoon actors have been observed using PSExec to execute remote processes,22,True,True
+T1059,Command and Control,Volt Typhoon actors may have attempted to move laterally to a cloud environment,22,True,True
+T1021,Remote Services,misconfigured virtual machines with open RDP ports,22,True,True
+T1071,Application Window Discovery,anomalous login attempts to an Azure tenant,22,True,True
+T1071.001,Network Service Scanning,anomalous login attempts to an Azure tenant,22,True,True
+T1071.002,Cloud Service Scanning,anomalous login attempts to an Azure tenant,22,True,True
+T1071.003,Cloud Service Discovery,anomalous login attempts to an Azure tenant,22,True,True
+T1071.004,Cloud Resource Discovery,anomalous login attempts to an Azure tenant,22,True,True
+T1071.005,Cloud Service Scanning,anomalous login attempts to an Azure tenant,22,True,True
+T1071.006,Cloud Service Discovery,anomalous login attempts to an Azure tenant,22,False,True
+T1071.007,Cloud Resource Discovery,anomalous login attempts to an Azure tenant,22,False,True
+T1071.008,Cloud Service Scanning,anomalous login attempts to an Azure tenant,22,False,True
+T1059.001,Command and Control: SMB,likely exfiltrated the files via Server Message Block (SMB),23,True,True
+T1059.002,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.003,Command and Control: WMIC,Volt Typhoon actors leveraged WMIC to create and use temporary directories,23,True,True
+T1059.001,Command and Control: Software Component,They have also been observed setting up FRP clients on a victim’s corporate infrastructure to establish covert communications channels for command and control.,24,True,True
+T1059.002,Command and Control: Reverse Proxy,"These clients, when executed via PowerShell, open reverse proxies between the compromised system and Volt Typhoon C2 servers.",24,True,False
+T1059.003,Command and Control: Covert Channel,They have also been observed setting up FRP clients on a victim’s corporate infrastructure to establish covert communications channels for command and control.,24,True,True
+T1059.004,Command and Control: Multiplexed C2,It also contains multiplexer libraries that can bi-directionally stream data over NAT networks,24,True,False
+T1059.005,Command and Control: C2 Server,open reverse proxies between the compromised system and Volt Typhoon C2 servers,24,True,True
+T1059.006,Command and Control: C2 Server,open reverse proxies between the compromised system and Volt Typhoon C2 servers,24,True,True
+T1059.007,Command and Control: C2 Server,open reverse proxies between the compromised system and Volt Typhoon C2 servers,24,True,True
+T1059.008,Command and Control: C2 Server,open reverse proxies between the compromised system and Volt Typhoon C2 servers,24,True,True
+T1059.009,Command and Control: C2 Server,open reverse proxies between the compromised system and Volt Typhoon C2 servers,24,True,True
+T1059.010,Command and Control: C2 Server,open reverse proxies between the compromised system and Volt Typhoon C2 servers,24,True,True
+T1059.011,Command and Control: C2 Server,open reverse proxies between the compromised system and Volt Typhoon C2 servers,24,True,True
+T1059.012,Command and Control: C2 Server,open reverse proxies between the compromised system and Volt Typhoon C2 servers,24,True,True
+T1059.001,Command and Control: Proxy Command and Control,"This key alteration redirected specific port traffic to Volt Typhoon’s proxy infrastructure, effectively converting the PRTG’s server into a proxy for their C2 traffic",25,True,True
+T1210,Exploitation of Public-Facing Application,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,True,True
+T1210.001,Exploitation of Public-Facing Application: Web Application,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1210.002,Exploitation of Public-Facing Application: Network Service,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1210.003,Exploitation of Public-Facing Application: Application,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1210.004,Exploitation of Public-Facing Application: Service,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1210.005,Exploitation of Public-Facing Application: System Service,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1210.006,Exploitation of Public-Facing Application: System,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1210.007,Exploitation of Public-Facing Application: System Component,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1210.008,Exploitation of Public-Facing Application: System Service,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1210.009,Exploitation of Public-Facing Application: System Component,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1210.010,Exploitation of Public-Facing Application: System,Typhoon actors exploited a Paessler Router Traffic Grapher (PRTG) server as an intermediary for their FRP operations,25,False,True
+T1059.001,NTDS.dit File Access,The database engine attached a database. Began mounting of C:\Windows\NTDS\ntds.dit file created from volume shadow copy process Represents the mounting of an NTDS.dit file from a volume shadow copy.,27,True,True
+T1059.002,NTDS.dit File Access,"The database engine detached a database (2, C:\Windows\Temp\tmp\Active Directory\ntds.dit).",27,True,True
+T1059.003,NTDS.dit File Access,A new flush map file is being created for NTDS.dit.,27,True,True
+T1059.001,Scheduled Task/Job: Windows - Scheduled Task,Successful authentication to a Remote Desktop Services session.,28,True,True
+T1210,Exploit Public-Facing Application,Successful start of a new Remote Desktop session.,28,True,True
+T1210,Exploit Public-Facing Application,Successful reconnection to a Remote Desktop session.,28,True,False
+T1021,Remote Services,Successful authentication to a Remote Desktop Services session.,28,True,True
+T1021,Remote Services,Successful start of a new Remote Desktop session.,28,True,True
+T1021,Remote Services,Successful reconnection to a Remote Desktop session.,28,True,False
+T1071,Application Window Discovery,Successful start of a new Remote Desktop session.,28,True,True
+T1071,Application Window Discovery,Successful reconnection to a Remote Desktop session.,28,True,False
+T1071,Application Window Discovery,Successful authentication to a Remote Desktop Services session.,28,True,True
+T1069,Hidden Files and Directories,Successful reconnection to a Remote Desktop session.,28,True,False
+T1069,Hidden Files and Directories,Successful start of a new Remote Desktop session.,28,True,True
+T1069,Hidden Files and Directories,Successful authentication to a Remote Desktop Services session.,28,True,True
+T1059.001,Command and Control Server,Share Name: C$ File Name: users\{redacted}\downloads\History.zip,29,True,True
+T1059.002,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.003,Scheduled Task/Job,Handle scavenged. Share Name: C$ File Name: users\{redacted}\downloads\History.zip Durable: 1 Resilient or Persistent: 0,29,True,True
+T1059.001,Command and Control Server Infrastructure,Use gait to Detect Possible Network Proxy Activities,30,True,True
+T1059,Command and Control,Use gait to Detect Possible Network Proxy Activities,30,True,True
+T1043,Network Proxy,Use gait to Detect Possible Network Proxy Activities,30,False,True
+T1056,Input Capture,"gait captures unique TCP options and timing data such as a TCP, transport layer security (TLS), and Secure Shell (SSH) layer inferred round trip times (RTT)",30,True,True
+T1036,Masquerading,"gait captures unique TCP options and timing data such as a TCP, transport layer security (TLS), and Secure Shell (SSH) layer inferred round trip times (RTT)",30,True,True
+T1059.001,NTDS.dit Stealing,extracting the NTDS.dit from TLP:CLEAR Page 21 of 45 | Product ID: AA24-038A TLP:CLEAR the DCs,32,True,True
+T1552.004,Abusing Elevation of Privilege: Built-in Administrator,"Reset passwords for all domain users and all local accounts, such as Guest, HelpAssistant, DefaultAccount, System, Administrator, and krbtgt",32,True,True
+T1552.007,Abusing Elevation of Privilege: Built-in krbtgt,The krbtgt account is responsible for handling Kerberos ticket requests as well as encrypting and signing them,32,True,True
+T1059.001,Scheduled Task/Job: Windows,Reset the relevant account credentials or access keys if the investigation finds the threat actor’s access is limited to non-elevated permissions.,33,True,True
+T1552.004,Abuse Elevation Control to Maintain Elevation,"If it is necessary to not alert the attacker (e.g., for intelligence purposes), then privileges can be reduced for affected accounts/devices to “contain” them.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1485,Web Session Management,"Monitor related accounts, especially administrative accounts, for any further signs of unauthorized access.",33,True,True
+T1059.001,Scheduled Task/Job: Windows,"Verify that all accounts with privileged role assignments are cloud native, not synced from Active Directory.",34,True,True
+T1136,Create or Modify System Process,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,True,False
+T1136.001,Create System Process: Windows,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,True,False
+T1136.002,Create System Process: Linux,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,True,False
+T1136.003,Create System Process: macOS,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,True,False
+T1136.004,Create System Process: Unix,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,False,False
+T1136.005,Create System Process: Other,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,False,False
+T1136.006,Create System Process: PowerShell,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,False,False
+T1136.007,Create System Process: Bash,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,False,False
+T1136.008,Create System Process: Python,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,False,False
+T1136.009,Create System Process: Perl,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,False,False
+T1136.010,Create System Process: Ruby,Leverage just-in-time and just-enough access mechanisms when administrators need to elevate to a privileged role.,34,False,False
+T1059.001,Server Software Component: Web Shell,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",36,True,True
+T1629,Supply Chain Compromise,"Note: As part of CISA’s Secure by Design campaign, CISA urges software manufacturers to prioritize secure by default configurations to eliminate the need for customer implementation of hardening guidelines.",36,False,True
+T1210,Exploit Public-Facing Application,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",36,True,True
+T1048,Web Shell,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",36,True,True
+T1583,Operating System Hardening,Apply vendor-provided or industry standard hardening guidance to strengthen software and system configurations.,36,True,True
+T1033,System Owner/User Discovery,Maintain and regularly update an inventory of all organizational IT assets [CPG 1A].,36,True,True
+T1211,Exploit Public-Facing Application: Drive-by Compromise,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",36,True,True
+T1584,System Hardening,Apply vendor-provided or industry standard hardening guidance to strengthen software and system configurations.,36,True,True
+T1041,Resource Hijacking,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",36,True,True
+T1585,System Configuration and Integrity Monitoring,Maintain and regularly update an inventory of all organizational IT assets [CPG 1A].,36,True,True
+T1042,Web Server,"Prioritize patching critical assets, known exploited vulnerabilities, and vulnerabilities in appliances known to be frequently exploited by Volt Typhoon (e.g., Fortinet, Ivanti, NETGEAR, Citrix, and Cisco devices).",36,False,True
+T1586,System Configuration and Integrity Monitoring,Maintain and regularly update an inventory of all organizational IT assets [CPG 1A].,36,True,True
+T1552.004,Abuse Elevation Control to Maintain Elevation,Ensure edge devices do not contain accounts that could provide domain admin access.,38,True,True
+T1552.002,Abuse Elevation Control to Maintain Elevation,Change default passwords [CPG 2A] and ensure they meet the policy requirements for complexity.,38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,Implement and enforce an organizational system-enforced policy that: o Requires passwords for all IT password-protected assets to be at least 15 characters;,38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,"o Does not allow users to reuse passwords for accounts, applications, services, etc., [CPG 2C];",38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,o Does not allow service accounts/machine accounts to reuse passwords from member user accounts.,38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,• Implement and enforce an organizational system-enforced policy that:,38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,• Change default passwords [CPG 2A] and ensure they meet the policy requirements for complexity.,38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,• Implement and enforce an organizational system-enforced policy that:,38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,o Requires passwords for all IT password-protected assets to be at least 15 characters;,38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,"o Does not allow users to reuse passwords for accounts, applications, services, etc., [CPG 2C];",38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,o Does not allow service accounts/machine accounts to reuse passwords from member user accounts.,38,True,True
+T1552.003,Abuse Elevation Control to Maintain Elevation,• Implement and enforce an organizational system-enforced policy that:,38,True,True
+T1059.001,Scheduled Task/Job: Windows,"Implement continuous monitoring for changes in group membership, especially in privileged groups, to detect and respond to unauthorized modifications.",39,True,True
+T1136,Create Account,Remove accounts from high-privilege groups like Enterprise Admins and Schema Admins.,39,True,True
+T1136.001,Create Account: Domain Account,Remove accounts from high-privilege groups like Enterprise Admins and Schema Admins.,39,True,True
+T1136.002,Create Account: Local Account,Remove accounts from high-privilege groups like Enterprise Admins and Schema Admins.,39,True,True
+T1136.003,Create Account: Group,Remove accounts from high-privilege groups like Enterprise Admins and Schema Admins.,39,True,True
+T1136.004,Create Account: Service Account,Transition to Group Managed Service Accounts (gMSAs) where suitable for enhanced management and security of service account credentials.,39,False,True
+T1136.005,Create Account: Remote Services,Transition to Group Managed Service Accounts (gMSAs) where suitable for enhanced management and security of service account credentials.,39,False,True
+T1136.006,Create Account: Network Service,Transition to Group Managed Service Accounts (gMSAs) where suitable for enhanced management and security of service account credentials.,39,False,True
+T1136.007,Create Account: Local Service,Transition to Group Managed Service Accounts (gMSAs) where suitable for enhanced management and security of service account credentials.,39,False,True
+T1136.008,Create Account: Local System Account,Transition to Group Managed Service Accounts (gMSAs) where suitable for enhanced management and security of service account credentials.,39,False,True
+T1136.009,Create Account: Local Administrator,Transition to Group Managed Service Accounts (gMSAs) where suitable for enhanced management and security of service account credentials.,39,False,True
+T1136.010,Create Account: Local Guest Account,Transition to Group Managed Service Accounts (gMSAs) where suitable for enhanced management and security of service account credentials.,39,False,True
+T1059.001,Scheduled Task/Job: Windows,Harden administrative workstations to only permit administrative activities from workstations appropriately hardened based on the administrative tier.,40,True,True
+T1136,Create Account,"Regularly audit all user, admin, and service accounts and remove or disable unused or unneeded accounts",40,True,True
+T1087,Valid Accounts,"Regularly audit all user, admin, and service accounts and remove or disable unused or unneeded accounts",40,True,True
+T1078,Valid Accounts,Disable all user accounts and access to organizational resources of employees on the day of their departure,40,True,True
+T1059.001,Scheduled Task/Job: Windows,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.002,Scheduled Task/Job: Unix,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.003,Scheduled Task/Job: Other,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.004,Scheduled Task/Job: PowerShell,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.005,Scheduled Task/Job: Script,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.006,Scheduled Task/Job: Cron,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.007,Scheduled Task/Job: Other,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.008,Scheduled Task/Job: Task Scheduler,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.009,Scheduled Task/Job: Other,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.010,Scheduled Task/Job: Other,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.011,Scheduled Task/Job: Other,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.012,Scheduled Task/Job: Other,Regularly roll NTLM hashes of accounts that support token-based authentication.,41,True,True
+T1059.001,Remote Services,RDP login attempts,42,True,True
+T1135,Network Share Discovery,"Disable Server Message Block (SMB) protocol version 1 and upgrade to version 3 (SMBv3) after mitigating existing dependencies (on existing systems or applications), as they may break when disabled.",42,True,True
+T1021,Remote Services,Harden SMBv3 by implementing guidance included in joint #StopRansomware Guide (see page 8 of the guide).,42,True,True
+T1021.001,Remote Services,Apply mitigations from the joint Guide to Securing Remote Access Software.,42,True,True
+T1135,Network Share Discovery,"Securely store sensitive data (including operational technology documentation, network diagrams, etc.), ensuring that only authenticated and authorized users can access the data.",42,True,True
+T1135.001,Network Share Discovery,"Ensure that sensitive accounts use their administrator credentials only on hardened, secure computers.",42,False,True
+T1135.002,Network Share Discovery,Conduct comprehensive trust assessments to identify business-critical trusts and apply necessary controls to prevent unauthorized cross-forest/domain traversal.,42,False,True
+T1135.003,Network Share Discovery,Harden federated authentication by enabling Secure Identifier (SID) Filtering and Selective Authentication on AD trust relationships to further restrict unauthorized access across domain boundaries.,42,False,True
+T1135.004,Network Share Discovery,Implement network segmentation to isolate federation servers from other systems and limit allowed traffic to systems and protocols that require access in accordance with Zero Trust principles.,42,False,True
+T1059.001,Server Software Component: Web Server,"services like storage accounts, databases, and virtual machines are not publicly accessible unless absolutely necessary",43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1212,Exploit Public-Facing Application,Disable legacy authentication protocols across all cloud services and platforms,43,True,True
+T1059.001,Command and Control Server Infrastructure,"Given Volt Typhoon’s use of LOTL techniques and their significant dwell time, application event logs may be a valuable resource to hunt for Volt Typhoon activity because these logs typically remain on endpoints for relatively long periods of time.",44,True,True
+T1059,Command and Control,"Given Volt Typhoon’s use of LOTL techniques and their significant dwell time, application event logs may be a valuable resource to hunt for Volt Typhoon activity because these logs typically remain on endpoints for relatively long periods of time.",44,True,True
+T1040,Network Sniffing,"o For OT assets where logs are non-standard or not available, collect network traffic and communications between those assets and other assets.",44,True,True
+T1036,Masquerading,"Regularly monitor and audit privileged cloud-based accounts, including service accounts, which are frequently abused to enable broad cloud resource access and persistence.",44,True,True
+T1071,Application Layer Protocol,"Given Volt Typhoon’s use of LOTL techniques and their significant dwell time, application event logs may be a valuable resource to hunt for Volt Typhoon activity because these logs typically remain on endpoints for relatively long periods of time.",44,True,True
+T1069,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,44,True,True
+T1046,Network Service Scanning,"Establish and continuously maintain a baseline of installed tools and software, account behavior, and network traffic.",45,True,True
+T1053,Scheduled Task/Job,"Implement periodic training for all employees and contractors that covers basic security concepts (such as phishing, business email compromise, basic operational security, password security, etc.), as well as fostering an internal culture of security and cyber awareness [CPG 2I].",45,True,True
+T1059.001,Scheduled Task/Job,Ensure process controllers are prevented from remaining in remote program mode while in operation if possible.,47,True,True
+T1059,Scheduled Task/Job,Implement integrity checks of controller process logic against a known good baseline.,47,True,True
+T1046,Network Service Disruption,"Denying all connections to the OT network by default unless explicitly allowed (e.g., by IP address and port) for specific system functionality.",47,True,True
+T1046,Network Service Disruption,"Requiring necessary communications paths between IT and OT networks to pass through an intermediary, such as a properly configured firewall, bastion host, “jump box,” or a demilitarized zone (DMZ), which is closely monitored, captures network logs, and only allows connections from approved assets.",47,True,True
+T1046,Network Service Disruption,"Closely monitor all connections into OT networks for misuse, anomalous activity, or OT protocols.",47,True,True
+T1136,Create or Modify System Process,Implement integrity checks of controller process logic against a known good baseline.,47,True,True
+T1136,Create or Modify System Process,Ensure process controllers are prevented from remaining in remote program mode while in operation if possible.,47,True,True
+T1136,Create or Modify System Process,Lock or limit set points in control processes to reduce the consequences of unauthorized controller access.,47,True,True
+T1136,Create or Modify System Process,Maintain and regularly update an inventory of all organizational OT assets.,47,True,True
+T1136,Create or Modify System Process,Understand and evaluate cyber risk on “as-operated” systems.,47,True,False
+T1069,Hidden Files and Directories,Lock or limit set points in control processes to reduce the consequences of unauthorized controller access.,47,True,True
+T1069,Hidden Files and Directories,Maintain and regularly update an inventory of all organizational OT assets.,47,True,True
+T1059.001,Command and Control (C2) Server,Implement regular data backup procedures on OT networks.,48,True,True
+T1586,Impair Defenses,Develop workarounds or manual controls to ensure ICS networks can be isolated if the connection to a compromised IT environment creates risk to the safe and reliable operation of OT processes.,48,True,True
+T1586.001,Impair Defenses: Isolate Network,Regularly test manual controls so that critical functions can be kept running if OT networks need to be taken offline.,48,True,True
+T1586.002,Impair Defenses: Disable or Modify Tools,Regularly test backup procedures.,48,True,True
+T1210,Exploit Public-Facing Application,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,True,True
+T1210.001,MS Office Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.002,MS Visio Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.003,MS Word Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.004,MS Excel Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.005,MS PowerPoint Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.006,MS Publisher Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.007,MS Access Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.008,MS OneNote Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.009,MS Outlook Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.010,MS Project Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1210.011,MS Publisher Exploit,Microsoft: Volt Typhoon targets US critical infrastructure with living-off-the-land techniques,51,False,True
+T1059.001,Command and Control: PowerShell,PowerShell command extracts security log entries with the Event ID 4624 after a specified date. The output is formatted (fl *) and saved to user.dat.,52,True,True
+T1059.001,Command and Control: PowerShell,"PowerShell command extracts security log entries with the Event ID 4624 and filters them to include only those containing a specific user account, selecting the first instance of such an event.",52,True,True
+T1059.003,Command and Control: PowerShell,"wminc process get name,processid Appears to be an attempt to use the wmic command but with a misspelling (wminc instead of wmic).",52,True,True
+T1059.003,Command and Control: PowerShell,"This command, as it stands, would not execute successfully and would return an error in a typical Windows environment.",52,True,True
+T1059.003,Command and Control: PowerShell,This could indicate a mistake made during manual input.,52,True,True
+T1059.003,Command and Control: PowerShell,"wmic process get name,processid",52,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,ping -n 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address.,53,True,True
+T1059.002,Command and Control: Data Encrypted,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.003,Command and Control: Data Obfuscation,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.004,Command and Control: Data Encoding,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.005,Command and Control: Data Compression,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.006,Command and Control: Data Encryption,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.007,Command and Control: Data Steganography,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.008,Command and Control: Data Masking,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.009,Command and Control: Data Fragmentation,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.010,Command and Control: Data Concatenation,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.011,Command and Control: Data Redundancy,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.012,Command and Control: Data Amplification,ping -n 1 -w 1 {redacted IP address} Command sends one ICMP echo request to a specified IP address with a timeout (-w) of 1 millisecond.,53,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,del .\Thumbs.db /f /s /q,54,True,True
+T1059.002,Command and Control: Data Encrypted/Hidden,del ??,54,True,True
+T1059.003,Command and Control: Standard Command and Control Protocol,del /?,54,True,True
+T1059.003,Command and Control: Standard Command and Control Protocol,exit,54,True,True
+T1049,Command and Control: Standard Command and Control Protocol,ipconfig,54,True,True
+T1049,Command and Control: Standard Command and Control Protocol,net time /dom,54,True,True
+T1049,Command and Control: Standard Command and Control Protocol,netstta -ano,54,True,True
+T1049,Command and Control: Standard Command and Control Protocol,netstat -ano,54,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,type .\Notes.txt,54,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,logoff,54,True,True
+T1059.001,Command and Control Server Infrastructure,The script is designed for user logon discovery in a Windows Active Directory environment.,55,True,True
+T1040,Network Sniffing,The script retrieves a list of DCs and then queries security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1056,Input Capture,The script queries security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1059.002,Command and Control Server Software,The script uses Get-Eventlog to query security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1059.003,Command and Control Server Configuration,The script uses Get-Eventlog to query security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1059.004,Command and Control Server Communication,The script uses Get-Eventlog to query security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1059.005,Command and Control Server C2 Server,The script uses Get-Eventlog to query security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1059.006,Command and Control Server C2 Server Software,The script uses Get-Eventlog to query security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1059.007,Command and Control Server C2 Server Configuration,The script uses Get-Eventlog to query security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1059.008,Command and Control Server C2 Server Communication,The script uses Get-Eventlog to query security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1059.009,Command and Control Server C2 Server C2 Server,The script uses Get-Eventlog to query security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1059.010,Command and Control Server C2 Server C2 Server Software,The script uses Get-Eventlog to query security logs on these DCs for successful logon events (Event ID 4624) within the last day.,55,True,False
+T1040,Network Sniffing,The file is an FRP that could be used to reveal servers situated behind a network firewall or obscured through Network Address Translation (NAT).,56,True,True
+T1056,Input Capture,"potentially to identify patterns, gather credentials",56,True,True
+T1046,Access Token Manipulation,to track the movement of users and administrators within the network,56,True,False

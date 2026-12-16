@@ -1,0 +1,171 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Server Software,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,True,True
+T1071,Application Layer Protocol,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,True,True
+T1041,Command and Control - Custom Command and Control Protocol,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,True,True
+T1021,Remote Services,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,True,True
+T1053,Scheduled Task/Job,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,True,True
+T1055,Process Injection,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,True,True
+T1056,API Monitoring,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,True,True
+T1057,Boot or System Services,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,True,True
+T1058,Signed Binary Proxy Execution,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,False,True
+T1059,Command and Control - Standard Command and Control Protocol,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,True,True
+T1060,Exploitation of Remote Services,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,False,True
+T1064,User Execution,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",1,False,True
+T1059.001,Stealing Web Credentials,Credential Access,2,True,True
+T1059,Stealing Web Credentials,Credential Access,2,True,True
+T1059.002,Stealing Web Credentials,Credential Access,2,True,True
+T1059.003,Stealing Web Credentials,Credential Access,2,True,True
+T1059.004,Stealing Web Credentials,Credential Access,2,True,True
+T1059.005,Stealing Web Credentials,Credential Access,2,True,True
+T1059.006,Stealing Web Credentials,Credential Access,2,True,True
+T1059.007,Stealing Web Credentials,Credential Access,2,True,True
+T1059.008,Stealing Web Credentials,Credential Access,2,True,True
+T1059.009,Stealing Web Credentials,Credential Access,2,True,True
+T1059.010,Stealing Web Credentials,Credential Access,2,True,True
+T1059.011,Stealing Web Credentials,Credential Access,2,True,True
+T1059.001,Command and Control - Server Software,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,True,False
+T1059,Command and Control,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,True,False
+T1056,Input Capture,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,True,False
+T1056.001,Input Capture - Keylogging,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,True,False
+T1056.002,Input Capture - Screen Capture,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,True,False
+T1056.003,Input Capture - Audio Capture,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,True,False
+T1056.004,Input Capture - Video Capture,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,True,False
+T1056.005,Input Capture - Webcam Capture,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,False,False
+T1056.006,Input Capture - Microphone Capture,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,False,False
+T1056.007,Input Capture - Clipboard Capture,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,False,False
+T1056.008,Input Capture - Network Traffic Capture,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,False,False
+T1056.009,Input Capture - System Information Capture,Gunra first emerged in April 2025 as a sophisticated double-extortion ransomware variant derived from the leaked Conti ransomware,3,False,False
+T1059.001,Command and Control - Custom C2 Protocol,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1048,Web Shell,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1530,Unconstrained Path Creation,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1041,Command and Control - C2 Server,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1021,Remote Services,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1056,Input Capture,Gunra actors threaten to publish exfiltrated data on a dedicated leak site (DLS) if victims do not comply,4,True,False
+T1560,Resource Hijacking,Gunra actors threaten to publish exfiltrated data on a dedicated leak site (DLS) if victims do not comply,4,True,False
+T1041,Command and Control - C2 Server,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1021,Remote Services,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1048,Web Shell,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1530,Unconstrained Path Creation,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1059.001,Command and Control - Custom C2 Protocol,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",4,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,The threat actors quickly established a DLS on the Tor network to list victims and publish exfiltrated data.,5,True,True
+T1059,Command and Control,"Gunra launched a formal RaaS affiliate program on dark web forums, providing affiliates with access to a management panel, a configurable ransomware builder, cross-platform locker payloads, and structured affiliate documentation.",5,True,True
+T1190,Server-Side Request Forgery,"Gunra has further commercialized its platform by actively recruiting penetration testers and ethical hackers to serve as initial access brokers, offering a share of the ransom profits in exchange for enterprise network access.",5,True,False
+T1210,Exploit Public-Facing Application,The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices,6,True,True
+T1212,Exploit Use of Outdated or Unpatched Software,exploiting known vulnerabilities in internet-facing devices,6,True,False
+T1059.001,Stealing Secure Credentials,Victims receive a ransom note in every affected directory guiding them to a Tor-based negotiation portal where they are assigned a Client ID and an initial password,6,True,True
+T1537,Initial Access,The FBI observed Gunra actors obtaining initial access primarily through the exploitation of known vulnerabilities in internet-facing devices,6,True,True
+T1059.001,Command and Control Server,Gunra actors regularly exploit Impacket libraries psexec.py and smbclient.py to move laterally across victim networks using the Server Message Block (SMB) protocol,7,True,True
+T1059,Command and Control,Gunra actors regularly exploit Impacket libraries psexec.py and smbclient.py to move laterally across victim networks using the Server Message Block (SMB) protocol,7,True,True
+T1210,Exploit Public-Facing Application,KNPA observed Gunra actors exploit credential-exposure and Secure Shell (SSH) access control vulnerabilities in internet-facing VPN gateways to gain unauthorized remote access,7,True,True
+T1212,Exploit Use of Outdated or Unpatched Software,bypass vulnerability affecting specific FortiOS and FortiProxy versions (see CVE record for more details),7,True,True
+T1053,Scheduled Task/Job,Gunra’s Windows encryptor relies on native operating system (OS) application programming interfaces (APIs) to drive both execution and targeted encryption activity,7,True,True
+T1055,Process Injection,Gunra’s Windows encryptor relies on native operating system (OS) application programming interfaces (APIs) to drive both execution and targeted encryption activity,7,True,True
+T1056,API Hooking,Gunra’s Windows encryptor relies on native operating system (OS) application programming interfaces (APIs) to drive both execution and targeted encryption activity,7,True,True
+T1057,Scheduled Task/Job,Gunra’s Windows encryptor relies on native operating system (OS) application programming interfaces (APIs) to drive both execution and targeted encryption activity,7,True,True
+T1058,Stealing Security Software Credentials,"KPNA observed that against one victim, Gunra actors gained access to an administrator account for a secure socket layer (SSL)-VPN appliance by exploiting default credentials",7,False,True
+T1068,Valid Accounts,"KPNA observed that against one victim, Gunra actors gained access to an administrator account for a secure socket layer (SSL)-VPN appliance by exploiting default credentials",7,True,True
+T1071,Application Window Discovery,Gunra’s Windows encryptor relies on native operating system (OS) application programming interfaces (APIs) to drive both execution and targeted encryption activity,7,True,True
+T1072,User Execution,Gunra’s Windows encryptor relies on native operating system (OS) application programming interfaces (APIs) to drive both execution and targeted encryption activity,7,True,True
+T1059.001,Command and Control: Software Component,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1053,Command and Control: Uncommon C2 Channel,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1056,Command and Control: Establish Network Session,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1059,Command and Control: Software Component,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1021,Command and Control: Uncommon C2 Channel,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1071,Command and Control: Software Component,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1056,Command and Control: Establish Network Session,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1059.001,Command and Control: Software Component,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1053,Command and Control: Uncommon C2 Channel,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1056,Command and Control: Establish Network Session,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1059,Command and Control: Software Component,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1053,Command and Control: Uncommon C2 Channel,The actors subsequently downloaded OpenSSH (an SSH tunneling tool) from an external attacker-controlled server to establish connections between compromised systems and maintain persistence in the victim’s environment.,8,True,False
+T1059.001,Command and Control Server,The actors accessed a Hiware system access control server via SSH from a compromised virtual desktop,9,True,True
+T1059,Command and Control,The actors accessed a Hiware system access control server via SSH from a compromised virtual desktop,9,True,True
+T1552.001,Impair Defenses,Gunra employs multiple stealth and defense impairment techniques to hinder detection and analysis,9,True,True
+T1552,Impair Defenses,Gunra employs multiple stealth and defense impairment techniques to hinder detection and analysis,9,True,True
+T1555,System Network Scanning,"While active within victim networks, Gunra actors typically attempt to mask",9,True,True
+T1556,Exfiltration Over Command and Control Channel,The actors accessed a Hiware system access control server via SSH from a compromised virtual desktop,9,True,True
+T1557,Exfiltration Over Alternative Protocol,The actors accessed a Hiware system access control server via SSH from a compromised virtual desktop,9,True,True
+T1558,Stealing Web Cookies,The actors then used stolen session cookies to conduct session hijacking,9,True,True
+T1559,Stolen Credentials,The actors then used stolen session cookies to conduct session hijacking,9,True,True
+T1559.001,Stolen Credentials,The actors then used stolen session cookies to conduct session hijacking,9,True,True
+T1559.002,Stolen Credentials,The actors then used stolen session cookies to conduct session hijacking,9,True,True
+T1559.003,Stolen Credentials,The actors then used stolen session cookies to conduct session hijacking,9,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"The ransomware binary is self-contained and performs full volume encryption without observable network indicators (e.g., domain name system, HTTP).",10,True,True
+T1059,Command and Control,"The ransomware binary is self-contained and performs full volume encryption without observable network indicators (e.g., domain name system, HTTP).",10,True,True
+T1082,System API/Interface,"The Windows binary includes the IsDebuggerPresent API [ 6 T1 622], which defends against reverse engineering by de tecting if the application is being run in a debugger.",10,True,False
+T1040,Network Service Scanning,"Pr ior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting .",10,True,True
+T1083,System Owner/User Discovery,"Pr ior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting .",10,True,True
+T1084,System Information Discovery,"Pr ior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting .",10,False,True
+T1087,System Service Discovery,"Pr ior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting .",10,True,True
+T1087.001,System Service Discovery/Exploitation,"Pr ior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting .",10,True,True
+T1087.002,System Service Discovery/Exploitation,"Pr ior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting .",10,True,True
+T1087.003,System Service Discovery/Exploitation,"Pr ior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting .",10,True,True
+T1087.004,System Service Discovery/Exploitation,"Pr ior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting .",10,True,True
+T1087.005,System Service Discovery/Exploitation,"Pr ior to encryption, Gunra performs file and directory discovery across all accessible drive letters (A through Z) to i dentify victim data for targeting .",10,False,True
+T1059.001,Command and Control Server,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,True,False
+T1059,Command and Control,Gunra actors connected to the VDI environments of IT personnel and collected sensitive documents containing system and network configuration information.,11,True,False
+T1021,Remote Services,Gunra actors connected to the VDI environments of IT personnel and collected sensitive documents containing system and network configuration information.,11,True,False
+T1041,Command and Control Server,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,True,False
+T1022,User Execution,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,False,False
+T1040,Network Share,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,True,False
+T1056,Exfiltration Over Command and Control Channel,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,True,False
+T1056.001,Exfiltration Over Command and Control Channel: Exfiltration,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,True,False
+T1056.002,Exfiltration Over Command and Control Channel: Data Exfiltr,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,True,False
+T1056.003,Exfiltration Over Command and Control Channel: Exfiltration,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,True,False
+T1056.004,Exfiltration Over Command and Control Channel: Data Exfiltr,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,True,False
+T1056.005,Exfiltration Over Command and Control Channel: Exfiltration,Gunra actors use a malicious executable (main.exe) to exfiltrate victim data from Microsoft OneDrive and SharePoint.,11,False,False
+T1059.001,Command and Control - Custom Command and Control Protocol,"The FBI observed several common open source tools on Gunra infrastructure that Gunra actors use to facilitate collection and exfiltration of data, including 7-Zip, RClone, and FileZilla",12,True,True
+T1021,Remote Services,"The FBI observed several common open source tools on Gunra infrastructure that Gunra actors use to facilitate collection and exfiltration of data, including 7-Zip, RClone, and FileZilla",12,True,True
+T1053,Scheduled Task/Job,The binary achieves high speed file encryption of entire file systems by leveraging a multi-threaded architecture that supports parallel encryption of multiple files simultaneously using strong ChaCha20 + RSA-4096 encryption,12,True,True
+T1028,Disguise Malicious Files and Activities,The binary renames the encrypted file with the file extension .ENCRT,12,False,True
+T1056,API Monitoring,"To avoid unnecessary overhead, the binary also contains logic to prevent encryption of the ransom notes (R3ADM3.txt) and re-encryption of already encrypted files (.ENCRT)",12,True,True
+T1056,API Monitoring,"To avoid unnecessary overhead, the binary also contains logic to prevent encryption of the ransom notes (R3ADM3.txt) and re-encryption of already encrypted files (.ENCRT)",12,True,True
+T1056,API Monitoring,"To avoid unnecessary overhead, the binary also contains logic to prevent encryption of the ransom notes (R3ADM3.txt) and re-encryption of already encrypted files (.ENCRT)",12,True,True
+T1056,API Monitoring,"To avoid unnecessary overhead, the binary also contains logic to prevent encryption of the ransom notes (R3ADM3.txt) and re-encryption of already encrypted files (.ENCRT)",12,True,True
+T1056,API Monitoring,"To avoid unnecessary overhead, the binary also contains logic to prevent encryption of the ransom notes (R3ADM3.txt) and re-encryption of already encrypted files (.ENCRT)",12,True,True
+T1056,API Monitoring,"To avoid unnecessary overhead, the binary also contains logic to prevent encryption of the ransom notes (R3ADM3.txt) and re-encryption of already encrypted files (.ENCRT)",12,True,True
+T1056,API Monitoring,"To avoid unnecessary overhead, the binary also contains logic to prevent encryption of the ransom notes (R3ADM3.txt) and re-encryption of already encrypted files (.ENCRT)",12,True,True
+T1056,API Monitoring,"To avoid unnecessary overhead, the binary also contains logic to prevent encryption of the ransom notes (R3ADM3.txt) and re-encryption of already encrypted files (.ENCRT)",12,True,True
+T1059.001,Command and Control - Software Component,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.002,Command and Control - Server Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.003,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.004,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.005,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.006,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.007,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.008,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.009,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.010,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.011,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.012,Command and Control - Other Software,Gunra actors operated a clearnet mirror of their Tor-based DLS at domain datapub.news.,13,True,True
+T1059.001,Scheduled Task/Job: Windows,"Instrumentation (WMI) to initiate deletion of volume shadow copies prior to encryption, as demonstrated in the following example : 13 cmd.exe /c C:\Windows\System32\wbem\WMIC.exe shadowcopy where ""ID='{guid of shadowcopy}'"" delete",14,True,True
+T1496,Resource Hijacking,deleted backup and archived data stored on backup infrastructure at both the primary data center and disaster recovery center before and after the ransomware deployment,14,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,remote command and control of systems,15,True,True
+T1055,Process Injection,Mimikatz Post-exploitation tool that allows users to access and exfiltrate authentication credentials from Windows systems.,15,True,True
+T1052,Input Capture,Mimikatz Post-exploitation tool that allows users to access and exfiltrate authentication credentials from Windows systems.,15,True,True
+T1210,Exploit Public-Facing Application,"Impacket Suite of networking utilities, including smbclient, psexec, secretsdump, etc. Gunra utilized several tools from this suite.",15,True,True
+T1021,Remote Services,"AnyDesk Common, legitimate remote monitoring and management (RMM) tool that can be used by a cyber actor to obtain remote access and maintain persistence.",15,True,True
+T1059.001,Command and Control (C2) Server,Datapub[.]news,16,True,True
+T1059.002,Command and Control (C2) Server,gunrabxbig445sjqa535uaymzerj6fp4nwc6ngc2xughf2pedjdhk4ad[.]onion,16,True,True
+T1059.003,Command and Control (C2) Server,lgiil72vkmdtbc3qv4tyq6wedyjxqr2qd4ze7xl2cxgerdnymxj7soqd[.]onion,16,True,True
+T1059.004,Command and Control (C2) Server,nsnhzysbntsqdwpys6mhml33muccsvterxewh5rkbmcab7bg2ttevjqd[.]onion,16,True,True
+T1059.005,Command and Control (C2) Server,23.239.119[.]2,16,True,True
+T1059.005,Command and Control (C2) Server,23.239.119[.]3,16,True,True
+T1059.005,Command and Control (C2) Server,23.239.119[.]4,16,True,True
+T1059.005,Command and Control (C2) Server,23.239.119[.]5,16,True,True
+T1059.005,Command and Control (C2) Server,23.239.119[.]6,16,True,True
+T1059.005,Command and Control (C2) Server,86.54.28[.]216,16,True,True
+T1059.005,Command and Control (C2) Server,103.125.234[.]14,16,True,True
+T1059.005,Command and Control (C2) Server,70.36.99[.]82,16,True,True
+T1059.001,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.002,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.003,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.004,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.005,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.006,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.007,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.008,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.009,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.010,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.011,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True
+T1059.012,Command and Control Server,The following qTox IDs are associated with Gunra actors:,17,True,True

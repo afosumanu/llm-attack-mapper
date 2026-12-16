@@ -1,0 +1,73 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom Command and Control Protocol,The advisory was updated to reflect new TTPs employed by Black Basta affiliates,1,True,True
+T1059,Command and Control,The advisory was updated to reflect new TTPs employed by Black Basta affiliates,1,True,True
+T1056,Exfiltration Over Command and Control Channel,Black Basta actors have encrypted and stolen data from at least 12 out of 16 critical infrastructure sectors,1,True,False
+T1059.001,Command and Control Server Infrastructure,"Black Basta affiliates use common initial access techniques—such as phishing and exploiting known vulnerabilities—and then employ a double-extortion model, both encrypting systems and exfiltrating data.",2,True,True
+T1059,Command and Control,"the ransomware group publishes their data on the Black Basta TOR site, Basta News",2,True,True
+T1056,Input Validation,exploiting known vulnerabilities,2,True,True
+T1566.002,Phishing,Black Basta affiliates use common initial access techniques—such as phishing,2,True,True
+T1566.001,Spearphishing Attachment,"Update November 8, 2024: Recent techniques include email bombing—a tactic used to send a large volume of spam emails—to aid social engineering over Microsoft Teams",2,True,True
+T1190,Email Bombing,"Update November 8, 2024: Recent techniques include email bombing—a tactic used to send a large volume of spam emails—to aid social engineering over Microsoft Teams",2,True,True
+T1537,Initial Access via Remote Services,trick victim end users into providing initial access via remote,2,True,True
+T1059.001,Command and Control Server Infrastructure,Initial Access Black Basta affiliates,3,True,True
+T1059,Command and Control,Initial Access Black Basta affiliates,3,True,True
+T1204,User Execution,Initial Access Black Basta affiliates,3,True,True
+T1204.001,Social Engineering,Initial Access Black Basta affiliates,3,True,True
+T1210,Exploit Public-Facing Application,Initial Access Black Basta affiliates,3,True,True
+T1210.001,Exploit Public-Facing Application: Web Apps,Initial Access Black Basta affiliates,3,False,True
+T1210.002,Exploit Public-Facing Application: File Transfer Protocol,Initial Access Black Basta affiliates,3,False,True
+T1210.003,Exploit Public-Facing Application: Remote Desktop Protocol,Initial Access Black Basta affiliates,3,False,True
+T1210.004,Exploit Public-Facing Application: Secure Shell,Initial Access Black Basta affiliates,3,False,True
+T1210.005,Exploit Public-Facing Application: Virtual Private Network,Initial Access Black Basta affiliates,3,False,True
+T1210.006,Exploit Public-Facing Application: Web Services,Initial Access Black Basta affiliates,3,False,True
+T1210.007,Exploit Public-Facing Application: Email,Initial Access Black Basta affiliates,3,False,True
+T1059.001,Command and Control Server Infrastructure,"In some instances, affiliates have been observed abusing valid credentials.",4,True,False
+T1059,Command and Control,"In some instances, affiliates have been observed abusing valid credentials.",4,True,False
+T1566.002,Message Modification,"Black Basta affiliates would subsequently call the victim, act as technical support, and offer to fix the issue.",4,True,False
+T1566.001,Message Modification,"Black Basta affiliates would subsequently call the victim, act as technical support, and offer to fix the issue.",4,True,False
+T1566,Message Modification,"Black Basta affiliates would subsequently call the victim, act as technical support, and offer to fix the issue.",4,True,False
+T1566.002,Message Modification,"Black Basta affiliated operators would message the victims from legitimate Microsoft Teams accounts from external organizations, posing as technical support to resolve the email spam issues.",4,True,True
+T1566.001,Message Modification,"Black Basta affiliated operators would message the victims from legitimate Microsoft Teams accounts from external organizations, posing as technical support to resolve the email spam issues.",4,True,True
+T1566,Message Modification,"Black Basta affiliated operators would message the victims from legitimate Microsoft Teams accounts from external organizations, posing as technical support to resolve the email spam issues.",4,True,True
+T1190,Server Software Component,"Black Basta affiliates launched a social engineering campaign in which targeted users were sent a large volume of spam email, often from legitimate sources like website registrations, email subscriptions, and other marketing content.",4,True,True
+T1190,Server Software Component,"Black Basta affiliates launched a social engineering campaign in which targeted users were sent a large volume of spam email, often from legitimate sources like website registrations, email subscriptions, and other marketing content.",4,True,True
+T1190,Server Software Component,"Black Basta affiliates launched a social engineering campaign in which targeted users were sent a large volume of spam email, often from legitimate sources like website registrations, email subscriptions, and other marketing content.",4,True,True
+T1190,Server Software Component,"Black Basta affiliates launched a social engineering campaign in which targeted users were sent a large volume of spam email, often from legitimate sources like website registrations, email subscriptions, and other marketing content.",4,True,True
+T1059.001,Command and Control: Software Component,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059,Command and Control,"Black Basta affiliates use tools such as BITSAdmin and PsExec, along with Remote Desktop Protocol (RDP), for lateral movement.",5,True,True
+T1059.002,Command and Control: Standard Command and Control Protocol,"Black Basta affiliates use tools such as BITSAdmin and PsExec, along with Remote Desktop Protocol (RDP), for lateral movement.",5,True,True
+T1059.003,Command and Control: Standard Command and Control Protocol,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059.004,Command and Control: Standard Command and Control Protocol,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059.005,Command and Control: Standard Command and Control Protocol,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059.006,Command and Control: Standard Command and Control Protocol,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059.007,Command and Control: Standard Command and Control Protocol,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059.008,Command and Control: Standard Command and Control Protocol,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059.009,Command and Control: Standard Command and Control Protocol,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059.010,Command and Control: Standard Command and Control Protocol,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059.011,Command and Control: Standard Command and Control Protocol,"Some affiliates also use tools like Splashtop, Screen Connect, and Cobalt Strike beacons to assist with remote access and lateral movement.",5,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.002,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.003,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.004,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.005,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.006,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.007,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.008,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.009,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.010,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.011,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.012,Command and Control - Data Encrypted,with an RSA-4096 public key fully encrypts files,6,True,True
+T1059.001,Command and Control: Software Component,utility that manages downloads/uploads between a client and server by using the Background Intelligent Transfer Service (BITS) to perform asynchronous file transfers.,7,True,True
+T1210,Exploit Public-Facing Application,"SoftPerfect A network scanner (netscan.exe) used to ping computers, scan ports, discover shared folders, and retrieve information about network devices via Windows Management Instrumentation (WMI), Simple Network Management Protocol (SNMP), HTTP, Secure Shell (SSH) and PowerShell.",7,True,True
+T1055,Process Injection,PSExec A tool designed to run programs and execute commands on remote systems.,7,True,True
+T1055.003,Process Injection: DLL Injection,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets.,7,True,True
+T1055.002,Process Injection: Dynamic-Link Library Injection,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets.,7,True,True
+T1055.001,Process Injection: DLL Injection,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets.,7,True,True
+T1055.003,Process Injection: DLL Injection,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets.,7,True,True
+T1055.002,Process Injection: Dynamic-Link Library Injection,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets.,7,True,True
+T1055.001,Process Injection: DLL Injection,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets.,7,True,True
+T1055.003,Process Injection: DLL Injection,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets.,7,True,True
+T1055.002,Process Injection: Dynamic-Link Library Injection,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets.,7,True,True
+T1055.001,Process Injection: DLL Injection,Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets.,7,True,True
+T1021,Remote Services,"Splashtop Remote desktop software that allows remote access to devices for support, access, and collaboration.",8,True,True
+T1204,Client Side Software Vulnerability,Black Basta affiliates have used [WinSCP] to transfer data from a compromised network to actor-controlled accounts.,8,True,False

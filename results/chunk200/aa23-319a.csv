@@ -1,0 +1,145 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom Command and Control Protocol,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1059,Command and Control,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1046,Network Service Scanning,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1052,Input Validation,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1053,Scheduled Task/Job,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1054,Scheduled Task/Job: Windows,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,False,False
+T1056,IIS Web Server,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1057,Boot or System Services: Windows,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1058,Boot or System Services: Linux,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,False,False
+T1059,Command and Control,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1059.002,Command and Control - Commonly Used Port,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1059.003,Command and Control - Custom Command and Control Protocol,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) used by ransomware threat actors.",0,True,False
+T1059.001,Command and Control: Data Encrypted,Rhysida Ransomware Characteristics,2,True,True
+T1059,Command and Control,Rhysida Ransomware Characteristics,2,True,True
+T1486,Data Encrypted for Impact,Encryption,2,True,True
+T1056,Input Capture,Data Extortion,2,True,True
+T1052,Input Validation,Data Extortion,2,True,True
+T1040,Network Sniffing,Initial Access,2,True,True
+T1210,Exploit Public-Facing Application,Initial Access,2,True,True
+T1204,User Execution: Malware,Initial Access,2,True,True
+T1059,Command and Control,Leveraged Tools,2,True,True
+T1059.001,Command and Control: Data Encrypted,Leveraged Tools,2,True,True
+T1059.002,Command and Control: Data Exfiltration,Leveraged Tools,2,True,True
+T1059.003,Command and Control: Data Encrypted,Leveraged Tools,2,True,True
+T1135,Server Software Component,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist,3,True,True
+T1210,Exploit Public-Facing Application,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist,3,True,True
+T1212,Exploit Use of Outdated or Unpatched Software,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist,3,True,True
+T1213,Legacy Application Discovery,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist,3,True,True
+T1214,Use of Alternate Authentication Material,Any ransoms paid are then split between the group and the associates.,3,False,True
+T1215,Use of Alternate Authentication Material,Any ransoms paid are then split between the group and the associates.,3,False,True
+T1216,Use of Alternate Authentication Material,Any ransoms paid are then split between the group and the associates.,3,True,True
+T1217,Use of Alternate Authentication Material,Any ransoms paid are then split between the group and the associates.,3,True,True
+T1218,Use of Alternate Authentication Material,Any ransoms paid are then split between the group and the associates.,3,True,True
+T1219,Use of Alternate Authentication Material,Any ransoms paid are then split between the group and the associates.,3,True,True
+T1220,Use of Alternate Authentication Material,Any ransoms paid are then split between the group and the associates.,3,True,True
+T1221,Use of Alternate Authentication Material,Any ransoms paid are then split between the group and the associates.,3,True,True
+T1059.001,Command and Control: Web Shell,"Update April 30, 2025 Rhysida actors have also used Gootloader malware at times for initial access.",4,True,False
+T1059,Command and Control,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.003,Command and Control: Standard Command and Control Protocol,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.002,Command and Control: Data Encrypted/Hidden,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.007,Command and Control: Software Component,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.006,Command and Control: Dynamic Resolution Protocol,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.005,Command and Control: Domain Name System,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.004,Command and Control: DNS Tunneling,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.008,Command and Control: Web Service,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.009,Command and Control: Peer-to-Peer,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.010,Command and Control: Remote Services,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.011,Command and Control: Remote File Access,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,4,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging AZCopy , a command-line utility that users leverage to copy blobs or files to, from, or between Azure storage accounts",5,True,True
+T1059.002,Command and Control: Data Encrypted,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,"Update April 30, 2025: Recent techniques include leveraging StorageExplorer-windows- x64.exe, a standalone application that allows",5,True,False
+T1059.001,Command and Control: Standard Command and Control Protocol,Rhysida actors have been observed creating Secure Shell (SSH) PuTTy connections for lateral movement.,6,True,True
+T1059,Command and Control,PortStarter A back door script written in Go that provides functionality for modifying firewall settings and opening ports to pre-configured command and control (C2),6,True,True
+T1210,Exploit Public-Facing Application,mstsc.exe A native tool that establishes an RDP connection to a host.,6,True,True
+T1055,Process Injection,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,6,True,True
+T1055.003,Process Injection: DLL Search Order Hijacking,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,6,True,True
+T1055.002,Process Injection: Dynamic Linker Hijacking,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,6,True,True
+T1055.001,Process Injection: DLL Injection,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,6,True,True
+T1055.005,Process Injection: DLL Side-Loading,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,6,True,True
+T1055.004,Process Injection: DLL Search Path Manipulation,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,6,True,True
+T1055.006,Process Injection: DLL Search Path Hijacking,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,6,False,True
+T1055.007,Process Injection: Dynamic Linker Hijacking,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,6,False,True
+T1055.008,Process Injection: DLL Injection,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,6,True,True
+T1059.001,NTDS DUMP,Rhysida actors used this tool to extract and dump the NTDS.dit database from the domain controller containing hashes for all Active Directory (AD) users.,7,True,True
+T1059,NTOS DUMP,Rhysida actors have been observed using this for NTDS dumping in various instances.,7,True,True
+T1053,SCHEDULE JOB,None,7,True,False
+T1053.003,SCHEDULE JOB / Windows,None,7,True,False
+T1053.005,SCHEDULE JOB / Windows / at,None,7,True,False
+T1053.006,SCHEDULE JOB / Windows / schtasks,None,7,True,False
+T1053.007,SCHEDULE JOB / Windows / task scheduler,None,7,True,False
+T1053.008,SCHEDULE JOB / Windows / Windows Task Scheduler,None,7,False,False
+T1053.009,SCHEDULE JOB / Windows / Windows Task Scheduler / at,None,7,False,False
+T1053.010,SCHEDULE JOB / Windows / Windows Task Scheduler / schtasks,None,7,False,False
+T1053.011,SCHEDULE JOB / Windows / Windows Task Scheduler / task,None,7,False,False
+T1053.012,SCHEDULE JOB / Windows / Windows Task Scheduler / task / at,None,7,False,False
+T1059.001,Command and Control Server Infrastructure,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059,Command and Control,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.002,Programmable Proxy,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.003,Proxy,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.004,Domain Name System (DNS) Tunneling,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.005,Domain Name System (DNS) Tunneling,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.006,Domain Name System (DNS) Tunneling,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.007,Domain Name System (DNS) Tunneling,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.008,Domain Name System (DNS) Tunneling,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.009,Domain Name System (DNS) Tunneling,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.010,Domain Name System (DNS) Tunneling,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.011,Domain Name System (DNS) Tunneling,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",8,True,True
+T1059.001,Command and Control Server Infrastructure,A batch script that copies conhost.exe (the encryption binary) on an imported list of host names within the C:\Windows\Temp directory of each system.,9,True,True
+T1059.002,Execution,"Executes conhost.exe on compromised victim systems, which encrypts and appends the extension of. Rhysida across the environment.",9,True,True
+T1059.003,Process Injection,The cryptographic ransomware application first injects the PE into running processes on the compromised system.,9,True,False
+T1059.004,Process Discovery,The cryptographic ransomware application first injects the PE into running processes on the compromised system.,9,True,False
+T1059.005,Scheduled Task/Job,A batch script that copies conhost.exe (the encryption binary) on an imported list of host names within the C:\Windows\Temp directory of each system.,9,True,True
+T1059.006,System Information Discovery,A batch script that copies conhost.exe (the encryption binary) on an imported list of host names within the C:\Windows\Temp directory of each system.,9,True,True
+T1027,Custom Tool,"Additionally, third party researchers identified evidence of Rhysida actors developing custom tools with program names set to “Rhysida-0.1”.",9,True,False
+T1486,Data Encrypted for Impact,"Encryption After mapping the network, the ransomware encrypts data using a 4096-bit RSA encryption key with a ChaCha20 algorithm.",9,True,False
+T1212,Registry Run Keys / Startup Folder,"Registry modification commands are not obfuscated, displayed as plain-text strings and executed via cmd.exe.",9,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",10,True,False
+T1059,Command and Control,Rhysida actors direct victims to send ransom payments in Bitcoin to cryptocurrency wallet addresses provided by the threat actors.,10,True,True
+T1486,Data Encrypted for Impact,Rhysida’s encryptor runs a file to encrypt and modify all targeted files to display a .rhysida extension.,10,True,False
+T1486,Data Encrypted for Impact,"After the lines of binary strings complete their tasks, they delete themselves through the control panel to evade detection.",10,True,True
+T1056,Input Capture,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",10,True,True
+T1056,Input Capture,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",10,True,True
+T1056,Input Capture,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",10,True,True
+T1056,Input Capture,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",10,True,True
+T1056,Input Capture,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",10,True,True
+T1056,Input Capture,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",10,True,True
+T1056,Input Capture,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",10,True,True
+T1056,Input Capture,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",10,True,True
+T1059.001,Command and Control - Email,"Rhysida actors have been observed creating Onion Mail email accounts for services or victim communication, commonly in the format: [First Name][Last Name]@onionmail[.]org.",11,True,True
+T1059.002,Command and Control - Email,The email addresses listed in Table 4 are associated with Rhysida actors’ operations.,11,True,True
+T1059.003,Command and Control - Email,Rhysida actors have been observed using the following URLs and URIs listed in Table 5 to support their operations.,11,True,True
+T1059.001,Command and Control (C2) Server,hxxps[:]//oij89jiiuguygh.blob.core.windows[.]net/,12,True,True
+T1059.002,Command and Control (C2) Server,hxxps[:]//e57thgdfge.blob.core.windows[.]net/,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.003,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,12,True,True
+T1059.001,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.002,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.003,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.004,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.005,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.006,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.007,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.008,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.009,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.010,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True
+T1059.011,Command and Control (C2) Server,This artifact is created when a user establishes a connection using psexec.,13,True,True

@@ -1,0 +1,166 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom C2 Protocol,"It also lists additional tools for network enumeration, persistence, and stealth, including detailed PowerShell obfuscation techniques and command-and-control utilities.",1,True,True
+T1059,Command and Control,"It also lists additional tools for network enumeration, persistence, and stealth, including detailed PowerShell obfuscation techniques and command-and-control utilities.",1,True,True
+T1056,Input Capture,Both Medusa developers and affiliates use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,1,True,True
+T1210,Exploit Public-Facing Application,It describes Medusa’s opportunistic targeting and use of Interactsh URLs for exploit verification.,1,True,True
+T1212,Exploit Use of Outdated or Unpatched Software,"The update expands details on Medusa actors’ operations, including more specifics about their affiliate model and payment ranges for initial access brokers, as well as a broader list of exploited vulnerabilities.",1,True,True
+T1059.001,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.002,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.003,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.004,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.005,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.006,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.007,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.008,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.009,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.010,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1059.011,Stealing Web Credentials,"These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware.",3,True,True
+T1056,Input Capture,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,5,True,True
+T1048,Web Shell,Medusa actors typically recruit initial access brokers (IABs) in cybercriminal forums and marketplaces to obtain,5,True,True
+T1059.001,Command and Control (C2) Server,Medusa actors typically recruit initial access brokers (IABs) in cybercriminal forums and marketplaces to obtain,5,True,True
+T1059,Command and Control (C2) Server,Medusa actors typically recruit initial access brokers (IABs) in cybercriminal forums and marketplaces to obtain,5,True,True
+T1040,Network Sniffing,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,5,True,True
+T1056,Input Capture,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,5,True,True
+T1041,Data Staged,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,5,True,True
+T1059,Command and Control (C2) Server,Medusa actors typically recruit initial access brokers (IABs) in cybercriminal forums and marketplaces to obtain,5,True,True
+T1040,Network Sniffing,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,5,True,True
+T1059.001,Command and Control (C2) Server,Medusa actors typically recruit initial access brokers (IABs) in cybercriminal forums and marketplaces to obtain,5,True,True
+T1041,Data Staged,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,5,True,True
+T1056,Input Capture,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,5,True,True
+T1059.001,Stealing Web Credentials,Phishing campaigns as a primary method for stealing victim credentials,6,True,True
+T1210,Exploitation of Vulnerabilities,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,True,True
+T1210.001,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1210.002,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1210.003,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1210.004,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1210.005,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1210.006,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1210.007,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1210.008,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1210.009,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1210.010,Exploit Public-Facing Application,Exploitation of unpatched software vulnerabilities through Common Vulnerabilities and Exposures (CVEs),6,False,True
+T1059.001,Command and Control Server Infrastructure,Medusa actors make use of Interactsh dynamic URLs to verify successful exploitation.,7,True,True
+T1047,Web Shell,This Interactsh server records these requests for the actors to review.,7,True,True
+T1016,Process Injection,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1046,Execution through API,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1046,Execution through API,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1046,Execution through API,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1046,Execution through API,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1046,Execution through API,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1046,Execution through API,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1046,Execution through API,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1046,Execution through API,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1046,Execution through API,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",7,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,Medusa actors primarily use PowerShell and the Windows Command Prompt (cmd.exe) for network and filesystem enumeration and to utilize Ingress Tool Transfer capabilities.,8,True,False
+T1047,Windows Management Instrumentation,Medusa actors use Windows Management Instrumentation (WMI) for querying system information.,8,True,True
+T1071.001,Application Layer Protocol: Web Protocols,None,8,True,False
+T1055,Process Injection,None,8,True,False
+T1053,Scheduled Task/Job,None,8,True,False
+T1056,API Monitoring,None,8,True,False
+T1057,Boot or System Services,None,8,True,False
+T1058,Signed Binary Placement,None,8,False,False
+T1059,Command and Control: Standard Command and Control Protocol,None,8,True,False
+T1059.002,Command and Control: Standard Command and Control Protocol,None,8,True,False
+T1059.003,Command and Control: Standard Command and Control Protocol,None,8,True,False
+T1059.004,Command and Control: Standard Command and Control Protocol,None,8,True,False
+T1059.001,Command and Control: Standard Command and Control Protocol,"The obfuscated base64 PowerShell payload is identical to powerfun.ps1, a publicly available stager script that can create either a reverse or bind shell over Transport Layer Security (TLS) to load additional modules.",9,True,True
+T1059.002,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.003,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.004,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.005,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.006,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.007,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.008,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.009,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.010,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.011,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.012,Command and Control: Data Encrypted/Hidden,The base64 payload is split using empty strings and concatenation and uses a format operator (-f) followed by three arguments to specify character replacements in the base64 payload.,9,True,True
+T1059.001,Command and Control: Software Component,FBI has observed Medusa actors using the following tools to support command and control (C2) and stealth:  Ligolo-ng o A reverse tunneling tool often used to create secure connections between a compromised host and threat actor’s machine.,10,True,True
+T1059.002,Command and Control: Software Component,FBI has also observed Medusa actors using:  Nezha o An operations and maintenance server monitoring tool used to allow backdoor visibility to compromised hosts from the threat actor’s machine.,10,True,True
+T1059.003,Command and Control: Software Component,"FBI has also observed Medusa actors using:  MeshAgent o MeshAgent, the MeshCentral endpoint agent, connects remote devices to allow threat actors to remotely manage the machine.",10,True,False
+T1059.004,Command and Control: Software Component,FBI has also observed Medusa actors using:  Apache/PHP Web Shell o file_save.php executes the contents of,10,True,False
+T1059.005,Command and Control: Software Component,"FBI has also observed Medusa actors using:  Cloudflared o Formerly known as ArgoTunnel. o Used to securely expose applications, services, or servers to the internet via Cloudflare Tunnel without exposing them directly.",10,True,False
+T1059.006,Command and Control: Software Component,FBI has also observed Medusa actors using:  Rclone o A tool used to place tooling in pre-existing Windows Defender excluded folders for stealth.,10,True,False
+T1059.001,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.002,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.003,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.004,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.005,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.006,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.007,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.008,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.009,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.010,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.011,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.012,Command and Control Server Infrastructure,Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure,11,True,True
+T1059.001,Execution of Remote Batch Job,Execute an already existing local file on a remote machine with system-level privileges.,12,True,False
+T1059.002,Execution of Remote Command,Execute remote shell commands using cmd /c.,12,True,True
+T1059.003,Execution of Remote Command,"netsh advfirewall firewall add rule name=""rdp"" dir=in protocol=tcp localport=3389 action=allow",12,True,True
+T1059.003,Execution of Remote Command,"netsh advfirewall firewall set rule group=""windows management instrumentation (wmi)"" new enable=yes",12,True,True
+T1059.003,Execution of Remote Command,"reg add ""HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server"" /v fDenyTSConnections /t REG_DWORD /d 0 /f",12,True,True
+T1059.003,Execution of Remote Command,One of the batch scripts executed by PsExec is openrdp.bat,12,True,True
+T1055,Process Injection,Medusa actors use comsvcs.dll for LSASS dumping,12,True,False
+T1053,Scheduled Task/Job,"Medusa actors use Mimikatz, the Windows Task Manager",12,True,True
+T1003,OS Credential Dumping,Medusa actors use Mimikatz’s tool mimilib.dll to steal credentials directly from the LSA authentication mechanism,12,True,False
+T1056,API Hijacking,"Medusa actors use Mimikatz, the Windows Task Manager, and comsvcs.dll for LSASS dumping",12,True,True
+T1069,Hidden Files and Directories,Medusa actors disable Windows Defender using the local Group Policy Editor,12,True,False
+T1069,Hidden Files and Directories,Medusa actors re-enable Defender when they are done with exfiltration,12,True,False
+T1059.001,Steal or Capture Credentials,"The actors use the vssadmin command to create a new shadow copy for the C: drive. The actors then copy ntds.dit, system, and security registry hives out of the shadow copy and delete the shadow copy to prevent discovery.",13,True,False
+T1059,Steal or Capture Credentials,"The actors can use the stolen files to create forged Kerberos tickets, effectively compromising the entire domain.",13,True,False
+T1053,Spoof Active Directory Domain,Medusa actors make changes to Active Directory Default Domain Policy settings to override Group Policy settings.,13,True,False
+T1016,System Network Configuration Discovery,"The actors used CrackMapExec (aka NetExec, aka NXC) to enumerate hosts on the network.",13,True,True
+T1012,Query Registry,reg add hklm\system\currentcontrolset\control\lsa\ /v “Security Packages” /d “Kerberos\0msv1_0\0schannel\0wdigest\0tspkg\0mimilib” /t REG_MULTI_SZ /f,13,True,True
+T1059.001,Command and Control: Exfiltration Structure,Medusa actors install and use Bandizip to create archives of exfiltration files and Rclone to facilitate exfiltration of data to the Medusa C2 servers.,14,True,False
+T1059.002,Command and Control: Exfiltration Structure,"Medusa actors exfiltrate small batches of files—for example, credential files or registry hives—using rdpclip.exe, RDP’s built-in file transfer mechanism.",14,True,True
+T1072,Lateral Movement: Remote Services,"The actors use Sysinternals PsExec, PDQ Inventory/Deploy, or BigFix [T 1072] to deploy the encryptor, gaze.exe, on files across the network—with the actors disabling Windows Defender and other antivirus services on specific targets.",14,True,True
+T1059.003,Command and Control: Exfiltration Structure,Medusa actors use a custom PDQ Deploy playbook to: 1. Run a PowerShell base64 encoded command to exclude the entire C: drive from Windows Defender.,14,True,True
+T1059.003,Command and Control: Exfiltration Structure,"Medusa actors use a custom PDQ Deploy playbook to: 2. Use robocopy to copy gaze.exe into C:\
+\Windows\System32\ via the RunFileCopy.cmd script.",14,True,False
+T1059.003,Command and Control: Exfiltration Structure,"Medusa actors use a custom PDQ Deploy playbook to: 3. Verify if gaze.exe exists, then run it via the command.cmd script.",14,True,False
+T1059.003,Command and Control: Exfiltration Structure,Medusa actors use a custom PDQ Deploy playbook to: 4. Use command.cmd script to return a print statement indicating if gaze.exe was found.,14,True,False
+T1059.003,Command and Control: Exfiltration Structure,"Medusa actors obfuscate rclone.exe and associated rclone.conf files by renaming the files (for example, to lsp.exe and ngconf.txt).",14,True,True
+T1059.001,Command and Control - Software Component,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.002,Command and Control - Server Software,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.003,Command and Control - Software Component,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.004,Command and Control - Server Software,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.005,Command and Control - Software Component,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.006,Command and Control - Server Software,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.007,Command and Control - Software Component,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.008,Command and Control - Server Software,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.009,Command and Control - Software Component,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.010,Command and Control - Server Software,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.011,Command and Control - Software Component,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.012,Command and Control - Server Software,They execute the encryptor using the command nohup python gaze.py &,15,True,True
+T1059.001,Command and Control - Custom C2 Protocol,Medusa actors use the threat of posting victims as negotiation leverage.,16,True,True
+T1059.002,Command and Control - Custom C2 Protocol,"Medusa actors offer a “lower rate” for quick payments, stating that discounts will expire after an arbitrary amount of time.",16,True,True
+T1059.003,Command and Control - Custom C2 Protocol,Medusa actors research victim financial details and base their demands on publicly posted revenue.,16,True,True
+T1059.004,Command and Control - Custom C2 Protocol,Medusa actors claim to remove the victim’s information from the site.,16,True,True
+T1059.005,Command and Control - Custom C2 Protocol,Medusa concurrently advertises sale of the data to interested parties before the countdown timer ends.,16,True,True
+T1059.006,Command and Control - Custom C2 Protocol,Medusa actors generally request payment in Bitcoin but may demand payment in other cryptocurrencies.,16,True,True
+T1059.007,Command and Control - Custom C2 Protocol,"FBI investigations identified that after paying the ransom, one victim was contacted by a separate Medusa actor who claimed the negotiator had stolen the ransom amount already paid and requested half of the payment be made again to",16,True,True
+T1059.001,Command and Control - Server Software,IP used to access PHP Web Shell (Mullvad VPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (ExpressVPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (Mullvad VPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session,17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (Mullvad VPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (Mullvad VPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (Mullvad VPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (Mullvad VPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (Mullvad VPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (Mullvad VPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (Mullvad VPN),17,True,True
+T1059.002,Command and Control - Server Software,IP used to access BeyondTrust session (Mullvad VPN),17,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (Mullvad VPN) 155.2.215[.]69,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session 185.238.231[.]98,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (ExpressVPN) 37.221.66[.]239,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (ExpressVPN) 185.238.231[.]77,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (ExpressVPN) 185.238.231[.]85,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (ExpressVPN) 85.155.186[.]121,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP associated with SimpleHelp session http//45.61.150[.]9 4:8000/storm[.]exe URL,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP associated with SimpleHelp session,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP associated with backdoor,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address Bash TCP reverse shell destination 185.135.86[.]185,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP associated with SimpleHelp session 83.138.53[.]139,18,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP associated with Nezha backdoor 185.238.231[.]4,18,True,True
+T1059.001,Command and Control: Simple Network Data Exfiltration,file Main_new.exe 2df705c9be0465f1c73a9f5d35147723deb16b5e SimpleHelp executable,19,True,True

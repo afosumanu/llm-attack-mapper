@@ -1,0 +1,88 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1090.003,Proxy with Egress Proxy,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1090.002,Proxy with SOCKS,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1090.001,Proxy with HTTP Proxy,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1046,Network Service Scanning,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1059.001,Spearphishing via Malicious Link,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1059.002,Spearphishing via Malicious Document,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1041,Exfiltration Over Command and Control Channel,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1053,Spoofed Dropped Documents,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1056,Query Registry,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1057,Scheduled Task/Job,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1059.003,Spearphishing via Compromised Internal Resource,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1059.004,Spearphishing via Watering Hole Compromise,"Beginning early 2021, Ghost actors began attacking victims whose internet facing services ran outdated",1,True,True
+T1059.001,Command and Control - Custom,Ghost actors use publicly available code to exploit Common Vulnerabilities and Exposures (CVEs) and gain access to internet facing servers.,2,True,True
+T1059,Command and Control,Ghost actors use publicly available code to exploit Common Vulnerabilities and Exposures (CVEs) and gain access to internet facing servers.,2,True,True
+T1210,Exploit Public-Facing Application,Ghost actors use publicly available code to exploit Common Vulnerabilities and Exposures (CVEs) and gain access to internet facing servers.,2,True,True
+T1204,User Execution: Malware Transfer via Web Application,"Ghost actors rotate their ransomware executable payloads, switch file extensions for encrypted files, modify ransom note text, and use numerous ransom email addresses, which has led to variable attribution of this group over time.",2,True,True
+T1056,Input Capture,"Ghost actors rotate their ransomware executable payloads, switch file extensions for encrypted files, modify ransom note text, and use numerous ransom email addresses, which has led to variable attribution of this group over time.",2,True,True
+T1056.001,Input Capture: Ransom Note,"Ghost actors rotate their ransomware executable payloads, switch file extensions for encrypted files, modify ransom note text, and use numerous ransom email addresses, which has led to variable attribution of this group over time.",2,True,True
+T1056.002,Input Capture: Ransom Email,"Ghost actors rotate their ransomware executable payloads, switch file extensions for encrypted files, modify ransom note text, and use numerous ransom email addresses, which has led to variable attribution of this group over time.",2,True,True
+T1056.003,Input Capture: Ransom File Extension,"Ghost actors rotate their ransomware executable payloads, switch file extensions for encrypted files, modify ransom note text, and use numerous ransom email addresses, which has led to variable attribution of this group over time.",2,True,True
+T1056.004,Input Capture: Ransom Payload,"Ghost actors rotate their ransomware executable payloads, switch file extensions for encrypted files, modify ransom note text, and use numerous ransom email addresses, which has led to variable attribution of this group over time.",2,True,True
+T1210.001,Exploit Public-Facing Application: Web Shells,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,2,False,True
+T1210.002,Exploit Public-Facing Application: Drive-by Compromise,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,2,False,True
+T1210.003,Exploit Public-Facing Application: SQL Injection,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,2,False,True
+T1059.001,Command and Control: Software Component,uploading a web shell to a compromised server,3,True,True
+T1059,Command and Control,leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware,3,True,True
+T1056,Input Capture,leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware,3,True,True
+T1210,Exploit Public-Facing Application,exploiting public facing applications that are associated with multiple CVEs,3,True,True
+T1210.001,Exploit Public-Facing Application: Use of Known Vulnerable/0,"exploiting vulnerabilities in Fortinet FortiOS appliances (CVE-2018-13379), servers running Adobe ColdFusion (CVE- 2010-2861 and CVE-2009-3960), Microsoft SharePoint (CVE-2019-0604), and Microsoft Exchange (CVE- 2021-34473, CVE-2021-34523, and CVE-2021-31207— commonly referred to as the ProxyShell",3,False,False
+T1204,User Execution: Malware,leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware,3,True,True
+T1052,Input Capture: Keylogging,leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware,3,True,True
+T1059.001,Scheduled Task/Job: Windows,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.002,Scheduled Task/Job: Unix,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.003,Scheduled Task/Job: Other,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.004,Scheduled Task/Job: macOS,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.005,Scheduled Task/Job: Linux,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.006,Scheduled Task/Job: Other,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.007,Scheduled Task/Job: Other,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.008,Scheduled Task/Job: Other,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.009,Scheduled Task/Job: Other,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.010,Scheduled Task/Job: Other,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.011,Scheduled Task/Job: Other,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.012,Scheduled Task/Job: Other,"In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",4,True,True
+T1059.001,Command and Control Server Infrastructure,"Command and Control Ghost actors rely heavily on Cobalt Strike Beacon malware and Cobalt Strike Team Servers for command and control (C2) operations, which function using hypertext transfer protocol (HTTP) and hypertext transfer protocol secure (HTTPS) .",6,True,True
+T1059,Command and Control,"Command and Control Ghost actors rely heavily on Cobalt Strike Beacon malware and Cobalt Strike Team Servers for command and control (C2) operations, which function using hypertext transfer protocol (HTTP) and hypertext transfer protocol secure (HTTPS) .",6,True,True
+T1041,Command and Control Server,"Command and Control Ghost actors rely heavily on Cobalt Strike Beacon malware and Cobalt Strike Team Servers for command and control (C2) operations, which function using hypertext transfer protocol (HTTP) and hypertext transfer protocol secure (HTTPS) .",6,True,True
+T1056,Exfiltration Over Command and Control Channel,The FBI has observed limited downloading of data to Cobalt Strike Team Servers .,6,True,True
+T1568,Dynamic Resolution Protocol,"Ghost rarely registers domains associated with their C2 servers. Instead, connections made to a uniform resource identifier (URI) of a C2 server, for the purpose of downloading and executing Beacon malware, directly reference the C2",6,True,True
+T1059.002,Command and Control Server Infrastructure,"Ghost rarely registers domains associated with their C2 servers. Instead, connections made to a uniform resource identifier (URI) of a C2 server, for the purpose of downloading and executing Beacon malware, directly reference the C2",6,True,True
+T1056.001,Exfiltration Over Command and Control Channel,Victims and other trusted third parties have reported limited uses of Mega.nz and installed web shells for similar limited data exfiltration.,6,True,True
+T1059.003,Command and Control Server Infrastructure,"Ghost rarely registers domains associated with their C2 servers. Instead, connections made to a uniform resource identifier (URI) of a C2 server, for the purpose of downloading and executing Beacon malware, directly reference the C2",6,True,True
+T1059.004,Command and Control Server Infrastructure,"Ghost rarely registers domains associated with their C2 servers. Instead, connections made to a uniform resource identifier (URI) of a C2 server, for the purpose of downloading and executing Beacon malware, directly reference the C2",6,True,True
+T1059.005,Command and Control Server Infrastructure,"Ghost rarely registers domains associated with their C2 servers. Instead, connections made to a uniform resource identifier (URI) of a C2 server, for the purpose of downloading and executing Beacon malware, directly reference the C2",6,True,True
+T1059.006,Command and Control Server Infrastructure,"Ghost rarely registers domains associated with their C2 servers. Instead, connections made to a uniform resource identifier (URI) of a C2 server, for the purpose of downloading and executing Beacon malware, directly reference the C2",6,True,True
+T1059.007,Command and Control Server Infrastructure,"Ghost rarely registers domains associated with their C2 servers. Instead, connections made to a uniform resource identifier (URI) of a C2 server, for the purpose of downloading and executing Beacon malware, directly reference the C2",6,True,True
+T1059.001,Command and Control Server Infrastructure,"For example, http://xxx.xxx.xxx.xxx:80/Google.com where xxx.xxx.xxx.xxx represents the C2 server’s IP address.",7,True,True
+T1059.002,Command and Control Server Infrastructure,"For email communication with victims, Ghost actors use legitimate email services that include traffic encryption features.",7,True,True
+T1059.003,Command and Control Server Infrastructure,"Some examples of emails services that Ghost actors have been observed using are Tutanota, Skiff, ProtonMail, Onionmail, and Mailfence.",7,True,True
+T1059.004,Command and Control Server Infrastructure,Note: Table 2 contains a list of Ghost ransom email addresses.,7,True,True
+T1059.005,Command and Control Server Infrastructure,Note: Table 2 contains a list of Ghost ransom email addresses.,7,True,True
+T1059.006,Command and Control Server Infrastructure,Note: Table 2 contains a list of Ghost ransom email addresses.,7,True,True
+T1059.007,Command and Control Server Infrastructure,Note: Table 2 contains a list of Ghost ransom email addresses.,7,True,True
+T1059.008,Command and Control Server Infrastructure,Note: Table 2 contains a list of Ghost ransom email addresses.,7,True,True
+T1059.009,Command and Control Server Infrastructure,Note: Table 2 contains a list of Ghost ransom email addresses.,7,True,True
+T1059.010,Command and Control Server Infrastructure,Note: Table 2 contains a list of Ghost ransom email addresses.,7,True,True
+T1059.011,Command and Control Server Infrastructure,Note: Table 2 contains a list of Ghost ransom email addresses.,7,True,True
+T1059.012,Command and Control Server Infrastructure,Note: Table 2 contains a list of Ghost ransom email addresses.,7,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,"IOX Open-source proxy, used to establish a reverse proxy to a Ghost C2 server from an internal victim device.",8,True,True
+T1059,Command and Control,Ghost actors use an unauthorized version of Cobalt Strike.,8,True,True
+T1047,Web Shell,SharpShares.exe is used to enumerate accessible network shares in a domain.,8,True,True
+T1210,Exploitation of Vulnerabilities,SharpZeroLogon.exe attempts to exploit CVE-2020-1472 and is run against a target Domain Controller.,8,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,HFS (HTTP File Server) A portable web server program that Ghost actors use to host files for remote access and exfiltration.,9,True,True
+T1059,Command and Control,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",9,True,True
+T1210,Exploit Public-Facing Application,SharpGPPPass.exe SharpGPPPass.exe attempts to exploit CVE-2014-1812 and targets XML files created through Group Policy Preferences that may contain passwords.,9,True,True
+T1055,Process Injection,BadPotato.exe BadPotato.exe is an exploitation tool used for privilege escalation.,9,True,True
+T1055,Process Injection,God.exe God.exe is a compiled version of GodPotato and is used for privilege escalation.,9,True,True
+T1210,Exploit Public-Facing Application,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",9,True,True
+T1021,Remote Services,"SpnDump.exe SpnDump.exe is used to list service principal name identifiers, which Ghost actors use for service and hostname enumeration.",9,True,True
+T1016,Network Service Discovery,"SpnDump.exe SpnDump.exe is used to list service principal name identifiers, which Ghost actors use for service and hostname enumeration.",9,True,True
+T1016,Network Service Discovery,"NBT.exe A compiled version of SharpNBTScan, a NetBIOS scanner. Ghost actors use this tool for hostname and IP address enumeration.",9,True,True
+T1056,Input Capture,Web Shell A backdoor installed on a web server that allows for the execution of commands and facilitates persistent access.,9,True,True
+T1059.001,Command and Control - Custom C2 Protocol,"Starting approximately in August 2024, Ghost actors began using TOX IDs in ransom notes as an alternative method for communicating with victims.",10,True,True
+T1059,Command and Control,"29e44e8994197bdb0c2be6fc5dfc15c2 c9e35b5c1dc8856da25965b385a26ec4 d1c5e7b8e937625891707f8b4b594314 Locker.exe ef6a213f59f3fbee2894bd6734bbaed2 iex.txt, pro.txt (IOX) ac58a214ce7deb3a578c10b97f93d9c3 x86.log (IOX) c3b8f6d102393b4542e9f951c9435255 0a5c4ad3ec240fbfd00bdc1d36bd54eb sp.txt (IOX) ff52fdf8",10,True,True
+T1046,Data Encrypted for Impact,Table 3: Ransom Email Addresses,10,True,True
+T1036,Masquerading,Email Addresses asauribe@tutanota.com ghostbackup@skiff.com rainbowforever@tutanota.com cringghost@skiff.com ghosts1337@skiff.com retryit1998@mailfence.com crptbackup@skiff.com ghosts1337@tuta.io retryit1998@tutamail.com d3crypt@onionmail.org ghostsbackup@skiff.com rsacrpthelp@skiff.com d3svc@tuta.,10,True,True
+T1036.001,Masquerading - Use of Non-Standard Port,Email Addresses eternalnightmare@tutanota.com just4money@tutanota.com sdghost@onionmail.org evilcorp@skiff.com kellyreiff@tutanota.com shadowghost@skiff.com fileunlock@onionmail.org kev1npt@tuta.io shadowghosts@tutanota.com fortihooks@protonmail.com lockhelp1998@skiff.com summerkiller@mailfence.com,10,True,True
+T1036.002,Masquerading - Use of Non-Standard Port,Email Addresses genesis1337@tutanota.com r.heisler@skiff.com summerkiller@tutanota.com ghost1998@tutamail.com rainbowforever@skiff.com webroothooks@tutanota.com,10,True,False

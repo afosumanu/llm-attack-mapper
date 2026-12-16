@@ -1,0 +1,71 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom,The ransom note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).,2,True,False
+T1048,Child Process,The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions.,2,True,True
+T1056,Input Capture,The ransom note typically gives victims between three and 90 days to pay the ransom (depending on the affiliate) before the ransomware group publishes their data on the RansomHub Tor data leak site.,2,True,True
+T1041,Command and Control - Classic,The ransom note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).,2,True,False
+T1022,Data Exfiltration,The affiliates leverage a double-extortion model by encrypting systems and exfiltrating data to extort victims.,2,False,True
+T1056,Input Validation,using methods such as phishing emails,3,True,True
+T1566,Forced Authentication,compromise internet facing systems,3,True,True
+T1059.001,Exploit Public-Facing Application,Exploits based on the following CVEs have been observed:  CVE-2023-3519 (CWE-94) o Citrix ADC (NetScaler) Remote Code Execution.,4,True,True
+T1059.002,Exploit Public-Facing Application,"Exploits based on the following CVEs have been observed:  CVE-2023-27997 (CWE-787 | CWE-122) o A heap-based buffer overflow vulnerability in FortiOS version 7.2.4 and below, version 7.0.11 and below, version 6.4.12 and below, version 6.0.16 and below and FortiProxy version 7.2.3 and below, version ",4,True,False
+T1210,Exploit Public-Facing Application,"Exploits based on the following CVEs have been observed:  CVE-2023-46604 (CWE-502) o The Java OpenWire protocol marshaller, such as in Apache ActiveMQ, is vulnerable to Remote Code Execution.",4,True,False
+T1056,Input Capture,Password spraying targets accounts compromised through data breaches.,4,True,True
+T1210,Exploit Public-Facing Application,"Exploits based on the following CVEs have been observed:  CVE-2023-46604 (CWE-502) o The Java OpenWire protocol marshaller, such as in Apache ActiveMQ, is vulnerable to Remote Code Execution.",4,True,False
+T1059.001,Command and Control: Standard Command and Control Protocol,shell commands by manipulating serialized class types in the OpenWire protocol,5,True,True
+T1210,Exploit Public-Facing Application,A vulnerability in publicly accessible Confluence Data Center and Server instances that allows the creation of unauthorized Confluence administrator accounts and access to Confluence instances,5,True,True
+T1210,Exploit Public-Facing Application,"Undisclosed requests may bypass configuration utility authentication, allowing an attacker with network access to the BIG-IP system through the management port and/or self IP addresses to execute arbitrary system commands",5,True,True
+T1210,Exploit Public-Facing Application,An improper neutralization of special elements used in an SQL command (SQL injection') in Fortinet FortiClientEMS version 7.2.0 through 7.2.2 and FortiClientEMS 7.0.1 through 7.0.10 allows attackers to,5,True,True
+T1059.001,Command and Control: Software Component,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059,Command and Control,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.002,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.003,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.004,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.005,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.006,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.007,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.008,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.009,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.010,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.011,Command and Control: C2 Server,"Cobalt Strike [S0154], Metasploit, or other widely used command-and- control (C2) methods.",7,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,The next two bytes were always seen to be 0x0001.,9,True,True
+T1059.002,Command and Control - Custom Command and Control Protocol,The next 32 bytes are the public encryption key for the file.,9,True,True
+T1059.003,Command and Control - Custom Command and Control Protocol,The last four bytes are always seen to be the sequence 0x00ABCDEF.,9,True,True
+T1059.004,Command and Control - Custom Command and Control Protocol,The ransomware executable does not typically encrypt executable files.,9,True,True
+T1059.005,Command and Control - Custom Command and Control Protocol,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,9,True,True
+T1059.006,Command and Control - Custom Command and Control Protocol,"To further inhibit system recovery, the ransomware executable typically leverages the vssadmin.exe program to delete volume shadow copies.",9,True,False
+T1059.001,Command and Control: BITSAdmin,BITSAdmin A command-line utility that manages downloads/uploads between a client and server by using the Background Intelligent Transfer Service (BITS) to perform asynchronous file transfers.,10,True,True
+T1210,Exploitation of Privilege: Mimikatz,Mimikatz [S0002] A tool that allows users to view and save authentication credentials such as Kerberos tickets. RansomHub affiliates have used it to aid privilege escalation.,10,True,True
+T1055,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1055.003,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1055.003,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1055.003,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1055.003,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1055.003,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1055.003,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1055.003,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1055.003,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1055.003,Command and Control: PowerShell,"PowerShell Cross-platform task automation solution made up of a command line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",10,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555,12,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555/,12,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555/amba16.ico,12,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555/bcrypt.dll,12,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555/CRYPTSP.dll,12,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555/en,12,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555/en-US,12,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555/NEWOFFICIALPROGRAMCAUSEOFNEWUPDATE.exe,12,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555/NEWOFFICIALPROGRAMCAUSEOFNEWUPDATE.exe.Config,12,True,True
+T1059.001,Command and Control Server,http[:]//188.34.188[.]7/555/NEWOFFICIALPROGRAMCAUSEOFNEWUPDATE.INI,12,True,True
+T1059.001,Command and Control Server,http[:]//89.23.96[.]203/,12,True,True
+T1059.001,Command and Control Server,http[:]//89.23.96[.]203/333,12,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/xwenxub285p83ecrzvft.exe,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/cv4TCGxUjvS.exe,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/urlmon.dll,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/USERENV.dll,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/webio.dll,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/winhttp.dll,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/WININET.dll,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/WINMM.dll,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/WINMMBASE.dll,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/winnlsres.dll,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/xwenxub285p83ecrzvft.exe,13,True,True
+T1059.001,Command and Control (C2) Server,http[:]//89.23.96[.]203/333/xwenxub285p83ecrzvft.exe.Config,13,True,True

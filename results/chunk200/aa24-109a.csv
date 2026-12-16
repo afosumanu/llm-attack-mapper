@@ -1,0 +1,199 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom Command and Control Protocol,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059,Command and Control,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.002,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.003,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.004,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.005,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.006,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.007,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.008,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.009,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.010,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.011,Command and Control - Data Encrypted,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",2,True,True
+T1059.001,Command and Control - Software Component,"Akira threat actors likely abused Common Vulnerabilities and Exposures (CVE)-2024-40766 (Common Weakness Enumeration [CWE]-284: Improper Access Control), a SonicWall vulnerability, for initial access.",3,True,True
+T1486,Data Encrypted for Impact,The Akira ransomware has claimed approximately $244.17 million (USD) in ransomware proceeds.,3,True,False
+T1486,Data Encrypted for Impact,"End Update Early versions of the Akira ransomware variant used C++ to write the code and encrypted files with a .akira extension; however, beginning in August 2023, some Akira attacks began deploying a Megazord encryptor—a Rust-based tool that encrypts files with a .powerranges extension.",3,True,True
+T1059.001,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.002,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.003,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.004,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.005,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.006,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.007,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.008,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.009,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.010,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.011,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.012,Stealing Web Credentials,The adversary used a web shell to steal web credentials.,4,True,False
+T1059.001,Stealing Web Session Cookies,abusing valid credentials,5,True,True
+T1021,Remote Services,"techniques that leverage external-facing services, like Remote Desktop Protocol (RDP)",5,True,True
+T1190,Exploit Public-Facing Application,exploiting vulnerabilities like CVE-2024-40766,5,True,True
+T1566.002,Credential Dumping,stealing login credentials,5,True,True
+T1190,Exploit Public-Facing Application,exploiting vulnerabilities like CVE-2020-3259,5,True,False
+T1190,Exploit Public-Facing Application,exploiting vulnerabilities like CVE-2023-20269,5,True,False
+T1190,Exploit Public-Facing Application,exploiting vulnerabilities like CVE-2020-3580,5,True,False
+T1190,Exploit Public-Facing Application,exploiting vulnerabilities like CVE-2023-28252,5,True,False
+T1190,Exploit Public-Facing Application,exploiting vulnerabilities like CVE-2024-37085,5,True,False
+T1190,Exploit Public-Facing Application,exploiting vulnerabilities like CVE-2023-27532,5,True,False
+T1190,Exploit Public-Facing Application,exploiting vulnerabilities like CVE-2024-40711,5,True,False
+T1190,Exploit Public-Facing Application,exploiting vulnerabilities like CVE-2024-40766,5,True,True
+T1059.001,Brute Force,"VPN credentials, potentially by using initial access brokers or brute-forcing VPN endpoints",6,True,True
+T1059,Command and Control,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials",6,True,True
+T1059.002,Password Spraying,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials",6,True,True
+T1210,Exploit Public-Facing Application,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",6,True,False
+T1210.001,Exploit Public-Facing Application: Web Shell,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",6,False,False
+T1210.002,Exploit Public-Facing Application: File Transfer Protocol,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",6,False,False
+T1210.003,Exploit Public-Facing Application: Remote Services,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",6,False,False
+T1210.004,Exploit Public-Facing Application: Remote File Access,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",6,False,False
+T1210.005,Exploit Public-Facing Application: Remote Desktop,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",6,False,False
+T1210.006,Exploit Public-Facing Application: SSH,"In other incidents, indicators suggest that Akira threat actors gained initial access through the Secure Shell (SSH) protocol by exploiting a router’s IP address",6,False,True
+T1210.007,Exploit Public-Facing Application: Telnet,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",6,False,False
+T1210.008,Exploit Public-Facing Application: FTP,"Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and Replication component of unpatched Veeam backup servers (CVE-2023-27532 and CVE-2024-40711)",6,False,False
+T1059.001,Domain Account Creation,"achieved, Akira threat actors attempt to establish persistence by creating new domain accounts to abuse the functions of domain controllers.",7,True,True
+T1052,Input Validation,"Akira threat actors leverage post-exploitation techniques, such as Kerberoasting, to extract credentials stored in the process memory of the Local Security Authority Subsystem Service (LSASS)",7,True,False
+T1052.001,Kerberoasting,"Akira threat actors leverage post-exploitation techniques, such as Kerberoasting, to extract credentials stored in the process memory of the Local Security Authority Subsystem Service (LSASS)",7,True,False
+T1053,Credential Dumping,"Akira threat actors use credential scraping tools, like Mimikatz and LaZagne, to aid in privilege escalation.",7,True,False
+T1053.001,Mimikatz,"Akira threat actors use credential scraping tools, like Mimikatz and LaZagne, to aid in privilege escalation.",7,False,False
+T1053.002,LaZagne,"Akira threat actors use credential scraping tools, like Mimikatz and LaZagne, to aid in privilege escalation.",7,True,False
+T1046,Network Service Scanning,"For network discovery and reconnaissance, actors use tools like SoftPerfect, Advanced IP Scanner, and NetScan.",7,True,False
+T1046.001,SoftPerfect,"For network discovery and reconnaissance, actors use tools like SoftPerfect, Advanced IP Scanner, and NetScan.",7,False,False
+T1046.002,Advanced IP Scanner,"For network discovery and reconnaissance, actors use tools like SoftPerfect, Advanced IP Scanner, and NetScan.",7,False,False
+T1046.003,NetScan,"For network discovery and reconnaissance, actors use tools like SoftPerfect, Advanced IP Scanner, and NetScan.",7,False,False
+T1016,Network Device Discovery,net Windows commands are used to identify domain controllers and gather information on domain trust relationships.,7,True,False
+T1016.001,nltest /dclist:,net Windows commands are used to identify domain controllers and gather information on domain trust relationships.,7,True,False
+T1059.001,Command and Control: Software Component,The threat actors leverage Impacket (an open source tool designed for network protocol manipulation) to execute the remote command wmiexec.py.,8,True,False
+T1053,Command and Control: Uncommon C2 Channel,The threat actors leverage services like Veeam.Backup.MountService.exe for privilege escalation (CVE- 2024-40711),8,True,False
+T1055,Command and Control: Web Service,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1055.003,Command and Control: Web Service: Web Shells,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1055.003,Command and Control: Web Service: Web Shells,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1055.003,Command and Control: Web Service: Web Shells,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1055.003,Command and Control: Web Service: Web Shells,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1055.003,Command and Control: Web Service: Web Shells,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1055.003,Command and Control: Web Service: Web Shells,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1055.003,Command and Control: Web Service: Web Shells,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1055.003,Command and Control: Web Service: Web Shells,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1055.003,Command and Control: Web Service: Web Shells,The threat actors abuse remote access tools such as AnyDesk and LogMeIn to maintain persistence and blend in with administrator activity.,8,True,False
+T1021.002,Remote Services: SMB/Windows Admin Shares,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,True,False
+T1210,Exploit Public-Facing Application,"The authoring organizations observed Akira threat actors establishing command and control (C2) communications by using tunneling utilities, such as Ngrok, to initiate encrypted sessions that TLP:CLEAR",9,True,False
+T1210.001,Exploit Public-Facing Application: Web Protocols,"The authoring organizations observed Akira threat actors establishing command and control (C2) communications by using tunneling utilities, such as Ngrok, to initiate encrypted sessions that TLP:CLEAR",9,False,False
+T1210.002,Exploit Public-Facing Application: RDP,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,False,False
+T1210.003,Exploit Public-Facing Application: SSH,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,False,False
+T1210.004,Exploit Public-Facing Application: Other,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,False,False
+T1210.005,Exploit Public-Facing Application: MobaXterm,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,False,False
+T1210.006,Exploit Public-Facing Application: Other,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,False,False
+T1210.007,Exploit Public-Facing Application: Other,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,False,False
+T1210.008,Exploit Public-Facing Application: Other,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,False,False
+T1210.009,Exploit Public-Facing Application: Other,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,False,False
+T1210.010,Exploit Public-Facing Application: Other,"They also employ RDP, SSH, and MobaXterm to expand their presence within the compromised network.",9,False,False
+T1059.001,Exfiltration Over Command and Control Channel,"To establish C2 channels, threat actors leverage readily available tools like AnyDesk, MobaXterm, RustDesk, and Cloudflare Tunnel.",10,True,True
+T1059.002,Exfiltration Over Command and Control Channel,"In some instances, Akira threat actors use Ngrok to create secure tunnels for data exfiltration.",10,True,False
+T1059.003,Exfiltration Over Command and Control Channel,"These tools enable exfiltration through various protocols such as File Transfer Protocol (FTP), Secure File Transfer Protocol (SFTP), and cloud storage services like Mega, to connect to exfiltration servers.",10,True,False
+T1059.004,Exfiltration Over Command and Control Channel,to exfiltrate data.,10,True,False
+T1046,Data Encrypted for Impact,"After exfiltrating data, Akira threat actors use a double-extortion model, which involves threat actors both encrypting systems and threatening to leak sensitive information.",10,True,False
+T1046,Data Encrypted for Impact,"Akira threat actors use a double-extortion model, which involves threat actors both encrypting systems and threatening to leak sensitive information.",10,True,False
+T1056,Input Capture,"The Akira ransom note provides each company with a unique code and instructions to contact the threat actors via a .onion URL, which is accessible through the Tor network.",10,True,False
+T1059.001,Command and Control - Custom Command and Control Protocol,Victims make ransom payments by using Bitcoin to cryptocurrency-wallet addresses provided by the Akira threat actors.,11,True,True
+T1046,Data Encrypted for Impact,Akira threat actors use a sophisticated hybrid encryption scheme to lock data.,11,True,True
+T1046,Data Encrypted for Impact,Encrypted files are appended with a .akira or .powerranges extension.,11,True,True
+T1046,Data Encrypted for Impact,"With the new Akira_v2 variant, encrypted files are appended either with an .akira or .powerranges extension, or with .akiranew or .aki.",11,True,True
+T1046,Data Encrypted for Impact,"This multilayered approach customizes encryption methods based on file type and size, and enables full or partial encryption.",11,True,True
+T1046,Data Encrypted for Impact,This involves combining a ChaCha20 stream cipher with an RSA public-key cryptosystem for a fast and secure key exchange.,11,True,False
+T1046,Data Encrypted for Impact,"This multilayered approach customizes encryption methods based on file type and size, and enables full or partial encryption.",11,True,True
+T1046,Data Encrypted for Impact,This involves combining a ChaCha20 stream cipher with an RSA public-key cryptosystem for a fast and secure key exchange.,11,True,False
+T1046,Data Encrypted for Impact,"This multilayered approach customizes encryption methods based on file type and size, and enables full or partial encryption.",11,True,True
+T1046,Data Encrypted for Impact,This involves combining a ChaCha20 stream cipher with an RSA public-key cryptosystem for a fast and secure key exchange.,11,True,False
+T1046,Data Encrypted for Impact,"This multilayered approach customizes encryption methods based on file type and size, and enables full or partial encryption.",11,True,True
+T1046,Data Encrypted for Impact,This involves combining a ChaCha20 stream cipher with an RSA public-key cryptosystem for a fast and secure key exchange.,11,True,False
+T1059.001,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.002,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.003,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.004,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.005,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.006,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.007,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.008,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.009,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.010,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.011,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.012,Command and Control: PowerShell,"system recovery and impede forensic analysis, Akira’s encryptor (w.exe) uses PowerShell commands to delete Volume Shadow Copy Service (VSS) copies on Windows systems",12,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"The program shows all network devices, gives access to shared folders, and provides remote control of computers (via RDP and Radmin)",13,True,True
+T1021,Remote Services,"AnyDesk Legitimate desktop support software used to obtain remote access to victim systems and for lateral movement, and support remote file transfer.",13,True,True
+T1055,Process Injection,The software can be maliciously used by threat actors to obtain remote access and maintain persistence,13,True,True
+T1059.001,Command and Control Server Infrastructure,Ngrok A reverse proxy tool used to create a secure tunnel to servers behind firewalls or local machines without a public IP address.,14,True,True
+T1059,Command and Control,Akira threat actors use it maliciously to exfiltrate data to compromised cloud services.,14,True,False
+T1056,Input Capture,"PowerShell A cross-platform task automation solution used for various malicious activities, including deleting shadow copies, and, potentially, for credential harvesting.",14,True,True
+T1040,Network Sniffing,"SoftPerfect A network scanner (netscan.exe) used to ping computers, scan ports, discover shared folders, and retrieve information about network devices via Windows Management Instrumentation (WMI), Simple Network Management Protocol (SNMP), HTTP, SSH, and PowerShell.",14,True,True
+T1041,Command and Control Server,Ngrok A reverse proxy tool used to create a secure tunnel to servers behind firewalls or local machines without a public IP address.,14,True,True
+T1053,Scheduled Task/Job,"PowerShell A cross-platform task automation solution used for various malicious activities, including deleting shadow copies, and, potentially, for credential harvesting.",14,True,True
+T1055,Process Injection,PCHunter64 A tool used to acquire detailed process and system information.,14,True,False
+T1057,Boot or System Services,"PowerShell A cross-platform task automation solution used for various malicious activities, including deleting shadow copies, and, potentially, for credential harvesting.",14,True,True
+T1058,Stealing Security Software Credentials,"Mimikatz A credential dumper that enables users to view and save authentication credentials, such as Kerberos tickets.",14,False,False
+T1059,Command and Control,Akira threat actors use it maliciously to exfiltrate data to compromised cloud services.,14,True,False
+T1059.002,Command and Control Server Software Component,Ngrok A reverse proxy tool used to create a secure tunnel to servers behind firewalls or local machines without a public IP address.,14,True,True
+T1059.003,Command and Control Server Mobile Component,Ngrok A reverse proxy tool used to create a secure tunnel to servers behind firewalls or local machines without a public IP address.,14,True,True
+T1059.001,Command and Control: Exfiltration Structure,Akira threat actors use it to transfer data from a compromised network to actor-controlled accounts,15,True,True
+T1059,Command and Control: Exfiltration,Akira threat actors use it maliciously for data exfiltration,15,True,True
+T1059.002,Command and Control: Exfiltration Over Command and Control,Akira threat actors maliciously use this tool to create secure tunnels to servers they use for data exfiltration,15,True,True
+T1210,Exploitation of Remote Services,LogMeIn A legitimate remote access tool that Akira threat actors maliciously use to move laterally and establish persistence,15,True,True
+T1046,Network Service Scanning,"NetScan A software suite used for IP address querying, Domain Name System (DNS) investigation, and port scanning. Akira threat actors use the tool maliciously for reconnaissance",15,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"Cobalt Strike A commercial penetration testing framework abused by Akira threat actors for lateral movement, C2, and privilege escalation.",16,True,False
+T1059,Command and Control,"Cobalt Strike A commercial penetration testing framework abused by Akira threat actors for lateral movement, C2, and privilege escalation.",16,True,False
+T1056,Process Injection,PowerTool A tool used by Akira threat actors to exploit the Zemana AntiMalware driver and terminate antivirus processes.,16,True,False
+T1055,Process Discovery,PowerTool A tool used by Akira threat actors to exploit the Zemana AntiMalware driver and terminate antivirus processes.,16,True,False
+T1053,Scheduled Task/Job,Vssadmin.exe A Windows executable used by Akira threat actors to delete VSS copies.,16,True,False
+T1052,Scheduled Task,Vssadmin.exe A Windows executable used by Akira threat actors to delete VSS copies.,16,True,False
+T1021,Remote Services,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,16,True,True
+T1021.001,Remote Services - Remote Desktop Protocol,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,16,True,True
+T1021.002,Remote Services - SSH,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,16,True,True
+T1021.003,Remote Services - Remote Desktop Protocol,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,16,True,True
+T1021.004,Remote Services - SSH,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,16,True,True
+T1021.005,Remote Services - Remote Desktop Protocol,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,16,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,Akira threat actors used the malware to implement the Bring Your Own Vulnerable Driver (BYOVD) tactic.,17,True,False
+T1059,Command and Control,STONESTOP Malware that Akira threat actors used as the loader/installer for POORTRY.,17,True,False
+T1059.002,Command and Control - Data Encrypted/Hidden,w.exe d2fd0654710c27dcf37b6c1437880020824e161dd0bf28e3a133ed777242a0ca Akira ransomware encryptor.,17,True,True
+T1059.002,Command and Control - Data Encrypted/Hidden,Win.exe dcfa2800754e5722acf94987bb03e814edcb9acebda37df6da1987bf48e5b05e Akira ransomware encryptor.,17,True,True
+T1059.002,Command and Control - Data Encrypted/Hidden,Akira_v2 3298d203c2acb68c474e5fdad8379181890b4403d 6491c523c13730129be3f75 0ee1d284ed663073872012c7bde7fac5ca1121403 f1a5d2d5411317df282796c Akira_v2 ransomware.,17,True,True
+T1210,Exploit Public-Facing Application,Akira threat actors used the malware to implement the Bring Your Own Vulnerable Driver (BYOVD) tactic.,17,True,False
+T1210,Exploit Public-Facing Application,STONESTOP Malware that Akira threat actors used as the loader/installer for POORTRY.,17,True,False
+T1210,Exploit Public-Facing Application,w.exe d2fd0654710c27dcf37b6c1437880020824e161dd0bf28e3a133ed777242a0ca Akira ransomware encryptor.,17,True,True
+T1210,Exploit Public-Facing Application,Win.exe dcfa2800754e5722acf94987bb03e814edcb9acebda37df6da1987bf48e5b05e Akira ransomware encryptor.,17,True,True
+T1210,Exploit Public-Facing Application,Akira_v2 3298d203c2acb68c474e5fdad8379181890b4403d 6491c523c13730129be3f75 0ee1d284ed663073872012c7bde7fac5ca1121403 f1a5d2d5411317df282796c Akira_v2 ransomware.,17,True,True
+T1210,Exploit Public-Facing Application,Megazord ffd9f58e5fe8502249c67cad0123ceeeaa6e9f69b4e c9f9e21511809849eb8fc dfe6fddc67bdc93b9947430b966da2877fda094edf 3e21e6f0ba98a84bc53198,17,True,True
+T1210,Exploit Public-Facing Application,Akira threat actors used the malware to implement the Bring Your Own Vulnerable Driver (BYOVD) tactic.,17,True,False
+T1059.001,Command and Control (C2) Server,VeeamHax.exe aaa6041912a6ba3cf167ecdb90a434a62feaf08639c59705847706b9f492015d Plaintext credential leaking tool. Veeam-Get- Creds.ps1,18,True,True
+T1059.002,Scheduled Task/Job,PowershellKerberos TicketDumper 5e1e3bf6999126ae4aa52146280fdb913912632e8 bac4f54e98c58821a307d32 Kerberos ticket dumping tool from Local Security Authority (LSA) cache.,18,True,True
+T1059.003,Scheduled Task/Job,Ladon.exe 58359209e215a9fc0dafd14039121398559790dba 9aa2398c457348ee1cb8a4d Akira ransomware file.,18,True,True
+T1059.004,Scheduled Task/Job,qKtul.vbs cf3465d7e49b609defa1e2b6cfcc86ffa30c72246cb2744dbf50736c5f3d74d5 VBScript used by Akira ransomware.,18,True,True
+T1059.005,Scheduled Task/Job,s64.dll 58afef43cec0ee7a2fbfd9cdd5b71f55f971672d5e523a400b82b98c752ca5b7 Backdoor.,18,True,True
+T1059.006,Scheduled Task/Job,w.exe bfd5fc6cd3dea74738ac7025fa14ea844f400708df2293572796568f65bd6b61 Encryptor.,18,True,True
+T1059.007,Scheduled Task/Job,1.bat 8e12c8eb39cec9a414b56a36acbcc1a5b31dc96a38bc668138a00f94f7c26ea5 Encryptor launcher.,18,True,True
+T1059.008,Scheduled Task/Job,2.exe 4DC9F9684F715F50946E85557B82AF80FCB45576EFAD47EEE1BF054C15E570F0 Malicious artifact.,18,True,True
+T1059.009,Scheduled Task/Job,"akira.exe, win.exe 7266e2afb5c70788c018d684698b0940eded4cb863f2b33f4edd31b59d1eab1d Ransomware.",18,True,True
+T1059.010,Scheduled Task/Job,w.exe c0f706ff43936c1bb19db4f39b11129c3fc8ddafbd159852475ef99a246b2f79 Akira ransomware.,18,True,True
+T1059.011,Scheduled Task/Job,File.exe 3a25d3f82651567e5760e48ad06c9f6caab4f9fdc071e98919163b3a71e67168 Malicious artifact.,18,True,True
+T1059.012,Scheduled Task/Job,win_locker.exe CFA209D56E296C40B32815270060E539963D68CDA3285C5F393C97EB3C960D37 Encryptor executable.,18,True,True
+T1069.001,Timestomp,Table 6. Windows Akira Ransomware Samples Hash (SHA-256) 0b5b31af5956158bfbd14f6cbf4f1bca23c5d16a40dbf3758f3289146c565f43,19,True,True
+T1059,Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.001,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.002,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.003,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.004,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.005,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.006,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.007,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.008,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.009,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.010,Exfiltration Over Command and Control,Table 9. Commands Used for Credential Access Commands cmd.exe /Q /c esentutl.exe /y ,19,True,True
+T1059.001,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.002,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.003,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.004,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.005,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.006,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.007,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.008,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.009,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.010,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
+T1059.011,Command and Control: Data Encoded in Command,Note: Akira threat actors use these commands to access Google Chrome data.,20,True,True
