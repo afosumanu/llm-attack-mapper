@@ -1,0 +1,61 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom Command and Control Protocol,The ransom note typically gives victims between three and 90 days to pay the ransom (depending on the affiliate) before the ransomware group publishes their data on the RansomHub Tor data leak site.,0,True,True
+T1059,Command and Control,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,True,True
+T1048,Child Process,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,True,True
+T1056,Input Capture,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,True,True
+T1041,Command and Control - Custom Command and Control Server,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,True,True
+T1040,Command and Control - Standard Command and Control Protocol,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,True,True
+T1052,Data Exfiltration,The affiliates leverage a double-extortion model by encrypting systems and exfiltrating data to extort victims.,0,True,True
+T1053,Scheduled Task/Job,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,True,True
+T1054,Scheduled Task/Job - User Execution,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,False,True
+T1055,Scheduled Task/Job - User Execution,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,True,True
+T1056,Input Capture,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,True,True
+T1057,Scheduled Task/Job,"The ransom note dropped during encryption does not generally include an initial ransom demand or payment instructions. Instead, the note provides victims with a client ID and instructs them to contact the ransomware group via a unique .onion URL (reachable through the Tor browser).",0,True,True
+T1059.001,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.002,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.003,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.004,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.005,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.006,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.007,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.008,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.009,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.010,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.011,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.012,Command and Control Server,exploits based on the following CVEs have been observed,1,True,True
+T1059.001,Command and Control Server,The affiliates have also cleared Windows and Linux system logs to inhibit any potential incident response.,2,True,False
+T1059.002,Command and Control Server,"In some instances, RansomHub-specific tools were deployed to disable endpoint detection and response (EDR) tooling.",2,True,False
+T1059.003,Command and Control Server,The affiliates used Windows Management Instrumentation to disable antivirus products.,2,True,False
+T1059.004,Command and Control Server,"Following initial access, RansomHub affiliates created user accounts for persistence,",2,True,False
+T1059.005,Command and Control Server,"reenabled disabled accounts,",2,True,False
+T1059.006,Command and Control Server,used Mimikatz [S0002] on Windows systems to gather credentials and escalate privileges to SYSTEM.,2,True,False
+T1059.007,Command and Control Server,"Affiliates then moved laterally inside the network through methods including Remote Desktop Protocol (RDP),",2,True,False
+T1059.008,Command and Control Server,"PsExec [S0029],",2,True,True
+T1059.009,Command and Control Server,"Anydesk,",2,True,False
+T1059.010,Command and Control Server,"Connectwise,",2,True,True
+T1059.011,Command and Control Server,"Cobalt Strike [S0154],",2,True,True
+T1059.012,Command and Control Server,"Metasploit,",2,True,True
+T1059.001,Command and Control - Custom C2 Protocol,The next two bytes were always seen to be 0x0001.,3,True,True
+T1059.002,Command and Control - Custom C2 Protocol,The last four bytes are always seen to be the sequence 0x00ABCDEF.,3,True,True
+T1059.003,Command and Control - Custom C2 Protocol,The next 32 bytes are the public encryption key for the file.,3,True,True
+T1059.004,Command and Control - Custom C2 Protocol,The next four bytes are a checksum value.,3,True,True
+T1059.005,Command and Control - Custom C2 Protocol,The size of encrypted blocks.,3,True,True
+T1059.006,Command and Control - Custom C2 Protocol,"The entire file is encrypted, this section is all zeros.",3,True,True
+T1059.007,Command and Control - Custom C2 Protocol,"Each encrypted section is 0x100000 bytes long, with 0x100000 bytes between each encrypted block.",3,True,True
+T1059.008,Command and Control - Custom C2 Protocol,This number was observed changing based on the size of the encrypted file.,3,True,True
+T1059.009,Command and Control - Custom C2 Protocol,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,3,True,True
+T1059.010,Command and Control - Custom C2 Protocol,The ransomware executable does not typically encrypt executable files.,3,True,True
+T1059.011,Command and Control - Custom C2 Protocol,"To further inhibit system recovery, the ransomware executable typically leverages the vssadmin.exe program to delete volume shadow copies.",3,True,False
+T1059.012,Command and Control - Custom C2 Protocol,A ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,3,True,True
+T1059.001,Command and Control - Custom,https[:]//grabify.link/Y33YXP,4,True,True
+T1059.002,Command and Control - Common,https[:]//samuelelena[.]co/npm/module.tripadvisor/module.tripadvisor.js,4,True,True
+T1059.003,Command and Control - Custom,https[:]//12301230[.]co/npm/module.tripadvisor/module.tripadvisor.css,4,True,True
+T1059.003,Command and Control - Custom,https[:]//40031[.]co/npm/module.tripadvisor/module.tripadvisor.css,4,True,True
+T1059.003,Command and Control - Custom,https[:]//samuelelena[.]co/npm/module.tripadvisor/module.tripadvisor.css,4,True,False
+T1059.003,Command and Control - Custom,https[:]//samuelelena[.]co/npm/module.external/jquery.min.js,4,True,True
+T1059.003,Command and Control - Custom,https[:]//samuelelena[.]co/npm/module.external/moment.min.js,4,True,True
+T1059.003,Command and Control - Custom,https[:]//samuelelena[.]co/npm/module.external/client.min.js,4,True,True
+T1059.003,Command and Control - Custom,https[:]//12301230[.]co/npm/module.external/jquery.min.js,4,True,True
+T1059.003,Command and Control - Custom,https[:]//12301230[.]co/npm/module.external/moment.min.js,4,True,True
+T1059.003,Command and Control - Custom,https[:]//12301230[.]co/npm/module.external/client.min.js,4,True,True
+T1059.003,Command and Control - Custom,https[:]//40031[.]co/npm/module.external/jquery.min.js,4,True,True

@@ -1,0 +1,49 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control (C2) Server,"FBI maintains these actors target their victims based on opportunity, and their activity is financially motivated.",0,True,True
+T1059,Command and Control (C2) Server,"FBI maintains these actors target their victims based on opportunity, and their activity is financially motivated.",0,True,True
+T1204,User Execution,"Actors were also observed using the ClickFix social engineering technique for initial access, in which victims are tricked into executing a malicious payload under the guise of fixing an issue on the victim’s system.",0,True,True
+T1056,Input Capture,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1021,Remote Services,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1056.001,Input Capture: Keylogging,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1056.002,Input Capture: Screen Capture,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1056.003,Input Capture: Audio Capture,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1056.004,Input Capture: Video Capture,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1056.005,Input Capture: Clipboard Capture,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,False,True
+T1056.006,Input Capture: Keystroke Logging,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,False,True
+T1056.007,Input Capture: Screenshot,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,False,True
+T1204.001,User Execution: Malware,"In so me instances, FBI has observed Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA) .",1,True,True
+T1059.001,Command and Control: Standard,The fake Google Chrome browser executable functions as a remote access trojan (RAT) designed to execute a PowerShell script that drops a file into the Windows Startup folder.,1,True,True
+T1059.002,Command and Control: Standard,FBI also observed instances in which Interlock actors executed a PowerShell command designed to establish persistence via a Windows Registry key modification.,1,True,False
+T1059.003,Command and Control: Standard,"To do so, Interlock actors used a PowerShell command designed to add a run key value named “Chrome Updater” that uses a specific log file as an argument upon user login.",1,True,True
+T1059.004,Command and Control: Standard,A PowerShell script executes a series of commands designed to gather information on victim machines (see Table 1).,1,True,True
+T1059.005,Command and Control: Standard,"PowerShell Command Description systeminfo Displays detailed configuration information about a computer and its operating system, including operating system version, service pack level, and other system details.",1,True,False
+T1059.006,Command and Control: Standard,PowerShell Command Description WindowsIdentity.GetCurrent() Returns a WindowsIdentity object that represents the current Windows user.,1,True,False
+T1059.007,Command and Control: Standard,PowerShell Command Description Get-WmiObject Returns a list of installed software on the system.,1,True,False
+T1059.008,Command and Control: Standard,PowerShell Command Description Get-EventLog Returns a list of event logs on the system.,1,True,False
+T1059.009,Command and Control: Standard,PowerShell Command Description Get-Process Returns a list of running processes on the system.,1,True,False
+T1059.010,Command and Control: Standard,PowerShell Command Description Get-Service Returns a list of running services on the system.,1,True,False
+T1059.011,Command and Control: Standard,PowerShell Command Description Get-NetTCPConnection Returns a list of TCP connections on the system.,1,True,False
+T1059.001,Command and Control Server Infrastructure,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,2,True,True
+T1059.002,Command and Control: Standard C2 Protocol,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,2,True,True
+T1059.003,Command and Control: C2 Serverless,Interlock actors leverage compromised credentials and Remote Desktop Protocol (RDP) [10 to move between systems.,2,True,True
+T1059.004,Command and Control: C2 Serverless,They also use tools like AnyDesk to enable remote connectivity and PuTTY to assist with lateral movement.,2,True,False
+T1059.005,Command and Control: C2 Serverless,"In addition to stealing use rs’ online credentials, Interlock actors 11 have compromised domain administrator accounts (possibly by using a Kerberoasting attack ) to gain additional privileges [12.",2,True,False
+T1059.006,Command and Control: C2 Serverless,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,2,True,True
+T1059.007,Command and Control: C2 Serverless,Interlock actors execute AzCopy to exfiltrate data by uploading it to the Azure storage blob.,2,True,False
+T1059.008,Command and Control: C2 Serverless,"Interlock actors also exfiltrate data over file transfer tools, including WinSCP.",2,True,False
+T1059.009,Command and Control: C2 Serverless,"Following data exfiltration, Interlock actors deploy the encryption binary as a 64-bit executable named conhost.exe.",2,True,False
+T1059.010,Command and Control: C2 Serverless,FBI has observed Interlock ransomware encryptors for both Windows and Linux operating systems.,2,True,True
+T1059.011,Command and Control: C2 Serverless,Encryptors are designed to encrypt files using a combined Advanced Encryption Standard (AES) and Rivest-Shamir-Adleman (RSA) algorithm.,2,True,True
+T1059.012,Command and Control: C2 Serverless,"In addition, cybersecurity researchers have identified Interlock ransomware samples using a FreeBSD ELF encryptor,",2,True,False
+T1059.001,Command and Control - Custom,"SystemBC Enables Interlock actors to compromise systems, run commands, download malicious payloads, and act as a proxy tool to the actors’ C2 servers.",3,True,True
+T1059,Command and Control,"SystemBC Enables Interlock actors to compromise systems, run commands, download malicious payloads, and act as a proxy tool to the actors’ C2 servers.",3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor e86bb8361c436be94b0901e5b39db9b6666134f23cce1e5581421c2981405cb1,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor c733d85f445004c9d6918f7c09a1e0d38a8f3b37ad825cd544b865dba36a1ba6,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True

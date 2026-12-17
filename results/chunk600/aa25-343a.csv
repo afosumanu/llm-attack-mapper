@@ -1,0 +1,45 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control (C2) Server,"These attacks use minimally secured, internet-facing virtual network computing (VNC) connections to infiltrate (or gain access to) OT control devices within critical infrastructure systems.",0,True,True
+T1021,Remote Services,"These attacks use minimally secured, internet-facing virtual network computing (VNC) connections to infiltrate (or gain access to) OT control devices within critical infrastructure systems.",0,True,True
+T1059.001,Command and Control - Custom,The tools CARR threat actors used to conduct distributed denial-of-service (DDoS) attacks through at least September 2024.,1,True,True
+T1046,Execution,"CARR threat actors presented themselves as a group of pro-Russia hacktivists supporting Russia’s stance on the Ukrainian conflict, and they soon began claiming responsibility for DDoS attacks against the U.S. and Europe for supporting Ukraine.",1,True,True
+T1566.002,Impact,"CARR documented these actions through embellished images and videos shared on their social media channels, promoting Russian ideology, disseminating talking points, and publicizing leaked information from hacks attributed to Russian state threat actors.",1,True,True
+T1046,Execution,"In late 2023, CARR expanded their operations to include attacks on industrial control systems (ICS), claiming an intrusion against a European wastewater treatment facility in October 2023.",1,True,True
+T1046,Execution,"In November 2023, CARR targeted human-machine interface (HMI) devices, claiming intrusions at two U.S. dairy farms.",1,True,True
+T1046,Execution,"The authoring organizations assess that by late September 2024, CARR channel creators recruited actors to use CARR as an unattributable platform for conducting cyber activities beneath the level of an APT, aimed at deterring anti-Russia rhetoric.",1,True,False
+T1059.001,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.002,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.003,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.004,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.005,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.006,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.007,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.008,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.009,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.010,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.011,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.012,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",2,True,True
+T1059.001,Brute Force,Initiate temporary virtual private server (VPS) to execute password brute force software.,3,True,True
+T1059.002,Password Cracking,"Brute force the password, if required.",3,True,False
+T1059.003,Password Spraying,use brute force password spraying tools to access devices via known default or otherwise weak credentials,3,True,True
+T1021,Remote Services,Scan for vulnerable devices on the internet with open VNC ports,3,True,True
+T1021.001,Open Access,Scan for vulnerable devices on the internet with open VNC ports,3,True,True
+T1021.002,Remote Services: SMB/Windows Admin Shares,Scan for vulnerable devices on the internet with open VNC ports,3,True,True
+T1021.003,Remote Services: SMB/Windows Admin Shares,Scan for vulnerable devices on the internet with open VNC ports,3,True,True
+T1021.004,Remote Services: SMB/Windows Admin Shares,Scan for vulnerable devices on the internet with open VNC ports,3,True,True
+T1021.005,Remote Services: SMB/Windows Admin Shares,Scan for vulnerable devices on the internet with open VNC ports,3,True,True
+T1021.006,Remote Services: SMB/Windows Admin Shares,Scan for vulnerable devices on the internet with open VNC ports,3,True,True
+T1021.007,Remote Services: SMB/Windows Admin Shares,Scan for vulnerable devices on the internet with open VNC ports,3,True,True
+T1021.008,Remote Services: SMB/Windows Admin Shares,Scan for vulnerable devices on the internet with open VNC ports,3,True,True
+T1059.001,Command and Control - Software Component,these services on the default port 5900 or other nearby ports (5901-5910),4,True,True
+T1218,Command and Control - Additional Tools,manipulate available settings from the graphi cal user interface (GUI) on the HMI devices,4,True,True
+T1218.004,Command and Control - Additional Tools - Defacement,conduct defacement activities,4,True,True
+T1566,Credential Dumping,None,4,True,False
+T1566.002,Credential Dumping - Local Account,None,4,True,False
+T1566.002,Credential Dumping - Local Account,None,4,True,False
+T1566.002,Credential Dumping - Local Account,None,4,True,False
+T1566.002,Credential Dumping - Local Account,None,4,True,False
+T1566.002,Credential Dumping - Local Account,None,4,True,False
+T1566.002,Credential Dumping - Local Account,None,4,True,False
+T1566.002,Credential Dumping - Local Account,None,4,True,False
+T1566.002,Credential Dumping - Local Account,None,4,True,False

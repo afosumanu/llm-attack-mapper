@@ -1,0 +1,61 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control: Software Component,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers, while establishing persistence through VPN software and exfiltrating emails and credentials using scripts.",0,True,True
+T1059,Command and Control,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers, while establishing persistence through VPN software and exfiltrating emails and credentials using scripts.",0,True,True
+T1056,Input Capture,exfiltrating emails and credentials using scripts,0,True,True
+T1052,Input Validation Error,cross-site scripting attacks,0,True,True
+T1056.001,Email Collection,exfiltrating emails using scripts,0,True,False
+T1056.002,Credential Dumping,exfiltrating credentials using scripts,0,True,False
+T1053,Spoofing: Credential,password spraying,0,True,True
+T1057,Bootkit,establishing persistence through VPN software,0,True,True
+T1057.001,Bootkit: Rootkit,establishing persistence through VPN software,0,False,True
+T1057.002,Bootkit: UEFI Rootkit,establishing persistence through VPN software,0,False,True
+T1057.003,Bootkit: UEFI Bootkit,establishing persistence through VPN software,0,False,True
+T1057.004,Bootkit: UEFI Firmware Rootkit,establishing persistence through VPN software,0,False,True
+T1059.001,Command and Control (C2) Server,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",1,True,True
+T1059,Command and Control (C2) Server,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",1,True,True
+T1102,Web Service,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",1,True,True
+T1210,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,True,True
+T1210.001,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,False,True
+T1210.002,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,False,True
+T1210.003,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,False,True
+T1210.004,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,False,True
+T1210.005,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,False,True
+T1210.006,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,False,True
+T1210.007,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,False,True
+T1210.008,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,False,True
+T1059.001,Command and Control Server,"The threat actors have gained access to victim networks and cloud-based services primarily through command line utilities built on exploit codes written in popular programming languages, such as Python and Go.",2,True,False
+T1059,Command and Control,"The threat actors have gained access to victim networks and cloud-based services primarily through command line utilities built on exploit codes written in popular programming languages, such as Python and Go.",2,True,False
+T1056,Input Capture,"When executed on a vulnerable website running JavaScript, this payload modifies webpage content to display username and password fields, facilitating user credential harvesting",2,True,True
+T1190,Exfiltration Over Command and Control Channel,The .zip file’s contents originate from encoded bytes within the XSS payload and contain the executable file live700_v1.exe.,2,True,True
+T1057,Network Sniffing,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,2,True,False
+T1046,Network Service Scanning,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,2,True,False
+T1059.002,Command and Control Server: Web Shell,"The threat actors have gained access to victim networks and cloud-based services primarily through command line utilities built on exploit codes written in popular programming languages, such as Python and Go.",2,True,False
+T1052,Input Validation Error,The threat actors attempt to enumerate PHP and ASP (.NET) pages,2,True,True
+T1053,Web Shell,"The threat actors have gained access to victim networks and cloud-based services primarily through command line utilities built on exploit codes written in popular programming languages, such as Python and Go.",2,True,False
+T1190,Exfiltration Over Command and Control Channel,The .zip file’s contents originate from encoded bytes within the XSS payload and contain the executable file live700_v1.exe.,2,True,True
+T1055,Web Server Scanning,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,2,True,False
+T1054,Network Sniffing,The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications,2,False,False
+T1059.001,Command and Control (C2) Server,The threat actors typically download SoftEther installers onto victim devices from threat actor-controlled infrastructure using PowerShell or LOTL binaries for Windows Systems.,3,True,False
+T1059.002,Command and Control (C2) Server,The threat actors downloaded SoftEther installers via curl or wget.,3,True,False
+T1059.003,Command and Control (C2) Server,The threat actors configured the SoftEther client to automatically reconnect on startup.,3,True,False
+T1059.004,Command and Control (C2) Server,The threat actors stored the SoftEther program directly on the server.,3,True,True
+T1059.005,Command and Control (C2) Server,The threat actors use SoftEther to maintain persistent remote access to victim devices to enable data exfiltration.,3,True,True
+T1059.006,Command and Control (C2) Server,"The threat actors also accessed other targets, including cybersecurity websites, connected to these hubs.",3,True,True
+T1059.007,Command and Control (C2) Server,"The threat actors connected to the C2 server using one of the identified domains, subdomains, or the server’s IP address.",3,True,False
+T1059.008,Command and Control (C2) Server,"The threat actors uploaded emails to a remote server, obfuscating many of the directories and files it created, and changed the name of the child process to crypto.",3,True,False
+T1059.009,Command and Control (C2) Server,The script downloaded the original file from https://upl.natcloudservice[.]com using IP address 149.28.132[.]137.,3,True,False
+T1059.010,Command and Control (C2) Server,The main C2 domain for the threat actors is dns.studiocloud.xyz.,3,True,False
+T1059.011,Command and Control (C2) Server,The threat actors used the PHP script Curlc4.txt to obtain emails from victims.,3,True,False
+T1059.012,Command and Control (C2) Server,"The script is specifically designed to interface with the Microsoft EWS API, which allows the threat actors to access email and content items, such as calendars and contacts.",3,True,False
+T1059.001,Command and Control (C2) Server,"the bot was natcloudservice[.]com, and the domain communicated with https://natcloudservice[.]com/ews and upl.natcloudservice[.]com/ews",4,True,True
+T1059.002,Programmable Proxy,The PHP script took up to two command-line arguments,4,True,True
+T1059.003,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.004,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.005,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.006,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.007,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.008,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.009,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.010,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.011,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.012,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True

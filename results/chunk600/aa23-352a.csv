@@ -1,0 +1,44 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Email,Each victim receives a unique @gmx.de or @web[.]de email for communications.,0,True,True
+T1059.002,Command and Control - Telephone,A portion of victims are contacted via telephone and are threatened with the release of the stolen data and encouraged to pay the ransom.,0,True,True
+T1053,Spoofing,"Ransom notes do not include an initial ransom demand or payment instructions; rather, victims are instructed to contact the threat actors via email.",0,True,True
+T1040,Network Sniffing,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",0,True,True
+T1056,Input Capture,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",0,True,True
+T1057,Data Encrypted for Impact,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",0,True,True
+T1059,Command and Control,"Ransom notes do not include an initial ransom demand or payment instructions; rather, victims are instructed to contact the threat actors via email.",0,True,True
+T1059.001,Command and Control Server,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",1,True,True
+T1059,Command and Control,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",1,True,True
+T1059.002,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.003,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.004,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.005,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.006,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.007,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.008,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.009,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.010,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.011,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,1,True,False
+T1059.001,Command and Control - Custom Command and Control Protocol,"The ransomware binary supports command line arguments; however, if no command line arguments are passed, the malware powers off all VMs and encrypts files related to VMs using randomly generated per-file keys.",2,True,True
+T1059,Command and Control,The ransomware actors threaten to publish exfiltrated data to their leak site on the Tor network ([.]onion URL).,2,True,True
+T1059.002,Command and Control - Data Encrypted,"The targeted file extensions include .vmdk, .vmem, .vmsd, .vmsn, .vmx, .vmxf, .vswp, .vmss, .nvram, .vmtx, and .log.",2,True,True
+T1059.003,Command and Control - Data Encrypted,The ransomware binary employs AES-256 as its encryption algorithm.,2,True,True
+T1059.004,Command and Control - Data Encrypted,"The binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of the ESXi interface.",2,True,True
+T1059.005,Command and Control - Data Encrypted,"The targeted file extensions include .vmdk, .vmem, .vmsd, .vmsn, .vmx, .vmxf, .vswp, .vmss, .nvram, .vmtx, and .log.",2,True,True
+T1059.006,Command and Control - Data Encrypted,The ransomware binary employs AES-256 as its encryption algorithm.,2,True,True
+T1059.007,Command and Control - Data Encrypted,"The binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of the ESXi interface.",2,True,True
+T1059.008,Command and Control - Data Encrypted,"The targeted file extensions include .vmdk, .vmem, .vmsd, .vmsn, .vmx, .vmxf, .vswp, .vmss, .nvram, .vmtx, and .log.",2,True,True
+T1059.009,Command and Control - Data Encrypted,The ransomware binary employs AES-256 as its encryption algorithm.,2,True,True
+T1059.010,Command and Control - Data Encrypted,"The binary creates a copy of the ransom note titled PLAY_Readme.txt in the root directory and in the path /vmfs/volumes/, as well as the welcome message of the ESXi interface.",2,True,True
+T1059.011,Command and Control - Data Encrypted,"The targeted file extensions include .vmdk, .vmem, .vmsd, .vmsn, .vmx, .vmxf, .vswp, .vmss, .nvram, .vmtx, and .log.",2,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,Plink Used to establish persistent SSH tunnels.,3,True,True
+T1059,Command and Control,Plink Used to establish persistent SSH tunnels.,3,True,True
+T1059.002,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False
+T1059.003,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False
+T1059.004,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False
+T1059.005,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False
+T1059.006,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False
+T1059.007,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False
+T1059.008,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False
+T1059.009,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False
+T1059.010,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False
+T1059.011,Command and Control - Data Encrypted,Plays ransomware actors for privilege escalation.,3,True,False

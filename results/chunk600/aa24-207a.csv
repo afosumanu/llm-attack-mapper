@@ -1,0 +1,114 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom Command and Control Protocol,"The actors deploy and leverage custom malware implants, remote access tools (RATs), and open source tooling for execution, lateral movement, and data exfiltration.",0,True,True
+T1059,Command and Control,"The actors deploy and leverage custom malware implants, remote access tools (RATs), and open source tooling for execution, lateral movement, and data exfiltration.",0,True,True
+T1053,Scheduled Task/Job,"The actors establish persistence using Scheduled Tasks,",0,True,False
+T1057,Boot or System Services,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",0,True,True
+T1056,Input Capture,The actors perform privilege escalation using common credential stealing tools such as Mimikatz.,0,True,False
+T1204,User Execution: Malware,"The actors conduct phishing activity using malicious attachments, including Microsoft Windows Shortcut File (LNK) files or HTML Application (HTA) script files inside encrypted or unencrypted zip archives.",0,True,False
+T1052,Input Validation Error,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",0,True,True
+T1021,Remote Services,"The actors deploy and leverage custom malware implants, remote access tools (RATs), and open source tooling for execution, lateral movement, and data exfiltration.",0,True,True
+T1055,Web Shell,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",0,True,True
+T1041,Resource Hijacking,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information and applications for further exploitation.",0,True,True
+T1054,Scheduled Task/Job: Windows,"The actors establish persistence using Scheduled Tasks,",0,False,False
+T1058,Stealing Security Software Credentials,The actors perform privilege escalation using common credential stealing tools such as Mimikatz.,0,False,False
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1059.001,Execution through Malware,the actors launching ransomware attacks,1,True,True
+T1059.002,Execution through Malware,the actors leveraging ransomware and cyber espionage against the same entity,1,True,False
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1082,System Information Discovery,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools that reveal information such as open ports and services,1,True,False
+T1059.001,Command and Control Server Infrastructure,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,2,True,True
+T1059,Command and Control,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,2,True,True
+T1059.002,Programmable Proxy,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.003,Proxy with Egress Support,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.004,Proxy with Egress Support,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.005,Proxy with Egress Support,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.006,Proxy with Egress Support,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.007,Proxy with Egress Support,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.008,Proxy with Egress Support,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.009,Proxy with Egress Support,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.010,Proxy with Egress Support,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.011,Proxy with Egress Support,"The tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",2,True,False
+T1059.001,Command and Control Server Infrastructure,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities, such as CVE-2021-44228 (“Log4Shell”) in Apache’s Log4j software library and other CVEs listed above, to deploy web shells and gain access to sensitive information and applications for further",3,True,True
+T1059,Command and Control,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,True
+T1059.002,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.003,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.004,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.005,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.006,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.007,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.008,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.009,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.010,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.011,Scheduled Task/Job,"The actors use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC), and Linux bash for system, network, and account enumeration.",3,True,False
+T1059.001,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.002,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.003,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.004,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.005,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.006,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.007,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.008,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.009,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.010,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.011,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.012,Command and Control - C2 Server,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,4,True,True
+T1059.001,Command and Control (C2) Server,The following include observed SHA-256 hashes:  ed8ec7a8dd089019cfd29143f008fa0951c56a35d73b2e1b274315152d0c0ee6  db6a9934570fa98a93a979e7e0e218e0c9710e5a787b18c6948f2eedd9338984  773760fd71d52457ba53a314f15dddb1a74e8b2f5a90e5e150dea48a21aa76df  05e9fe8e9e693cb073ba82096c291145c953ca3a3f8b3974f9,5,True,True
+T1059.001,Command and Control (C2) Server,uint16(0) == 0x5A4D and $obfuscation1 and $obfuscation2 and $obfuscation3,6,True,True
+T1059.002,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,6,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and 7 of them,6,True,True
+T1059.004,Command and Control (C2) Server,"uint16(0) == 0x5a4d and (any of ($handshake, $err_xor_str, $buf_add_cmp_1f) and any of ($hash_call_*)) or 2 of ($handshake, $err_xor_str, $buf_add_cmp_1f)",6,True,False
+T1059.005,Command and Control (C2) Server,uint16(0) == 0x5a4d and any of them,6,True,True
+T1059.006,Command and Control (C2) Server,uint16(0) == 0x5a4d and $config_os_w and $config_os_l and $config_os_m and $config_comp_msft and $config_comp_orcl and $POST_field_1 and $POST_field_2 and $POST_field_3 and $command_misspelled,6,True,False
+T1059.007,Command and Control (C2) Server,uint16(0) == 0x5a4d and $handshake and $err_xor_str and $buf_add_cmp_1f,6,True,False
+T1059.008,Command and Control (C2) Server,uint16(0) == 0x5a4d and $hash_call_loadlib and $hash_call_unk,6,True,False
+T1059.009,Command and Control (C2) Server,uint16(0) == 0x5a4d and $3RAT and $atharvan,6,True,False
+T1059.010,Command and Control (C2) Server,uint16(0) == 0x5a4d and $str1 and $str2 and $str3 and $str4 and $str5 and $str6 and $str7 and $str8 and $str9 and $str10 and $str11,6,True,False
+T1059.001,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of ($lilith*),7,True,False
+T1059.002,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of ($unique*),7,True,False
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.003,Command and Control (C2) Server,uint16(0) == 0x5a4d and all of them,7,True,True
+T1059.001,Command and Control (C2) Server,"strings: $s1 = ""\x9891-009942-xnopcopie.dat""",8,True,False
+T1059.002,Command and Control (C2) Server,"strings: $s2 = ""(%02d : %02d-%02d %02d:%02d:%02d)--- %s[Clipboard]""",8,True,False
+T1059.003,Command and Control (C2) Server,"strings: $s3 = ""[%02d : %02d-%02d %02d:%02d:%02d]--- %s[Title]""",8,True,False
+T1059.004,Command and Control (C2) Server,"strings: $s4 = ""del ""%s""%s ""%s"" goto """,8,True,False
+T1059.005,Command and Control (C2) Server,"strings: $s5 = ""[<<]""",8,True,False
+T1059.006,Command and Control (C2) Server,condition: uint16(0) == 0x5a4d and (all of ($s*) or (all of ($m*) and 1 of ($s*)) or (2 of ($m*) and 2 of ($s*))),8,True,True
+T1059.001,Command and Control Server,"8b4df0 | mov ecx, dword ptr [ebp - 0x10]",10,True,True
+T1059.001,Command and Control Server,"8b4dfc | mov ecx, dword ptr [ebp - 4]",10,True,True
+T1059.001,Command and Control Server,"8b5514 | mov edx, dword ptr [ebp + 0x14]",10,True,True
+T1059.001,Command and Control Server,"8b4518 | mov eax, dword ptr [ebp + 0x18]",10,True,True
+T1059.001,Command and Control Server,"8b5518 | mov edx, dword ptr [ebp + 0x18]",10,True,True
+T1059.001,Command and Control Server,"8b8d70f6ffff | mov ecx, dword ptr [ebp - 0x990]",10,True,True
+T1059.001,Command and Control Server,"8b4d14 | mov ecx, dword ptr [ebp + 0x14]",10,True,False
+T1059.001,Command and Control Server,"8b45f8 | mov eax, dword ptr [ebp - 8]",10,True,True
+T1059.001,Command and Control Server,"8b55f8 | mov edx, dword ptr [ebp - 8]",10,True,False
+T1059.001,Command and Control Server,"8b4df0 | mov ecx, dword ptr [ebp - 0x10]",10,True,True
+T1059.001,Command and Control Server,"8b4dfc | mov ecx, dword ptr [ebp - 4]",10,True,True
+T1059.001,Command and Control Server,"8b5514 | mov edx, dword ptr [ebp + 0x14]",10,True,True
+T1059.001,Command and Control (C2) Server,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059,Command and Control (C2) Server,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.002,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.003,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.004,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.005,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.006,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.007,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.008,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.009,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.010,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True
+T1059.011,Scheduled Task/Job,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,11,True,True

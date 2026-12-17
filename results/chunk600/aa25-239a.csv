@@ -1,0 +1,173 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control (C2) Server,"While these actors focus on large backbone routers of major telecommunications providers, as well as provider edge (PE) and customer edge (CE) routers, they also leverage compromised devices and trusted connections to pivot into other networks.",0,True,True
+T1059,Command and Control (C2) Server,"These actors often modify routers to maintain persistent, long-term access to networks.",0,True,True
+T1210,Exploit Public-Facing Application,"While these actors focus on large backbone routers of major telecommunications providers, as well as provider edge (PE) and customer edge (CE) routers, they also leverage compromised devices and trusted connections to pivot into other networks.",0,True,True
+T1212,Exploit Use of Authenticity for Non-Repudiation,"These actors often modify routers to maintain persistent, long-term access to networks.",0,True,True
+T1216,Masquerading,"These actors often modify routers to maintain persistent, long-term access to networks.",0,True,True
+T1219,Exploit Public-Facing Application,"While these actors focus on large backbone routers of major telecommunications providers, as well as provider edge (PE) and customer edge (CE) routers, they also leverage compromised devices and trusted connections to pivot into other networks.",0,True,True
+T1204,User Execution,"This activity partially overlaps with cyber threat actor reporting by the cybersecurity industry—commonly referred to as Salt Typhoon, OPERATOR PANDA, RedMike, UNC5807, and GhostEmperor, among others.",0,True,True
+T1210,Exploit Public-Facing Application,"While these actors focus on large backbone routers of major telecommunications providers, as well as provider edge (PE) and customer edge (CE) routers, they also leverage compromised devices and trusted connections to pivot into other networks.",0,True,True
+T1212,Exploit Use of Authenticity for Non-Repudiation,"These actors often modify routers to maintain persistent, long-term access to networks.",0,True,True
+T1216,Masquerading,"These actors often modify routers to maintain persistent, long-term access to networks.",0,True,True
+T1219,Exploit Public-Facing Application,"While these actors focus on large backbone routers of major telecommunications providers, as well as provider edge (PE) and customer edge (CE) routers, they also leverage compromised devices and trusted connections to pivot into other networks.",0,True,True
+T1204,User Execution,"This activity partially overlaps with cyber threat actor reporting by the cybersecurity industry—commonly referred to as Salt Typhoon, OPERATOR PANDA, RedMike, UNC5807, and GhostEmperor, among others.",0,True,True
+T1059.001,Command and Control - Software Component,Custom SFTP client,1,True,True
+T1059.002,Command and Control - Software Component,Cmd1 SFTP client Yara rule,1,True,True
+T1059.003,Command and Control - Software Component,New2 SFTP client Yara rule,1,True,True
+T1059.004,Command and Control - Software Component,CVE 2023-20198 Snort rule,1,True,True
+T1047,Web Shell,Enabling SSH access to the underlying Linux host on IOS XR,1,True,True
+T1053,Scheduled Task/Job,Monitor configurations changes,1,True,True
+T1053.001,Scheduled Task/Job,Monitor virtualized containers,1,False,True
+T1053.002,Scheduled Task/Job,Monitor network services and tunnels,1,True,True
+T1053.003,Scheduled Task/Job,Monitor firmware and software integrity,1,True,True
+T1053.004,Scheduled Task/Job,Monitor logs,1,False,True
+T1040,Network Sniffing,Collecting native PCAP,1,True,True
+T1040.001,Network Sniffing,Cmd1 SFTP client Yara rule,1,False,True
+T1210,Exploit Public-Facing Application,exploiting publicly known common vulnerabilities and exposures (CVEs) and other avoidable weaknesses within compromised infrastructure,2,True,True
+T1210.001,CVE-2024-21887: Ivanti Connect Secure and Ivanti Policy Safe,"CVE-2024-21887 - Ivanti Connect Secure and Ivanti Policy Secure web-component command injection vulnerability, commonly chained after CVE-2023-46805 (authentication bypass)",2,False,True
+T1210.002,CVE-2024-3400: Palo Alto Networks PAN-OS GlobalProtect,CVE-2024-3400 - Palo Alto Networks PAN-OS GlobalProtect arbitrary file creation leading to OS command injection,2,False,True
+T1210.003,CVE-2023-20273: Cisco Internetworking Operating System (IOS),CVE-2023-20273 - Cisco Internetworking Operating System (IOS) XE software web management user interface post-authentication command injection/privilege escalation,2,False,True
+T1210.004,CVE-2023-20198: Cisco IOS XE,CVE-2023-20198 - Cisco IOS XE web user interface authentication bypass vulnerability,2,False,True
+T1210.005,CVE-2018-0171: Cisco IOS and IOS XE,CVE-2018-0171 - Cisco IOS and IOS XE smart install remote code execution vulnerability,2,False,True
+T1059.001,Command and Control: Web Shell,The APT actors used the Web Services Management Agent (WSMA) endpoints /webui_wsma_Http or /webui_wsma_Https to bypass authentication and create unauthorized administrative accounts,2,True,True
+T1059.002,Command and Control: Web Shell,"Observed requests varied in case, so hunting and detection should be case-insensitive and tolerant of over-encoding",2,True,True
+T1059.003,Command and Control: Web Shell,"After patching this CVE, WSMA endpoints requests are internally proxied, and the system adds a Proxy-Uri-Source HTTP header as part of the remediation logic",2,True,True
+T1059.004,Command and Control: Web Shell,"The presence of Proxy-Uri-Source header in traffic to /webui_wsma_* indicates a patched device handling the request, not exploitation",2,True,True
+T1059.005,Command and Control: Web Shell,This can help distinguish between vulnerable and remediated systems when analyzing logs or captures,2,True,True
+T1059.006,Command and Control: Web Shell,"In some cases, the APT actors obfuscated requests by “double encoding” portions of the path, e.g., /%2577eb%2575i_%2577sma_Http or /%2577eb%2575i_%2577sma_Https",2,True,True
+T1210,Exploit Public-Facing Application,"The actors leverage infrastructure, such as virtual private servers (VPSs) and compromised intermediate routers, that have not been attributable to a publicly known botnet or obfuscation network infrastructure to target telecommunications and network service providers, including ISPs.",3,True,False
+T1210.001,Publicly Known Exploit,"The actors leverage infrastructure, such as virtual private servers (VPSs) and compromised intermediate routers, that have not been attributable to a publicly known botnet or obfuscation network infrastructure to target telecommunications and network service providers, including ISPs.",3,False,False
+T1210.002,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1210.003,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1210.004,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1210.005,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1210.006,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1210.007,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1210.008,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1210.009,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1210.010,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1210.011,Private Exploit,"The actors leverage compromised devices and trusted connections or private interconnections (e.g., provider-to-provider or provider-to-customer links) to pivot into other networks.",3,False,False
+T1059.001,Command and Control: Standard Command and Control Protocol,"Leveraging open source multi-hop pivoting tools, such as STOWAWAY, to build chained relays for command and control (C2) and operator access, including interactive remote shells, file upload and download, SOCKS5/HTTP proxying, and local/remote port mapping with support for forward and reverse",4,True,True
+T1059,Command and Control,"Leveraging open source multi-hop pivoting tools, such as STOWAWAY, to build chained relays for command and control (C2) and operator access, including interactive remote shells, file upload and download, SOCKS5/HTTP proxying, and local/remote port mapping with support for forward and reverse",4,True,True
+T1047,Web Shell,"Executing Tcl scripts (e.g., TCLproxy.tcl and map.tcl) on Cisco IOS devices where tclsh was available",4,True,True
+T1052,Input Validation,"Using service or automation credentials (e.g., those used by configuration-archival systems such as RANCID) to enumerate and access other networking devices",4,True,True
+T1049,System Network Scanning,Utilizing SNMPwalk (SNMP GET/WALK) to enumerate devices from APT actor-controlled hosts,4,True,True
+T1055,Process Injection,"Running commands in an on-box Linux container on supported Cisco networking devices to stage tools, process data locally, and move laterally within the environment",4,True,True
+T1056,API Abuse,"Within Guest Shell, running Python (such as siet.py to exploit Cisco Smart Install) and native Linux tooling, installing packages (e.g., via pip/yum where available), parsing and staging locally collected artifacts (e.g., configurations, packet captures) on device storage",4,True,True
+T1057,Tunneling,"Creating tunnels over protocols, such as Generic Routing Encapsulation (GRE), multipoint GRE (mGRE), or IPsec, on network devices, presumably based on what would be expected in the environment",4,True,True
+T1058,Port Forwarding,"Creating tunnels over protocols, such as Generic Routing Encapsulation (GRE), multipoint GRE (mGRE), or IPsec, on network devices, presumably based on what would be expected in the environment",4,False,True
+T1059,Command and Control,"Running commands in an on-box Linux container on supported Cisco networking devices to stage tools, process data locally, and move laterally within the environment",4,True,True
+T1060,Exploitation of Remote Services,Using guestshell disable and guestshell destroy commands to deactivate and uninstall Guest Shell container and return all resources to the system,4,False,True
+T1061,System Service Discovery,Using guestshell disable and guestshell destroy commands to deactivate and uninstall Guest Shell container and return all resources to the system,4,False,True
+T1059.001,Command and Control (C2) Server,Modifying a router’s TACACS+ server configuration to point to an APT actor- controlled IP address.,5,True,False
+T1059.002,Command and Control (C2) Server,"The APT actors collect traffic at Layer 2 or 3 (depending on the protocol used), largely from Cisco IOS devices; however, targeting of other device types is also likely.",5,True,True
+T1059.003,Command and Control (C2) Server,The APT actors perform several of the modifications or techniques below to facilitate follow-on actions.,5,True,True
+T1059.004,Command and Control (C2) Server,"The APT actors collect traffic at Layer 2 or 3 (depending on the protocol used), largely from Cisco IOS devices; however, targeting of other device types is also likely.",5,True,True
+T1059.005,Command and Control (C2) Server,The APT actors perform several of the modifications or techniques below to facilitate follow-on actions.,5,True,True
+T1059.006,Command and Control (C2) Server,The APT actors perform several of the modifications or techniques below to facilitate follow-on actions.,5,True,True
+T1059.007,Command and Control (C2) Server,The APT actors perform several of the modifications or techniques below to facilitate follow-on actions.,5,True,True
+T1059.008,Command and Control (C2) Server,The APT actors perform several of the modifications or techniques below to facilitate follow-on actions.,5,True,True
+T1059.009,Command and Control (C2) Server,The APT actors perform several of the modifications or techniques below to facilitate follow-on actions.,5,True,True
+T1059.010,Command and Control (C2) Server,The APT actors perform several of the modifications or techniques below to facilitate follow-on actions.,5,True,True
+T1059.011,Command and Control (C2) Server,The APT actors perform several of the modifications or techniques below to facilitate follow-on actions.,5,True,True
+T1059.012,Command and Control (C2) Server,The APT actors perform several of the modifications or techniques below to facilitate follow-on actions.,5,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,"The APT actors often use tunnels, such IPsec and GRE, to conduct C2 and exfiltration activities.",6,True,False
+T1059,Command and Control,"The APT actors often use tunnels, such IPsec and GRE, to conduct C2 and exfiltration activities.",6,True,False
+T1041,Command and Control: Data Encrypted/Protected,"The APT actors leverage separate (potentially multiple) command and control channels for exfiltration to conceal their data theft within the noise of high-traffic nodes, such as proxies and Network Address Translation (NAT) pools.",6,True,False
+T1040,Command and Control: Standard Command and Control,"The APT actors leverage separate (potentially multiple) command and control channels for exfiltration to conceal their data theft within the noise of high-traffic nodes, such as proxies and Network Address Translation (NAT) pools.",6,True,False
+T1053,Command and Control: Software Component,"The APT actors often use tunnels, such IPsec and GRE, to conduct C2 and exfiltration activities.",6,True,False
+T1056,Command and Control: Exfiltration Over Command and Control,"The APT actors leverage separate (potentially multiple) command and control channels for exfiltration to conceal their data theft within the noise of high-traffic nodes, such as proxies and Network Address Translation (NAT) pools.",6,True,False
+T1041,Command and Control: Data Encrypted/Protected,"The APT actors often use tunnels, such IPsec and GRE, to conduct C2 and exfiltration activities.",6,True,False
+T1040,Command and Control: Standard Command and Control,"The APT actors often use tunnels, such IPsec and GRE, to conduct C2 and exfiltration activities.",6,True,False
+T1059.001,Command and Control: Standard Command and Control Protocol,"The APT actors often use tunnels, such IPsec and GRE, to conduct C2 and exfiltration activities.",6,True,False
+T1552.001,Exfiltration Over Command and Control: Exfiltration to Cloud,"Analysis indicates that the APT actors leverage separate (potentially multiple) command and control channels for exfiltration to conceal their data theft within the noise of high-traffic nodes, such as proxies and Network Address Translation (NAT) pools.",6,True,False
+T1552,Exfiltration Over Command and Control,"Analysis indicates that the APT actors leverage separate (potentially multiple) command and control channels for exfiltration to conceal their data theft within the noise of high-traffic nodes, such as proxies and Network Address Translation (NAT) pools.",6,True,False
+T1059,Command and Control,"The APT actors often use tunnels, such IPsec and GRE, to conduct C2 and exfiltration activities.",6,True,False
+T1059.001,Command and Control (C2) Server,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.002,Scheduled Task/Job,Persistence across reboots requires enabling at init (chkconfig) or equivalent.,7,True,True
+T1059.003,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.004,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.005,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.006,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.007,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.008,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.009,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.010,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.011,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.012,Scheduled Task/Job,The commands listed in Table 2 were executed from the host Linux bash shell as root.,7,True,True
+T1059.001,Command and Control (C2) Server,Correlate with device configuration to detect redirection of TACACS+ servers to APT actor-controlled infrastructure.,8,True,True
+T1059,Command and Control (C2) Server,TACACS+ (TCP/49) flows to non-approved IPs or any TACACS+ traffic leaving the management VRF.,8,True,True
+T1059.002,Command and Control (C2) Server,"FTP/TFTP flows originating from network devices to unapproved destinations, especially when preceded by on-box PCAP collection activity.",8,True,True
+T1059.003,Command and Control (C2) Server,"Extensive SSH activity against routers, followed by the establishment of both an incoming tunnel and outgoing tunnel—each of which may leverage different protocols.",8,True,True
+T1059.004,Command and Control (C2) Server,Any inbound TCP/57722 should be treated as high-risk if unexpected.,8,True,True
+T1059.005,Command and Control (C2) Server,TCP/57722 (IOS XR sshd_operns) reachability or flows.,8,True,True
+T1059.006,Command and Control (C2) Server,HTTPS/Web UI listeners on non-default high ports (18xxx) reachable from outside the management VRF.,8,True,True
+T1059.007,Command and Control (C2) Server,SSH on high non-default ports with 22x22/xxx22 numbering patterns from non-admin source IPs.,8,True,True
+T1059.008,Command and Control (C2) Server,TCP/57722 listeners on IOS XR platforms (the host Linux sshd_operns service).,8,True,True
+T1059.009,Command and Control (C2) Server,TACACS+ (TCP/49) flows to non-approved IPs or any TACACS+ traffic leaving the management VRF.,8,True,True
+T1059.010,Command and Control (C2) Server,"FTP/TFTP flows originating from network devices to unapproved destinations, especially when preceded by on-box PCAP collection activity.",8,True,True
+T1059.011,Command and Control (C2) Server,"Extensive SSH activity against routers, followed by the establishment of both an incoming tunnel and outgoing tunnel—each of which may leverage different protocols.",8,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,"The APT actors also use a custom SFTP client, which is a Linux binary written in Golang, to transfer encrypted archives from one location to another.",9,True,True
+T1059.002,Command and Control: Data Encrypted/Protected,"The APT actors also use a custom SFTP client, which is a Linux binary written in Golang, to transfer encrypted archives from one location to another.",9,True,True
+T1059.003,Command and Control: Standard Command and Control Server,"The APT actors also use a custom SFTP client, which is a Linux binary written in Golang, to transfer encrypted archives from one location to another.",9,True,True
+T1059.004,Command and Control: Data Exfiltration,The files are prepared for exfiltration.,9,True,True
+T1059.005,Command and Control: Data Exfiltration: Transfer Tools,"The APT actors also use a custom SFTP client, which is a Linux binary written in Golang, to transfer encrypted archives from one location to another.",9,True,True
+T1059.006,Command and Control: Data Exfiltration: Exfiltration Over C2,The files are prepared for exfiltration.,9,True,True
+T1059.007,Command and Control: Data Exfiltration: Exfiltration Over C2,The files are prepared for exfiltration.,9,True,True
+T1059.008,Command and Control: Data Exfiltration: Exfiltration Over C2,The files are prepared for exfiltration.,9,True,True
+T1059.009,Command and Control: Data Exfiltration: Exfiltration Over C2,The files are prepared for exfiltration.,9,True,True
+T1059.010,Command and Control: Data Exfiltration: Exfiltration Over C2,The files are prepared for exfiltration.,9,True,True
+T1059.011,Command and Control: Data Exfiltration: Exfiltration Over C2,The files are prepared for exfiltration.,9,True,True
+T1059.012,Command and Control: Data Exfiltration: Exfiltration Over C2,The files are prepared for exfiltration.,9,True,True
+T1059.001,Command and Control: SFTP,Cmd1 SFTP client,10,True,True
+T1059.002,Command and Control: SFTP,New2 SFTP client,10,True,True
+T1059.003,Command and Control: SFTP,sft SFTP client,10,True,True
+T1210,Exploitation of Public-Facing Application,CVE 2023-20198,10,True,True
+T1210,Exploit Public-Facing Application,"In at least one instance, the APT actors utilized GRE and MPLS tunnels to move data back to China.",11,True,True
+T1021,Remote Services,"An established compromise by these APT actors will likely include recurring, large-scale exfiltration from the compromised network.",11,True,True
+T1210.001,Exploit Public-Facing Application: Web Apps,"In at least one instance, the APT actors utilized GRE and MPLS tunnels to move data back to China.",11,False,True
+T1210.002,Exploit Public-Facing Application: File Transfer,"In at least one instance, the APT actors utilized GRE and MPLS tunnels to move data back to China.",11,False,True
+T1210.003,Exploit Public-Facing Application: Database,"In at least one instance, the APT actors utilized GRE and MPLS tunnels to move data back to China.",11,False,True
+T1210.004,Exploit Public-Facing Application: Email,"In at least one instance, the APT actors utilized GRE and MPLS tunnels to move data back to China.",11,False,True
+T1210.005,Exploit Public-Facing Application: SSH,Use SSHv2 only and disable Telnet.,11,False,True
+T1210.006,Exploit Public-Facing Application: Telnet,Use SSHv2 only and disable Telnet.,11,False,True
+T1210.007,Exploit Public-Facing Application: FTP,"Only use encrypted and authenticated management protocols (e.g., SSH, SFTP/SCP, HTTPS) and disable all others, especially unencrypted protocols (e.g., Telnet, FTP, HTTP).",11,False,True
+T1210.008,Exploit Public-Facing Application: HTTP,"Only use encrypted and authenticated management protocols (e.g., SSH, SFTP/SCP, HTTPS) and disable all others, especially unencrypted protocols (e.g., Telnet, FTP, HTTP).",11,False,True
+T1210.009,Exploit Public-Facing Application: HTTPS,"Only use encrypted and authenticated management protocols (e.g., SSH, SFTP/SCP, HTTPS) and disable all others, especially unencrypted protocols (e.g., Telnet, FTP, HTTP).",11,False,True
+T1210.010,Exploit Public-Facing Application: SFTP/SCP,"Only use encrypted and authenticated management protocols (e.g., SSH, SFTP/SCP, HTTPS) and disable all others, especially unencrypted protocols (e.g., Telnet, FTP, HTTP).",11,False,True
+T1059.001,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.002,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.003,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.004,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.005,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.006,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.007,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.008,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.009,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.010,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.011,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.012,Scheduled Task/Job,Actor tradecraft includes issuing SNMP SETs to make covert configuration changes at scale.,12,True,True
+T1059.001,Scheduled Task/Job,"For IOS XE, run guestshell disable to stop the container.",13,True,True
+T1059.001,Scheduled Task/Job,"For NX-OS, run guestshell disable to stop the container.",13,True,True
+T1059.001,Scheduled Task/Job,Use guestshell destroy to uninstall it and return resources to the system.,13,True,True
+T1059.001,Scheduled Task/Job,Confirm with show guestshell / show iox.,13,True,True
+T1059.001,Scheduled Task/Job,Confirm with show guestshell.,13,True,True
+T1552.004,Abuse Elevation Control to Maintain Elevation,"Enforce AAA command authorization (TACACS+/RADIUS) so only approved roles can run guestshell enable, guestshell run bash (IOS XE), run guestshell (NX-OS), guestshell disable/destroy, chvrf, dohost, or IOx-related commands.",13,True,True
+T1552.004,Abuse Elevation Control to Maintain Elevation,Restrict (re)enabling Guest Shell.,13,True,True
+T1552.004,Abuse Elevation Control to Maintain Elevation,"Restrict egress to only required destinations (e.g., SIEM/AAA/telemetry collectors) with ACLs.",13,True,True
+T1552.004,Abuse Elevation Control to Maintain Elevation,Create alerts for guestshell disable / guestshell destroy and unexpected chvrf / dohost usage.,13,True,True
+T1552.004,Abuse Elevation Control to Maintain Elevation,"Consider Cisco Embedded Event Manager (EEM) policies that snapshot state (running processes, container filesystem, storage listings) when these events occur.",13,True,True
+T1553.003,Create or Modify System Process,"Where supported, disable the IOx subsystem with no iox to prevent container hosting entirely.",13,True,True
+T1553.003,Create or Modify System Process,"Where supported, disable the IOx subsystem with no iox to prevent container hosting entirely.",13,True,True
+T1059.001,Command and Control (C2) Server,Exfiltration infrastructure and associated techniques (Layer 2/Layer 3),14,True,True
+T1059,Command and Control (C2) Server,Exfiltration infrastructure and associated techniques (Layer 2/Layer 3),14,True,True
+T1056,Input Validation,Password and associated techniques used to encrypt exfiltrated data,14,True,False
+T1056.001,Password Policy Weakness,Password and associated techniques used to encrypt exfiltrated data,14,True,False
+T1056.002,Password Policy Weakness,Password and associated techniques used to encrypt exfiltrated data,14,True,False
+T1056.003,Password Policy Weakness,Password and associated techniques used to encrypt exfiltrated data,14,True,False
+T1056.004,Password Policy Weakness,Password and associated techniques used to encrypt exfiltrated data,14,True,False
+T1056.005,Password Policy Weakness,Password and associated techniques used to encrypt exfiltrated data,14,False,False
+T1056.006,Password Policy Weakness,Password and associated techniques used to encrypt exfiltrated data,14,False,False
+T1056.007,Password Policy Weakness,Password and associated techniques used to encrypt exfiltrated data,14,False,False
+T1056.008,Password Policy Weakness,Password and associated techniques used to encrypt exfiltrated data,14,False,False
+T1056.009,Password Policy Weakness,Password and associated techniques used to encrypt exfiltrated data,14,False,False

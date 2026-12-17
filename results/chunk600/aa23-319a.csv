@@ -1,0 +1,61 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom Command and Control Protocol,"Rhysida has predominately been deployed against the education, healthcare, manufacturing, information technology, and government sectors since May 2023.",0,True,True
+T1059,Command and Control,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.002,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.003,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.003,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.003,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.003,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.003,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.003,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.003,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.003,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.003,Command and Control - Data Encrypted,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on victim networks.,0,True,True
+T1059.001,Command and Control Server Infrastructure,Rhysida actors have been observed leveraging external-facing remote services to initially access and persist within a network.,1,True,True
+T1059,Command and Control,Rhysida actors have also used Gootloader malware at times for initial access.,1,True,False
+T1021,Remote Services,"Remote services, such as virtual private networks (VPNs), allow users to connect to internal enterprise network resources from external locations.",1,True,True
+T1071,Application Layer Protocol,Rhysida actors have commonly been observed authenticating to internal VPN access points with compromised valid credentials.,1,True,False
+T1055,Web Shell,This was considered anomalous due to the baseline of normal activity for the compromised user and system.,1,True,True
+T1055.003,Web Shell: PowerShell,"In one instance of using compromised credentials, actors leveraged net commands within PowerShell to identify logged-in users and perform reconnaissance on network accounts within the victim environment.",1,True,True
+T1055.002,Web Shell: RDP,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,1,True,True
+T1055.001,Web Shell: Net,"Ipconfig, whoami, nltest, and several net commands have been used to enumerate victim environments and gather information about domains.",1,True,False
+T1055.003,Web Shell: PowerShell,The following commands were not performed in the exact order listed.,1,True,True
+T1055.002,Web Shell: RDP,The following commands were not performed in the exact order listed.,1,True,True
+T1055.001,Web Shell: Net,The following commands were not performed in the exact order listed.,1,True,True
+T1055.003,Web Shell: PowerShell,net user [username] /domain,1,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,Rhysida actors heavily leveraged this tool for lateral movement and remote execution.,2,True,True
+T1059.002,Command and Control: Standard Command and Control Protocol,Rhysida actors used this tool to extract and dump the NTDS.dit database from the domain controller containing hashes for all Active Directory (AD) users.,2,True,True
+T1059.003,Command and Control: Standard Command and Control Protocol,"Rhysida actors used this tool to clear a significant number of Windows event logs, including system, application, and security logs.",2,True,False
+T1059.004,Command and Control: Standard Command and Control Protocol,Review of PowerShell event logs identified Rhysida actors using this tool to conduct additional reconnaissance-based commands and harvest credentials.,2,True,True
+T1059.005,Command and Control: Standard Command and Control Protocol,Rhysida actors deployed these tools and scripts to assist system and network-wide encryption.,2,True,True
+T1059.006,Command and Control: Standard Command and Control Protocol,Rhysida actors created two folders in the C:\,2,True,True
+T1059.007,Command and Control: Standard Command and Control Protocol,"The in folder contained file names in accordance with host names on the victim’s network, likely imported through a scanning tool.",2,True,True
+T1059.008,Command and Control: Standard Command and Control Protocol,The out folder contained various files listed in Table 2 below.,2,True,True
+T1059.009,Command and Control: Standard Command and Control Protocol,Rhysida actors used this tool to extract credentials and other confidential information from a system.,2,True,False
+T1059.010,Command and Control: Standard Command and Control Protocol,Rhysida actors used this tool to extract and dump the NTDS.dit database from the domain controller containing hashes for all Active Directory (AD) users.,2,True,True
+T1059.011,Command and Control: Standard Command and Control Protocol,"Rhysida actors used this tool to clear a significant number of Windows event logs, including system, application, and security logs.",2,True,False
+T1059.012,Command and Control: Standard Command and Control Protocol,Review of PowerShell event logs identified Rhysida actors using this tool to conduct additional reconnaissance-based commands and harvest credentials.,2,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059,Command and Control,"Following encryption, a PowerShell command deletes the binary from the network using a hidden command window.",3,True,False
+T1059.002,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.003,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.004,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.005,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.006,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.007,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.008,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.009,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.010,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.011,Command and Control - Data Encoded in Command,"The Rhysida encryptor allows arguments -d (select a directory) and -sr (file deletion), defined by the authors of the code as parseOptions.",3,True,True
+T1059.001,Command and Control (C2) Server,hxxps[:]//oij89jiiuguygh.blob.core.windows[.]net/,4,True,True
+T1059.001,Command and Control (C2) Server,hxxps[:]//e57thgdfge.blob.core.windows[.]net/,4,True,True
+T1059.002,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,4,True,True
+T1059.002,Command and Control (C2) Server,776c5589[.]schedule[.]newhomessection[.]com,4,True,True
+T1059.003,Command and Control (C2) Server,StorageExplorer- windows-x64.exe,4,True,True
+T1059.003,Command and Control (C2) Server,StorageExplorer- windows-x64.exe,4,True,True
+T1059.003,Command and Control (C2) Server,StorageExplorer- windows-x64.exe,4,True,True
+T1059.003,Command and Control (C2) Server,StorageExplorer- windows-x64.exe,4,True,True
+T1059.003,Command and Control (C2) Server,StorageExplorer- windows-x64.exe,4,True,True
+T1059.003,Command and Control (C2) Server,StorageExplorer- windows-x64.exe,4,True,True
+T1059.003,Command and Control (C2) Server,StorageExplorer- windows-x64.exe,4,True,True
+T1059.003,Command and Control (C2) Server,StorageExplorer- windows-x64.exe,4,True,True
