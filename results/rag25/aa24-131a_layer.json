@@ -1,0 +1,360 @@
+{
+  "name": "aa24-131a: AI vs CISA (rag25)",
+  "versions": {
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Green = both, orange = AI only, gray = missed by AI",
+  "techniques": [
+    {
+      "techniqueID": "T1003.006",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1020",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates use RClone to facilitate data exfiltration prior to encryption.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: ScreenConnect Remote support, access, and meeting software that allows users to control devices remotely over the internet.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: SoftPerfect A network scanner (netscan.exe) used to ping computers, scan ports, discover shared folders, and retrieve information about network devices via Windows Management Instrumentation (WMI), Simple Network Management Protocol (SNMP), HTTP, Secure Shell (SSH) and PowerShell.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1036",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1046",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: SoftPerfect A network scanner (netscan.exe) used to ping computers, scan ports, discover shared folders, and retrieve information about network devices via Windows Management Instrumentation (WMI), Simple Network Management Protocol (SNMP), HTTP, Secure Shell (SSH) and PowerShell.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In some instances, affiliates have been observed abusing valid credentials",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1056.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1068",
+      "color": "#66bb6a",
+      "comment": "AI and CISA. Evidence: Black Basta affiliates have also exploited ZeroLogon (CVE-2020-1472 [CWE- 330]), NoPac (CVE-2021-42278 [CWE-20] and CVE-2021-42287 [CWE-269]), and PrintNightmare (CVE- 2021-34527 [CWE-269]) vulnerabilities for local and Windows Active Domain privilege escalation",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1071.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: WinSCP Windows Secure Copy is a free and open source SSH File Transfer Protocol, File Transfer Protocol, WebDAV, Amazon S3, and secure copy protocol client.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1078.003",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1105",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates have used it to transfer data from a compromised network to actor-controlled accounts.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1114",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In May 2024, Black Basta affiliates launched a social engineering campaign in which targeted users were sent a large volume of spam email, often from legitimate sources like website registrations, email subscriptions, and other marketing content.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1133",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: ScreenConnect Remote support, access, and meeting software that allows users to control devices remotely over the internet.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1135",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: SoftPerfect A network scanner (netscan.exe) used to ping computers, scan ports, discover shared folders, and retrieve information about network devices via Windows Management Instrumentation (WMI), Simple Network Management Protocol (SNMP), HTTP, Secure Shell (SSH) and PowerShell.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1190",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1197",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: utility that manages downloads/uploads between a client and server by using the Background Intelligent Transfer Service (BITS) to perform asynchronous file transfers.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1204",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1210",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates have used it to assist with lateral movement and file execution.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1212",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Starting in February 2024, Black Basta affiliates began exploiting ConnectWise vulnerability CVE-2024-1709",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1218.005",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Update November 8, 2024: Recent techniques include email bombing\u2014a tactic used to send a large volume of spam emails\u2014to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1218.007",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Cybersecurity researchers have observed affiliates conducting reconnaissance using utilities with innocuous file names such as Intel or Dell, left in the root drive C:",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1486",
+      "color": "#66bb6a",
+      "comment": "AI and CISA. Evidence: Black Basta affiliates employ a double-extortion model, both encrypting systems and exfiltrating data.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1490",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1505.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In October 2024, this social engineering campaign incorporated the use of Microsoft Teams to contact victims. Black Basta affiliated operators would message the victims from legitimate Microsoft Teams accounts from external organizations, posing as technical support to resolve the email spam issues.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1518.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1554",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Mimikatz A tool that allows users to view and save authentication credentials such as Kerberos tickets. Black Basta affiliates have used it to aid in privilege escalation.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1556.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates have also exploited ZeroLogon (CVE-2020-1472 [CWE- 330]), NoPac (CVE-2021-42278 [CWE-20] and CVE-2021-42287 [CWE-269]), and PrintNightmare (CVE- 2021-34527 [CWE-269]) vulnerabilities for local and Windows Active Domain privilege escalation",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1557.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Update November 8, 2024: Recent techniques include email bombing\u2014a tactic used to send a large volume of spam emails\u2014to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1558.004",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates have also exploited ZeroLogon (CVE-2020-1472 [CWE- 330]), NoPac (CVE-2021-42278 [CWE-20] and CVE-2021-42287 [CWE-269]), and PrintNightmare (CVE- 2021-34527 [CWE-269]) vulnerabilities for local and Windows Active Domain privilege escalation",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1562.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1566",
+      "color": "#66bb6a",
+      "comment": "AI and CISA. Evidence: Black Basta affiliates use common initial access techniques\u2014such as phishing and exploiting known vulnerabilities\u2014",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1566.004",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1570",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Cobalt Strike A penetration testing tool used by security professions to test the security of networks and systems. Black Basta affiliates have used it to assist with lateral movement and file execution.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1586.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Update November 8, 2024: Recent techniques include email bombing\u2014a tactic used to send a large volume of spam emails\u2014to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1587.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates employ a double-extortion model, both encrypting systems and exfiltrating data.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1589.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates use credential scraping tools like Mimikatz for privilege escalation.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1590",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1590.006",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1591.004",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Ransom notes do not generally include an initial ransom demand or payment instructions. Instead, the notes provide victims with a unique code and instructs them to contact the ransomware group via a .onion URL (reachable through the Tor browser).",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1592",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1592.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The Federal Bureau of Investigation (FBI), Cybersecurity and Infrastructure Security Agency (CISA), Department of Health and Human Services (HHS), and Multi-State Information Sharing and Analysis Center (MS-ISAC) (hereafter referred to as the authoring organizations) are releasing this joint CSA to",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1592.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1592.003",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1593",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1596",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1596.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Note: Updates to this advisory, originally published May 10, 2024, include: \uf0a7 November 8, 2024: The advisory was updated to reflect new TTPs employed by Black Basta affiliates, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1597.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1597.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Note: This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1608.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Ransom notes do not generally include an initial ransom demand or payment instructions. Instead, the notes provide victims with a unique code and instructs them to contact the ransomware group via a .onion URL (reachable through the Tor browser).",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1608.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In October 2024, this social engineering campaign incorporated the use of Microsoft Teams to contact victims. Black Basta affiliated operators would message the victims from legitimate Microsoft Teams accounts from external organizations, posing as technical support to resolve the email spam issues.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1650",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Black Basta affiliates primarily use spearphishing to obtain initial access.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1654",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Cybersecurity researchers have observed affiliates conducting reconnaissance using utilities with innocuous file names such as Intel or Dell, left in the root drive C:",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1659",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Update November 8, 2024: Recent techniques include email bombing\u2014a tactic used to send a large volume of spam emails\u2014to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.",
+      "showSubtechniques": true
+    }
+  ],
+  "legendItems": [
+    {
+      "label": "AI and CISA",
+      "color": "#66bb6a"
+    },
+    {
+      "label": "AI only",
+      "color": "#ffa726"
+    },
+    {
+      "label": "Missed by AI",
+      "color": "#bdbdbd"
+    }
+  ]
+}
