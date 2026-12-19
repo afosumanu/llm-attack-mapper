@@ -51,7 +51,7 @@ Everything runs locally on a laptop with Ollama. No data leaves the machine, and
  
 ## Where it works and where it fails
  
-| Best report: AA24-038A (Volt Typhoon) | Worst report: AA26-237A ([title from reports.csv]) |
+| Best report: AA24-038A (Volt Typhoon) | Worst report: AA26-237A (A Tale of Two SOCs) |
 | --- | --- |
 | ![AA24-038A heatmap](docs/navigator_aa24-038a.svg) | ![AA26-237A heatmap](docs/navigator_aa26-237a.svg) |
 | Strict F1 0.288: found 20 of 66 techniques | Strict F1 0.051: found 2 of 25 techniques, with 52 wrong answers |
