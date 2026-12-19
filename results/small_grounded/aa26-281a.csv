@@ -1,0 +1,6 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Disable unused services and ports,"Disable unused services and ports, such as automatic configuration, remote access, or file sharing protocols.",1,True,True
+T1071.001,"Implement identity, credential, and access management (ICAM)","Implement identity, credential, and access management (ICAM) policies, and then require multifactor authentication (MFA) for services (to the extent possible).",1,True,True
+T1001.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,True,True
+T1003.001,Reconnaissance,Analysis of these servers revealed victim domains and subdomains that hosted the SoftEther connections:,6,True,True
+T1059.001,Data Exfiltration,The threat actors collect account credentials and exfiltrate victim email data from on-,7,True,True

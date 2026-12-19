@@ -1,0 +1,4 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1003.001,Data Exfiltration,"The authoring agencies observed Iranian-affiliated APT actors using configuration software—such as Rockwell Automation’s Studio 5000 Logix Designer, Schneider Electric’s EcoStruxure Control Expert, and Siemens’ Totally Integrated Automation (TIA) Portal—on leased, third-party hosted infrastructure",5,True,True
+T1003.002,Data Exfiltration,to exfiltrate device project files from PLC devices to threat-actor-controlled infrastructure,5,True,True
+T1003.003,Data Exfiltration,"The authoring agencies observed Iranian-affiliated APT actors using configuration software—such as Rockwell Automation’s Studio 5000 Logix Designer, Schneider Electric’s EcoStruxure Control Expert, and Siemens’ Totally Integrated Automation (TIA) Portal—on leased, third-party hosted infrastructure",5,True,True

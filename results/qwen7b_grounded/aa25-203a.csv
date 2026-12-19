@@ -1,0 +1,13 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1036.001,Remote Services: Remote Desktop Protocol (RDP),"Based on FBI investigations, the fake Google Chrome browser executable functions as a remote access trojan (RAT) designed to execute a PowerShell script that drops a file into the Windows Startup folder.",2,True,True
+T1082,Command and Scripting Interpreter,Command and Control FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC. Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands. ,3,True,True
+T1003,Credential Access,"FBI observed that once Interlock actors establish remote control of a compromised system, they use a series of PowerShell commands to download a credential stealer (cht.exe) and keylogger binary (klg.dll) . According to open source reporting, the credential stealer collects login information and  ",3,True,True
+T1110,Remote Services,Interlock actors leverage compromised credentials and Remote Desktop Protocol (RDP) [10 to move between systems.,4,True,True
+T1059.001,Use of Encrypted Communication,instructions to contact the ransomware actors via a .onion URL.,5,True,True
+T1110,Tunneling,instructions to contact the ransomware actors via a .onion URL.,5,True,True
+T1059.002,Use of Encrypted Tunneling,instructions to contact the ransomware actors via a .onion URL.,5,True,True
+T1210,Remote Services,Interlock actors to obtain remote access and maintain persistence.,5,True,True
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,"Windows Console Host (conhost.exe) manages the user interface for command-line applications in Windows, including Command Prompt and PowerShell.",6,True,True
+T1003.002,Exfiltration Over Alternative Protocol: FTP,"WinSCP A free and open source SSH File Transfer Protocol (FTP), WebDAV, Amazon S3, and secure copy protocol client. Leveraged",6,True,True
+T1497,Proxy,"malicious payloads, and act as a proxy tool to the actors’ C2 servers.",6,True,True
+T1486,Ransom,Encryptor e86bb8361c436be94b0901e5b39db9b6666134f23cce1e5581421c2981405cb1 Encryptor c733d85f445004c9d6918f7c09a1e0d38a8f3b37ad825cd544b865dba36a1ba6 Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,6,True,True

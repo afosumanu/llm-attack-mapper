@@ -1,0 +1,6 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1003.002,Credential Access - Credential Dumping,Gunra actors accessed the SSL-VPN administrative web console and identified an unused account that had access to both the internet-facing and internal corporate networks.,4,True,True
+T1021.001,Execution - Windows API,"The binary uses the FindFirstFileW/FindNextFileW API calls to enumerate files and directories on all accessible drive letters (A through Z), enabling comprehensive traversal of the file system prior to encryption of victim data.",4,True,True
+T1003.003,Pass-the-Hash,This enabled pass-the-hash or pass-the-ticket attacks for lateral movement into other privileged systems.,5,True,True
+T1003.001,Pass-the-Ticket,This enabled pass-the-hash or pass-the-ticket attacks for lateral movement into other privileged systems.,5,True,True
+T1059.001,Scheduled Task,"forticloud-sync CVE-2024-55591 and CVE-2025-24472 allow threat actors to exploit scheduled tasks on vulnerable FortiOS firewall devices to create a new, malicious persistent user forticloud-sync with super user privileges and a hard-coded password.",10,True,True

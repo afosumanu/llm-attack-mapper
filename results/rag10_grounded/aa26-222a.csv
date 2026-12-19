@@ -1,0 +1,36 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1593,Search Open Websites/Domains,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1596.002,WHOIS,"This document is distributed as TLP:CLEAR. Disclosure is not limited. Sources may use TLP:CLEAR when information carries minimal or no forseeable risk of misuse, in accordance with applicable rules and procedures for public release.",0,True,True
+T1584.008,Network Devices,"Persistence, Privilege Escalation, Lateral Movement, and Command and Control ....................................... 6",1,True,True
+T1599,Network Boundary Bridging,Segment networks to restrict lateral movement from an initially compromised device to other systems in the organization.,1,True,True
+T1486,Data Encrypted for Impact,"stored in a physically separate, segmented location to ensure recoverability without ransom payment.",1,True,True
+T1608.001,Upload Malware,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1531,Account Access Removal,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1659,Content Injection,"Gunra actors demand ransom via a customized, Tor-based negotiation portal",2,True,True
+T1587.004,Exploits,The FBI observed exploits based on the following Common Vulnerabilities and Exposures (CVEs):  CVE-2024-55591 [CWE-288: Authentication Bypass Using an Alternate Path or Channel]: Authentication,3,True,True
+T1558.004,AS-REP Roasting,"The actors pivoted to multiple critical systems, including the VDI authentication web server, the internal Active Directory (AD) server, and virtual desktops assigned to IT personnel.",4,True,True
+T1558.003,Kerberoasting,"The actors pivoted to multiple critical systems, including the VDI authentication web server, the internal Active Directory (AD) server, and virtual desktops assigned to IT personnel.",4,True,True
+T1558.003,Kerberoasting,Gunra actors accessed the SSL-VPN administrative web console and identified an unused account that had access to both the internet-facing and internal corporate networks.,4,True,True
+T1003,OS Credential Dumping,observed multiple instances of Gunra actors using secretsdump.py (another Impacket library) to conduct OS credential dumping against compromised domain controllers to extract password hashes of user accounts from the NT Directory Services (NTDS) file.,5,True,True
+T1552.001,Credentials In Files,"The actors then used stolen session cookies to conduct session hijacking , impersonating legitimate users to gain access to the internal network.",5,True,True
+T1212,Exploitation for Credential Access,The actors accessed a Hiware system access control server via SSH from a compromised virtual desktop and stole a symmetric encryption key stored on the server.,5,True,True
+T1556.001,Domain Controller Authentication,observed multiple instances of Gunra actors using secretsdump.py (another Impacket library) to conduct OS credential dumping against compromised domain controllers to extract password hashes of user accounts from the NT Directory Services (NTDS) file.,5,True,True
+T1078,Valid Accounts,"The actors then used stolen session cookies to conduct session hijacking , impersonating legitimate users to gain access to the internal network.",5,True,True
+T1056.001,Keylogging,"For one victim, Gunra actors manipulated the network traffic control functionality of an SSL-VPN appliance to collect credentials and session information transmitted by users authenticating to a corporate VDI authentication portal ",5,True,True
+T1552,Unsecured Credentials,The actors accessed a Hiware system access control server via SSH from a compromised virtual desktop and stole a symmetric encryption key stored on the server.,5,True,True
+T1110.002,Password Cracking,The stolen key enabled the actors to decrypt passwords for enterprise server accounts stored within the database and perform credential dumping of credentials associated with all enterprise servers ,5,True,True
+T1027,Obfuscated Files or Information,"The FBI observed several common open source tools on Gunra infrastructure that Gunra actors use to facilitate collection and exfiltration of data, including 7-Zip, RClone, and FileZilla",6,True,True
+T1027.015,Compression,The binary also contains logic to prevent encryption of the ransom notes (R3ADM3.txt) and re-encryption of already encrypted files (.ENCRT).,7,True,True
+T1070.004,File Deletion,deleted backup and archived data stored on backup infrastructure at both the primary data center and disaster recovery center before and after the ransomware deployment,8,True,True
+T1039,Data from Network Shared Drive,deleted backup and archived data stored on backup infrastructure at both the primary data center and disaster recovery center before and after the ransomware deployment,8,True,True
+T1518.002,Backup Software Discovery,deleted backup and archived data stored on backup infrastructure at both the primary data center and disaster recovery center before and after the ransomware deployment,8,True,True
+T1587.001,Malware,Gunra ransomware actors,8,True,True
+T1119,Automated Collection,Gunra actor s deleted backup and archived data stored on backup infrastructure at both the primary data center and disaster recovery center before and after the ransomware deployment,8,True,True
+T1558.003,Kerberoasting,"Impacket Suite of networking utilities, including smbclient, psexec, secretsdump, etc. Gunra utilized several tools from this suite.",9,True,True
+T1558.004,AS-REP Roasting,"Impacket Suite of networking utilities, including smbclient, psexec, secretsdump, etc. Gunra utilized several tools from this suite.",9,True,True
+T1654,Log Enumeration,"Impacket Suite of networking utilities, including smbclient, psexec, secretsdump, etc. Gunra utilized several tools from this suite.",9,True,True
+T1557.001,Name Resolution Poisoning and SMB Relay,"Impacket Suite of networking utilities, including smbclient, psexec, secretsdump, etc. Gunra utilized several tools from this suite.",9,True,True
+T1595.001,Scanning IP Blocks,Table 2 lists IP addresses and domains associated with Gunra ransomware infrastructure since early 2025.,9,True,True
+T1558,Steal or Forge Kerberos Tickets,"Impacket Suite of networking utilities, including smbclient, psexec, secretsdump, etc. Gunra utilized several tools from this suite.",9,True,True
+T1078.001,Valid Accounts,"allow threat actors to exploit scheduled tasks on vulnerable FortiOS firewall devices to create a new, malicious persistent user forticloud-sync with super user privileges and a hard-coded password.",10,True,True
+T1136.001,Create Account,"create a new, malicious persistent user forticloud-sync with super user privileges and a hard-coded password.",10,True,True

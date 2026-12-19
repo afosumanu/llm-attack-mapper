@@ -1,0 +1,58 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Software Component,"It also lists additional tools for network enumeration, persistence, and stealth, including detailed PowerShell obfuscation techniques and command-and-control utilities.",0,True,True
+T1059,Command and Control,"It also lists additional tools for network enumeration, persistence, and stealth, including detailed PowerShell obfuscation techniques and command-and-control utilities.",0,True,True
+T1210,Exploit Public-Facing Service,It describes Medusa’s opportunistic targeting and use of Interactsh URLs for exploit verification.,0,True,True
+T1053,Scheduled Task/Job,"It also lists additional tools for network enumeration, persistence, and stealth, including detailed PowerShell obfuscation techniques and command-and-control utilities.",0,True,True
+T1056,API Hooking,"It also lists additional tools for network enumeration, persistence, and stealth, including detailed PowerShell obfuscation techniques and command-and-control utilities.",0,True,True
+T1057,Boot or System Services,"It also lists additional tools for network enumeration, persistence, and stealth, including detailed PowerShell obfuscation techniques and command-and-control utilities.",0,True,True
+T1059,Command and Control,"It also lists additional tools for network enumeration, persistence, and stealth, including detailed PowerShell obfuscation techniques and command-and-control utilities.",0,True,True
+T1071,Application Layer Protocol,It describes Medusa’s opportunistic targeting and use of Interactsh URLs for exploit verification.,0,True,True
+T1071.001,Protocol Encryption,It describes Medusa’s opportunistic targeting and use of Interactsh URLs for exploit verification.,0,True,True
+T1071.002,Protocol Tunneling,It describes Medusa’s opportunistic targeting and use of Interactsh URLs for exploit verification.,0,True,True
+T1210,Exploit Public-Facing Service,It describes Medusa’s opportunistic targeting and use of Interactsh URLs for exploit verification.,0,True,True
+T1059.001,Command and Control Server,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,1,True,True
+T1059,Command and Control,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,1,True,True
+T1059.002,Scheduled Task/Job,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,1,True,True
+T1059.003,Scheduled Task/Job,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,1,True,True
+T1059.004,Scheduled Task/Job,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,1,True,True
+T1059.005,Scheduled Task/Job,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,1,True,True
+T1059.006,Scheduled Task/Job,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,1,True,True
+T1059.007,Scheduled Task/Job,Medusa actors use a double-extortion model where they encrypt victim data and threaten to publicly release exfiltrated data if a ransom is not paid.,1,True,True
+T1059.001,Command and Control Server Infrastructure,Medusa actors make use of Interactsh dynamic URLs to verify successful exploitation.,2,True,True
+T1059,Command and Control,"Medusa actors use living off the land (LOTL) techniques and legitimate tools, such as Advanced IP Scanner and SoftPerfect Network Scanner for initial user, system, and network enumeration.",2,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,"The obfuscated base64 PowerShell payload is identical to powerfun.ps1, a publicly available stager script that can create either a reverse or bind shell over Transport Layer Security (TLS) to load additional modules.",3,True,True
+T1059.002,Command and Control: Data Encrypted,"In the bind shell, the script awaits a connection on local port 443 and initiates a connection to a remote port 443 in the reverse shell.",3,True,True
+T1059.004,Command and Control: Data Encrypted,"Medusa actors place tooling, such as Rclone, in pre-existing Windows Defender excluded folders for stealth.",3,True,True
+T1059.005,Command and Control: Data Encrypted,FBI has observed Medusa actors using the following tools to support command and control (C2) and stealth:,3,True,True
+T1059.006,Command and Control: Data Encrypted,FBI has also observed Medusa actors using:,3,True,True
+T1059.007,Command and Control: Data Encrypted,Nezha o An operations and maintenance server monitoring tool used to allow backdoor visibility to compromised hosts from the threat actor’s machine.,3,True,True
+T1059.008,Command and Control: Data Encrypted,"MeshAgent o MeshAgent, the MeshCentral endpoint agent, connects remote devices to allow threat actors to remotely manage the machine.",3,True,True
+T1059.009,Command and Control: Data Encrypted,Apache/PHP Web Shell o file_save.php executes the contents of a POST request sent to /file_save on a victim web server.,3,True,True
+T1059.010,Command and Control: Data Encrypted,Bash Reverse Shell o Use of native Linux commands to create a reverse Transmission Control Protocol (TCP) connection to threat actor infrastructure:,3,True,True
+T1059.011,Command and Control: Data Encrypted,GSocket o Also known as Global Socket or gs-netcat. o Allows workstations on different private networks to connect and bypass firewalls.,3,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,Execute remote shell commands using cmd /c.,4,True,True
+T1059.003,Command and Control: Standard Command and Control Protocol,scripts on the current machine to the remote machine and execute it with system-level privileges (-s).,4,True,True
+T1059.004,Command and Control: Standard Command and Control Protocol,Execute remote shell commands using cmd /c.,4,True,True
+T1059.006,Command and Control: Standard Command and Control Protocol,scripts on the current machine to the remote machine and execute it with system-level privileges (-s).,4,True,True
+T1059.007,Command and Control: Standard Command and Control Protocol,Execute remote shell commands using cmd /c.,4,True,True
+T1059.009,Command and Control: Standard Command and Control Protocol,scripts on the current machine to the remote machine and execute it with system-level privileges (-s).,4,True,True
+T1059.010,Command and Control: Standard Command and Control Protocol,Execute remote shell commands using cmd /c.,4,True,True
+T1059.012,Command and Control: Standard Command and Control Protocol,scripts on the current machine to the remote machine and execute it with system-level privileges (-s).,4,True,True
+T1059,Command and Control,Medusa actors use the threat of posting victims as negotiation leverage.,5,True,True
+T1059.002,Command and Control - Data Encrypted,"The process gaze.exe terminates all services related to backups, security, databases, communication, file sharing, and websites, and then deletes shadow copies and encrypts files with AES-256 before dropping the ransom note.",5,True,True
+T1059.003,Command and Control - Data Encrypted,"Medusa actors offer a “lower rate” for quick payments, stating that discounts will expire after an arbitrary amount of time.",5,True,True
+T1059.004,Command and Control - Data Encrypted,Medusa actors research victim financial details and base their demands on publicly posted revenue.,5,True,True
+T1059.005,Command and Control - Data Encrypted,Medusa actors claim to remove the victim’s information from the site.,5,True,True
+T1059.007,Command and Control - Data Encrypted,"Victims can pay $10,000 USD in cryptocurrency to add a day to the countdown timer.",5,True,True
+T1059.008,Command and Control - Data Encrypted,Medusa actors generally request payment in Bitcoin but may demand payment in other cryptocurrencies.,5,True,True
+T1059.010,Command and Control - Data Encrypted,Medusa actors post ransom demands on the leak site with direct hyperlinks to Medusa-affiliated cryptocurrency wallets and claimed number of views.,5,True,True
+T1059.011,Command and Control - Data Encrypted,Medusa actors use the threat of posting victims as negotiation leverage.,5,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (Mullvad VPN) 155.2.215[.]69,6,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session 185.238.231[.]98,6,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (ExpressVPN) 37.221.66[.]239,6,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (ExpressVPN) 185.238.231[.]77,6,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (ExpressVPN) 185.238.231[.]85,6,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP used to access BeyondTrust session (ExpressVPN) 85.155.186[.]121,6,True,True
+T1059.001,Command and Control (C2) Server,IP Address IP associated with SimpleHelp session http//45.61.150[.]9 4:8000/storm[.]exe URL,6,True,True
+T1059.002,Command and Control (C2) Server,IP Address Bash TCP reverse shell destination 185.135.86[.]185,6,True,True
+T1059.003,Command and Control (C2) Server,IP Address IP associated with SimpleHelp session 83.138.53[.]139,6,True,True

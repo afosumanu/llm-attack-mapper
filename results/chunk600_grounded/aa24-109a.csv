@@ -1,0 +1,43 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom Command and Control Protocol,"In April 2023, following an initial focus on Windows systems, Akira threat actors deployed a Linux variant targeting VMware Elastic Sky X Integrated (ESXi) virtual machines (VMs).",0,True,True
+T1059.002,Command and Control - Data Encrypted,"Akira ransomware threat actors are associated with other groups known as Storm-1567, Howling Scorpius, Punk Spider, and Gold Sahara, and may have connections to the defunct Conti ransomware group.",0,True,True
+T1059.003,Command and Control - Valid Accounts,"Akira threat actors primarily target small- and medium-sized businesses, but have also impacted larger organizations across various sectors.",0,True,True
+T1059,Command and Control,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,1,True,True
+T1210,Exploit Public-Facing Application,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,1,True,True
+T1212,Exploit Use of Outdated or Unpatched Software,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,1,True,True
+T1021,Remote Services,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,1,True,True
+T1056,Input Validation,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,1,True,True
+T1052,Input Capture,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,1,True,True
+T1053,Spoofing Identifiers,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,1,True,True
+T1055,Invalid Certificates,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,1,True,True
+T1056,Input Validation,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,1,True,True
+T1059.001,Brute Force,"VPN credentials, potentially by using initial access brokers or brute-forcing VPN endpoints",2,True,True
+T1059.002,Password Spraying,"Akira threat actors deploy password spraying techniques, using tools such as SharpDomainSpray to gain access to account credentials",2,True,True
+T1210,Exploit Public-Facing Application,Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn,3,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,"The Akira_v2 encryptor also adds a layer of protection, using the Build ID as a run condition to hinder dynamic analysis.",4,True,True
+T1059,Command and Control,"The Akira_v2 encryptor also adds a layer of protection, using the Build ID as a run condition to hinder dynamic analysis.",4,True,True
+T1059.002,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1059.003,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1059.004,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1059.005,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1059.006,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1059.007,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1059.008,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1059.009,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1059.010,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1059.011,Command and Control: Data Encrypted/Hidden,"After encryption, the Linux ESXi variant may include the file extension akiranew or an added file named akiranew.txt as a ransom note in directories where files were encrypted with the new nomenclature.",4,True,True
+T1053,Spoofing - Taint Analysis,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,5,True,True
+T1053,Spoofing - Taint Analysis,MEGA A cloud storage utility used by Akira threat actors as the destination for exfiltrated data.,5,True,True
+T1053,Spoofing - Taint Analysis,"CLOUDFLARED A legitimate, publicly available command-line client for Cloudflare Tunnel, a tunneling daemon that serves as a proxy for traffic from the Cloudflare network to the endpoints.",5,True,True
+T1059.001,Command and Control (C2) Server,VeeamHax.exe aaa6041912a6ba3cf167ecdb90a434a62feaf08639c59705847706b9f492015d Plaintext credential leaking tool. Veeam-Get- Creds.ps1,6,True,True
+T1059.002,Command and Control (C2) Server,PowershellKerberos TicketDumper 5e1e3bf6999126ae4aa52146280fdb913912632e8 bac4f54e98c58821a307d32 Kerberos ticket dumping tool from Local Security Authority (LSA) cache.,6,True,True
+T1059.003,Command and Control (C2) Server,Ladon.exe 58359209e215a9fc0dafd14039121398559790dba 9aa2398c457348ee1cb8a4d Akira ransomware file.,6,True,True
+T1059.004,Command and Control (C2) Server,qKtul.vbs cf3465d7e49b609defa1e2b6cfcc86ffa30c72246cb2744dbf50736c5f3d74d5 VBScript used by Akira ransomware.,6,True,True
+T1059.005,Command and Control (C2) Server,s64.dll 58afef43cec0ee7a2fbfd9cdd5b71f55f971672d5e523a400b82b98c752ca5b7 Backdoor.,6,True,True
+T1059.006,Command and Control (C2) Server,w.exe bfd5fc6cd3dea74738ac7025fa14ea844f400708df2293572796568f65bd6b61 Encryptor.,6,True,True
+T1059.007,Command and Control (C2) Server,1.bat 8e12c8eb39cec9a414b56a36acbcc1a5b31dc96a38bc668138a00f94f7c26ea5 Encryptor launcher.,6,True,True
+T1059.008,Command and Control (C2) Server,2.exe 4DC9F9684F715F50946E85557B82AF80FCB45576EFAD47EEE1BF054C15E570F0 Malicious artifact.,6,True,True
+T1059.009,Command and Control (C2) Server,"akira.exe, win.exe 7266e2afb5c70788c018d684698b0940eded4cb863f2b33f4edd31b59d1eab1d Ransomware.",6,True,True
+T1059.010,Command and Control (C2) Server,w.exe c0f706ff43936c1bb19db4f39b11129c3fc8ddafbd159852475ef99a246b2f79 Akira ransomware.,6,True,True
+T1059.011,Command and Control (C2) Server,File.exe 3a25d3f82651567e5760e48ad06c9f6caab4f9fdc071e98919163b3a71e67168 Malicious artifact.,6,True,True
+T1059.012,Command and Control (C2) Server,win_locker.exe CFA209D56E296C40B32815270060E539963D68CDA3285C5F393C97EB3C960D37 Encryptor executable.,6,True,True

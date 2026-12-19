@@ -1,0 +1,30 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control: Software Component,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers, while establishing persistence through VPN software and exfiltrating emails and credentials using scripts.",0,True,True
+T1059,Command and Control,"These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers, while establishing persistence through VPN software and exfiltrating emails and credentials using scripts.",0,True,True
+T1056,Input Capture,exfiltrating emails and credentials using scripts,0,True,True
+T1052,Input Validation Error,cross-site scripting attacks,0,True,True
+T1053,Spoofing: Credential,password spraying,0,True,True
+T1057,Bootkit,establishing persistence through VPN software,0,True,True
+T1059.001,Command and Control (C2) Server,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",1,True,True
+T1059,Command and Control (C2) Server,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",1,True,True
+T1102,Web Service,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",1,True,True
+T1210,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",1,True,True
+T1056,Input Capture,"When executed on a vulnerable website running JavaScript, this payload modifies webpage content to display username and password fields, facilitating user credential harvesting",2,True,True
+T1190,Exfiltration Over Command and Control Channel,The .zip file’s contents originate from encoded bytes within the XSS payload and contain the executable file live700_v1.exe.,2,True,True
+T1052,Input Validation Error,The threat actors attempt to enumerate PHP and ASP (.NET) pages,2,True,True
+T1190,Exfiltration Over Command and Control Channel,The .zip file’s contents originate from encoded bytes within the XSS payload and contain the executable file live700_v1.exe.,2,True,True
+T1059.004,Command and Control (C2) Server,The threat actors stored the SoftEther program directly on the server.,3,True,True
+T1059.005,Command and Control (C2) Server,The threat actors use SoftEther to maintain persistent remote access to victim devices to enable data exfiltration.,3,True,True
+T1059.006,Command and Control (C2) Server,"The threat actors also accessed other targets, including cybersecurity websites, connected to these hubs.",3,True,True
+T1059.001,Command and Control (C2) Server,"the bot was natcloudservice[.]com, and the domain communicated with https://natcloudservice[.]com/ews and upl.natcloudservice[.]com/ews",4,True,True
+T1059.002,Programmable Proxy,The PHP script took up to two command-line arguments,4,True,True
+T1059.003,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.004,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.005,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.006,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.007,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.008,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.009,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.010,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.011,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True
+T1059.012,Scheduled Task/Job,The script searched the directories listed in Table 1 until it found a writeable one,4,True,True

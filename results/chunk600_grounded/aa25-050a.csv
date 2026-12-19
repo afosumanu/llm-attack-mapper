@@ -1,0 +1,30 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control (C2) Server,Ghost actors use publicly available code to exploit Common Vulnerabilities and Exposures (CVEs) and gain access to internet facing servers.,0,True,True
+T1210,Exploit Public-Facing Application,Ghost actors exploit well known vulnerabilities and target networks where available patches have not been applied.,0,True,True
+T1053,Spoofing,"Ghost actors rotate their ransomware executable payloads, switch file extensions for encrypted files, modify ransom note text, and use numerous ransom email addresses, which has led to variable attribution of this group over time.",0,True,True
+T1056,Process Injection,Execution Ghost actors have been observed uploading a web shell to a compromised server and leveraging Windows Command Prompt and/or PowerShell to download and execute Cobalt Strike Beacon malware that is then implanted on victim systems.,1,True,True
+T1053,Scheduled Task/Job,"Persistence is not a major focus for Ghost actors, as they typically only spend a few days on victim networks. In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",1,True,True
+T1055,Web Shell,"In 2024, Ghost actors were observed deploying web shells on victim web servers.",1,True,True
+T1052,Exfiltration Over Command and Control,Ghost actors use the built in Cobalt Strike function “hashdump” or Mimikatz to collect passwords and/or password hashes to aid them with unauthorized logins and privilege escalation or to pivot to other victim devices.,1,True,True
+T1057,Boot or System Image Replication,"Persistence is not a major focus for Ghost actors, as they typically only spend a few days on victim networks. In multiple instances, they have been observed proceeding from initial compromise to the deployment of ransomware within the same day.",1,True,True
+T1059.002,Command and Control: Data Encoded in Command,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,1,True,True
+T1059.003,Command and Control: Data Compressed,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,1,True,True
+T1059.004,Command and Control: Custom Command and Control Protocol,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,1,True,True
+T1059.005,Command and Control: Data Encoded in Program,Lateral Movement Ghost actors used elevated access and Windows Management Instrumentation Command-Line (WMIC) to run PowerShell commands on additional systems on the victim network— often for the purpose of initiating additional Cobalt Strike Beacon infections.,1,True,True
+T1041,Command and Control - C2 Server,"For example, http://xxx.xxx.xxx.xxx:80/Google.com where xxx.xxx.xxx.xxx represents the C2 server’s IP address.",2,True,True
+T1566.002,Credential Dumping - Local,SharpZeroLogon.exe attempts to exploit CVE-2020-1472 and is run against a target Domain Controller.,2,True,True
+T1056,Input Capture,SharpShares.exe is used to enumerate accessible network shares in a domain.,2,True,True
+T1056.001,Input Capture - Network Share,SharpShares.exe is used to enumerate accessible network shares in a domain.,2,True,True
+T1053,Scheduled Task/Job,The use of these tools and applications on a network should be investigated further.,2,True,True
+T1053.002,Scheduled Task/Job - Scheduled Job,The use of these tools and applications on a network should be investigated further.,2,True,True
+T1053.003,Scheduled Task/Job - Scheduled Job - Windows,The use of these tools and applications on a network should be investigated further.,2,True,True
+T1053.005,Scheduled Task/Job - Scheduled Job - macOS,The use of these tools and applications on a network should be investigated further.,2,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,HFS (HTTP File Server) A portable web server program that Ghost actors use to host files for remote access and exfiltration.,3,True,True
+T1059,Command and Control,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",3,True,True
+T1210,Exploit Public-Facing Application,SharpGPPPass.exe SharpGPPPass.exe attempts to exploit CVE-2014-1812 and targets XML files created through Group Policy Preferences that may contain passwords.,3,True,True
+T1052,Input Validation,BadPotato.exe BadPotato.exe is an exploitation tool used for privilege escalation.,3,True,True
+T1052,Input Validation,God.exe God.exe is a compiled version of GodPotato and is used for privilege escalation.,3,True,True
+T1210,Exploit Public-Facing Application,"Ladon 911 A multifunctional scanning and exploitation tool, often used by Ghost actors with the MS17010 option to scan for SMB vulnerabilities associated with CVE-2017-0143 and CVE-2017-0144.",3,True,True
+T1021,Remote Services,"SpnDump.exe SpnDump.exe is used to list service principal name identifiers, which Ghost actors use for service and hostname enumeration.",3,True,True
+T1016,Network Service Discovery,"NBT.exe A compiled version of SharpNBTScan, a NetBIOS scanner. Ghost actors use this tool for hostname and IP address enumeration.",3,True,True
+T1056,Process Injection,Web Shell A backdoor installed on a web server that allows for the execution of commands and facilitates persistent access.,3,True,True

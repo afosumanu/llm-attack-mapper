@@ -1,0 +1,9 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1001.001,Use of open source tools to enumerate active directory,Phobos actors additionally use open source tools such as Bloodhound and Sharphound to enumerate the active directory,3,True,True
+T1001.002,Use of open source tools to export browser client,"Mimikatz and NirSoft, as well as Remote Desktop Passview to export browser client credentials , have also been used",3,True,True
+T1003.001,Data Stolen,and host stolen victim data.,4,True,True
+T1071.001,Data Stolen,"See Figure 2 for a list of email providers used by the following Phobos affiliates: Devos, Eight, Elbie, Eking, and Faust.[6]",4,True,True
+T1071.002,Data Stolen,Figure 1: Phobos Affiliate Providers List,4,True,True
+T1071.003,Data Stolen,See Table 1 through 6 for IOCs obtained from CISA and the FBI investigations from September through November 2023.,4,True,True
+T1071.004,Data Stolen,Table 1: Associated Phobos Domains,4,True,True
+T1071.005,Data Stolen,Table 2: Observed Phobos Shell Commands,4,True,True

@@ -1,0 +1,41 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1003.001,Reconnaissance,"During reconnaissance, CISA’s red team identified a web application with default credentials for multiple built-in user accounts",3,True,True
+T1003.002,Reconnaissance,The team used the internal email address to send phishing emails and gained initial access to four workstations.,3,True,True
+T1003.005,Reconnaissance,The team identified multiple templates with,3,True,True
+T1003.006,Reconnaissance,The team identified multiple templates with,3,True,True
+T1003.008,Reconnaissance,The team used the internal email address to send phishing emails and gained initial access to four workstations.,3,True,True
+T1059.001,Privilege Escalation,The red team exploited the misconfigured MAQ to create a machine account and then exploited a misconfigured ADCS template to request a certificate for the newly created machine account .,4,True,True
+T1210,Lateral Movement,"They could then obtain certificates for any user account, providing means for lateral movement.",4,True,True
+T1211,Lateral Movement,The team’s plan to achieve SBS access included the following steps: 1. Use previously acquired AD data to identify users and groups related to the SBS. 2. Query system center configuration manager (SCCM) servers to enumerate user-device relationships and identify the workstations assigned to each  ,4,True,True
+T1212,Lateral Movement,3. Move laterally from the SCCM server to the target users’ workstations.,4,True,True
+T1213,Lateral Movement,4. Find credential material on the target user’s workstation to access the SBS.,4,True,True
+T1216,Lateral Movement,"For SBS 2, also a database, the red team searched the targeted user’s workstations for connections.json and product-preferences.xml files for a Structured Query Language (SQL) developer tool.",4,True,True
+T1217,Lateral Movement,The team decrypted these files to obtain the cleartext password to the database .,4,True,True
+T1218,Lateral Movement,"For SBS 3, an automated processing system, the red team acquired long-lived static Amazon Web Service (AWS) identity and access management (IAM) user credentials saved in configuration files in targeted users’ home directories.",4,True,True
+T1059.001,Mail.Read,Read Outlook emails.,6,True,True
+T1059.002,Mail.ReadWrite,Read and write Outlook emails.,6,True,True
+T1059.003,Chat.Read.All,Access Teams messages.,6,True,True
+T1059.004,Files.Read.All,Access OneDrive.,6,True,True
+T1059.005,Application.ReadWrite.All,Add Client Secrets to any application or SP.,6,True,True
+T1059.006,AppRoleAssignment.ReadWrite.All,Lets an SP grant itself powerful Graph application permissions such as Chat.Read.All or RoleManagement.ReadWrite.Directory.,6,True,True
+T1071.001,Lateral Movement,The red team enumerated Organization B’s domain’s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.,7,True,True
+T1059.001,Use of credentials obtained from a compromised account,"With cleartext credentials for Sync_[redacted], the red team logged into the Azure portal.",10,True,True
+T1059.001,Use credentials to access a system,Red team compromised a different account and accessed Entra ID by abusing Seamless SSO.,12,True,True
+T1059.001,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.002,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.003,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.004,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.005,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.006,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.007,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.008,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.009,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.010,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.011,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.012,Use of Long-Lived User Identity and Access Management (IAM) ,Organization A used long-lived static IAM user credentials that were set to never expire.,14,True,True
+T1059.001,Abusing Active Directory Certificate Services,Pre- Owned: Abusing Active Directory Certificate Services for information about the ESC1 misconfiguration.,15,True,True
+T1059.002,Abusing Active Directory Certificate Services,▪ Workstations where MAQ was misconfigured.,15,True,True
+T1059.003,Abusing Active Directory Certificate Services,▪ Service accounts with excessive permissions.,15,True,True
+T1059.004,Abusing Active Directory Certificate Services,▪ Cleartext credentials.,15,True,True
+T1059.005,Abusing Active Directory Certificate Services,▪ Endpoint management systems that lacked additional security controls.,15,True,True
+T1059.006,Abusing Active Directory Certificate Services,▪ AD misconfigurations and user accounts with excessive permissions.,15,True,True

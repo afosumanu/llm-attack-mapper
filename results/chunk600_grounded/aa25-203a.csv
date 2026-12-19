@@ -1,0 +1,32 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control (C2) Server,"FBI maintains these actors target their victims based on opportunity, and their activity is financially motivated.",0,True,True
+T1059,Command and Control (C2) Server,"FBI maintains these actors target their victims based on opportunity, and their activity is financially motivated.",0,True,True
+T1204,User Execution,"Actors were also observed using the ClickFix social engineering technique for initial access, in which victims are tricked into executing a malicious payload under the guise of fixing an issue on the victim’s system.",0,True,True
+T1056,Input Capture,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1021,Remote Services,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1056.001,Input Capture: Keylogging,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1056.002,Input Capture: Screen Capture,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1056.003,Input Capture: Audio Capture,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1056.004,Input Capture: Video Capture,"Actors then use various methods for discovery, credential access, and lateral movement to spread to other systems on the network.",0,True,True
+T1204.001,User Execution: Malware,"In so me instances, FBI has observed Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA) .",1,True,True
+T1059.001,Command and Control: Standard,The fake Google Chrome browser executable functions as a remote access trojan (RAT) designed to execute a PowerShell script that drops a file into the Windows Startup folder.,1,True,True
+T1059.003,Command and Control: Standard,"To do so, Interlock actors used a PowerShell command designed to add a run key value named “Chrome Updater” that uses a specific log file as an argument upon user login.",1,True,True
+T1059.004,Command and Control: Standard,A PowerShell script executes a series of commands designed to gather information on victim machines (see Table 1).,1,True,True
+T1059.001,Command and Control Server Infrastructure,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,2,True,True
+T1059.002,Command and Control: Standard C2 Protocol,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,2,True,True
+T1059.003,Command and Control: C2 Serverless,Interlock actors leverage compromised credentials and Remote Desktop Protocol (RDP) [10 to move between systems.,2,True,True
+T1059.006,Command and Control: C2 Serverless,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,2,True,True
+T1059.010,Command and Control: C2 Serverless,FBI has observed Interlock ransomware encryptors for both Windows and Linux operating systems.,2,True,True
+T1059.011,Command and Control: C2 Serverless,Encryptors are designed to encrypt files using a combined Advanced Encryption Standard (AES) and Rivest-Shamir-Adleman (RSA) algorithm.,2,True,True
+T1059.001,Command and Control - Custom,"SystemBC Enables Interlock actors to compromise systems, run commands, download malicious payloads, and act as a proxy tool to the actors’ C2 servers.",3,True,True
+T1059,Command and Control,"SystemBC Enables Interlock actors to compromise systems, run commands, download malicious payloads, and act as a proxy tool to the actors’ C2 servers.",3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor e86bb8361c436be94b0901e5b39db9b6666134f23cce1e5581421c2981405cb1,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor c733d85f445004c9d6918f7c09a1e0d38a8f3b37ad825cd544b865dba36a1ba6,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True
+T1059.002,Command and Control - Custom: Data Encrypted,Encryptor 28c3c50d115d2b8ffc7ba0a8de9572fbe307907aaae3a486aabd8c0266e9426f,3,True,True

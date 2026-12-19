@@ -1,0 +1,11 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1555.002,Credential Dumping,Akira threat actors gain access to VPN products such as SonicWall by stealing login credentials or exploiting vulnerabilities like CVE-2024-40766.,3,True,True
+T1543.003,Virtual Machine (VM) Fling,"In a reported incident, Akira threat actors bypassed Virtual Machine Disk (VMDK) file protection by temporarily powering down the domain controller’s VM, copying the VMDK files, and",4,True,True
+T1543.001,Virtual Machine (VM) Fling,"In a reported incident, Akira threat actors bypassed Virtual Machine Disk (VMDK) file protection by temporarily powering down the domain controller’s VM, copying the VMDK files, and",4,True,True
+T1048,Exfiltration over C2 Channel,"Akira threat actors threaten to publish exfiltrated data on the Tor network, and in some instances have called victimized companies, according to FBI reporting.",6,True,True
+T1048,Exfiltration over C2 Channel,"Akira threat actors threaten to publish exfiltrated data on the Tor network, and in some instances have called victimized companies, according to FBI reporting.",6,True,True
+T1059.006,Command and Scripting Interpreter: Custom,SharpDomainSpray A password spraying tool used by Akira threat actors.,9,True,True
+T1021.003,Remote Services: Remote Desktop Protocol (RDP) - Other,OpenSSH An open source SSH tool used by Akira threat actors for cross-platform remote management.,9,True,True
+T1021.004,Remote Services: Remote Desktop Protocol (RDP) - Other,"CLOUDFLARED A legitimate, publicly available command-line client for Cloudflare Tunnel, a tunneling daemon that serves as a proxy for traffic from the Cloudflare network to the endpoints.",9,True,True
+T1021.005,Remote Services: Remote Desktop Protocol (RDP) - Other,Level.io A remote monitoring and management platform leveraged by Akira threat actors.,9,True,True
+T1069.001,Discovery: Query Registry,net localgroup “Administrators” /dom,11,True,True

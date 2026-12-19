@@ -1,0 +1,7 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1216.001,Network Exfiltration,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,True,True
+T1218.001,Network Maintenance,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,True,True
+T1219.001,Network Operations,These individuals appear to be gaining cyber experience and enhancing their technical skills through conducting cyber operations and intrusions.,1,True,True
+T1003.001,Malware Analysis,Technical analysis can be found in Appendix A: WhisperGate Malware Analysis.,4,True,True
+T1003.002,Malware Analysis,Technical analysis can be found in Appendix A: WhisperGate Malware Analysis.,4,True,True
+T1213.001,Data Exfiltration,${@print(system(,5,True,True

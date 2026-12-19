@@ -1,0 +1,69 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Domain Name System (DNS) Resolution,implementing domain name system (DNS) filtering,1,True,True
+T1204,User Execution,training users to spot social engineering attempts,1,True,True
+T1090,Proxy,segment networks to restrict lateral movement,1,True,True
+T1078,Valid Accounts,require multifactor authentication (MFA) for all services to the extent possible,1,True,True
+T1190,Exploit Public-Facing Application,FBI observed actors obtaining initial access via drive-by download from compromised legitimate websites,2,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"Ransom notes do not include an initial ransom demand or payment instructions; instead, victims are provided with a unique code and are instructed to contact the ransomware group via a .onion URL through the Tor browser.",3,True,True
+T1021,Remote Services,"Interlock actors leverage a double extortion model, in which they both encrypt and exfiltrate victim data.",3,True,True
+T1040,Network Sniffing,"Interlock actors leverage a double extortion model, in which they both encrypt and exfiltrate victim data.",3,True,True
+T1053,Scheduled Task/Job,"To date, Interlock actors have been observed encrypting VMs,",3,True,True
+T1055,Process Injection,"To date, Interlock actors have been observed encrypting VMs,",3,True,True
+T1056,API Monitoring,"To date, Interlock actors have been observed encrypting VMs,",3,True,True
+T1057,Boot or System Services,"To date, Interlock actors have been observed encrypting VMs,",3,True,True
+T1059,Command and Control,"Ransom notes do not include an initial ransom demand or payment instructions; instead, victims are provided with a unique code and are instructed to contact the ransomware group via a .onion URL through the Tor browser.",3,True,True
+T1041,Data Encryption,"Interlock actors leverage a double extortion model, in which they both encrypt and exfiltrate victim data.",3,True,True
+T1059.001,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.002,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.003,Command and Control Server Infrastructure,"Interlock actors using the ClickFix social engineering technique, in which unsuspecting users are prompted to execute a malicious payload by clicking a fake Completely Automated Public Turing test to tell Computers and Humans Apart (CAPTCHA)",4,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,The fake Google Chrome browser executable functions as a remote access trojan (RAT) designed to execute a PowerShell script that drops a file into the Windows Startup folder.,5,True,True
+T1059.002,Command and Control: Standard Command and Control Protocol,Interlock actors used a PowerShell command designed to add a run key value named “Chrome Updater” that uses a specific log file as an argument upon user login.,5,True,True
+T1047,Command and Control: Web Command and Control,"To facilitate reconnaissance, a PowerShell script executes a series of commands designed to gather information on victim machines (see Table 1).",5,True,True
+T1547.001,Command and Control: Registry Run Keys / Start Folder,Interlock actors used a PowerShell command designed to add a run key value named “Chrome Updater” that uses a specific log file as an argument upon user login.,5,True,True
+T1059.001,Command and Control Server Infrastructure,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,6,True,True
+T1059.002,Command and Control: Standard C2 Protocol,FBI observed Interlock actors using command and control (C2) applications like Cobalt Strike and SystemBC.,6,True,True
+T1059.003,Command and Control: C2 Serverless,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.004,Command and Control: C2 Server,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.005,Command and Control: C2 Serverless,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.006,Command and Control: C2 Server,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.007,Command and Control: C2 Serverless,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.008,Command and Control: C2 Server,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.009,Command and Control: C2 Serverless,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.010,Command and Control: C2 Server,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.011,Command and Control: C2 Serverless,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.012,Command and Control: C2 Server,Interlock actors also used Interlock RAT and NodeSnake RAT (as of March 2025) for C 2 and executing commands.,6,True,True
+T1059.001,Stealing Web Session Cookies,Interlock actors leverage compromised credentials and Remote Desktop Protocol (RDP) [10 to move between systems.,7,True,True
+T1059.003,Stealing RDP/Remote Desktop Credentials,Interlock actors leverage compromised credentials and Remote Desktop Protocol (RDP) [10 to move between systems.,7,True,True
+T1059.006,Stealing Cloud Credentials,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,7,True,True
+T1059.007,Stealing Cloud Storage Credentials,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,7,True,True
+T1059.008,Stealing Cloud Compute Credentials,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,7,True,True
+T1059.009,Stealing Cloud Database Credentials,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,7,True,True
+T1059.010,Stealing Cloud Service Credentials,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,7,True,True
+T1059.011,Stealing Cloud Storage Bucket Credentials,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,7,True,True
+T1059.012,Stealing Cloud Storage Object Credentials,Interlock actors leverage Azure Storage Explorer (StorageExplorer.exe) to navigate victims’ Microsoft Azure Storage accounts prior to exfiltrating data.,7,True,True
+T1059.001,"Executable code, such as scripts, injects into a process",a DLL binary named tmp41.wasd—executed after encryption using rundll32.exe,8,True,True
+T1210,Exploit Public-Facing Application,AnyDesk A common legitimate remote monitoring and management (RMM) tool maliciously used by Interlock actors to obtain remote access and maintain persistence.,9,True,True
+T1059.001,Command and Control Server Infrastructure,"SystemBC Enables Interlock actors to compromise systems, run commands, download malicious payloads, and act as a proxy tool to the actors’ C2 servers.",10,True,True
+T1059,Command and Control,"SystemBC Enables Interlock actors to compromise systems, run commands, download malicious payloads, and act as a proxy tool to the actors’ C2 servers.",10,True,True
+T1210,Exploit Public-Facing Application,CISA observed Interlock actors using a cracked version of this software in at least one incident.,10,True,True
+T1059.001,Command and Control (C2) Server,processhacker- 2.39-bin.zip,11,True,True
+T1059.002,Command and Control (C2) Server,PuTTYPortable.zip,11,True,True
+T1059.002,Command and Control (C2) Server,PuTTYPortable.zip,11,True,True
+T1059.002,Command and Control (C2) Server,WinSCP-6.3.5- Setup.exe,11,True,True
+T1059.002,Command and Control (C2) Server,WinSCP-6.3.5- Setup.exe,11,True,True
+T1059.002,Command and Control (C2) Server,WinSCP-6.3.5- Setup.exe,11,True,True
+T1059.002,Command and Control (C2) Server,WinSCP-6.3.5- Setup.exe,11,True,True
+T1059.002,Command and Control (C2) Server,WinSCP-6.3.5- Setup.exe,11,True,True
+T1059.002,Command and Control (C2) Server,WinSCP-6.3.5- Setup.exe,11,True,True
+T1059.002,Command and Control (C2) Server,WinSCP-6.3.5- Setup.exe,11,True,True
+T1059.002,Command and Control (C2) Server,WinSCP-6.3.5- Setup.exe,11,True,True
+T1059.002,Command and Control (C2) Server,WinSCP-6.3.5- Setup.exe,11,True,True

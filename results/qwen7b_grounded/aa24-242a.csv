@@ -1,0 +1,6 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Scripting Interpreter,PSExec [S0029] A tool designed to run programs and execute commands on remote systems.,6,True,True
+T1003.001,Lateral Movement,RansomHub affiliates have used it to assist with lateral movement and file execution.,6,True,True
+T1003.002,Lateral Movement,RansomHub affiliates have used it to aid privilege escalation.,6,True,True
+T1003.003,Lateral Movement,Sliver A penetration testing toolset which allows for remote command and control of systems.,6,True,True
+T1003.001,Lateral Movement,CrackMapExec Pentest Toolset Kerberoast Kerberos Brute force and Exploitation Tool,6,True,True

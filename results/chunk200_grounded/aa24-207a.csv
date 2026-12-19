@@ -1,0 +1,286 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control (C2) Server,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information",1,True,True
+T1059,Command and Control (C2) Server,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information",1,True,True
+T1210,Exploit Public-Facing Application,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities in software, such as Log4j, to deploy a web shell and gain access to sensitive information",1,True,True
+T1053,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1055,Process Injection,deploy and leverage custom malware implants,2,True,True
+T1059.001,Command and Control (C2) Tool Web Shells,protect web servers from web shells,2,True,True
+T1059.002,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1059.003,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1059.004,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1059.005,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1059.006,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1059.007,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1059.008,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1059.009,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1059.010,Scheduled Task/Job,establish persistence using Scheduled Tasks,2,True,True
+T1059.001,Stealing Web Cookies,Web Shell Malware,3,True,True
+T1059.002,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.003,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.004,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.005,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.006,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.007,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.008,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.009,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.010,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.011,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1059.012,Stealing Web Browsers,Web Shell Malware,3,True,True
+T1046,Network Service Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools,5,True,True
+T1059.001,Network Scanning,the actors likely identify vulnerable systems using publicly available internet scanning tools,5,True,True
+T1048,Valid Accounts,The actors gather open source information about their victims for use in targeting and research,6,True,True
+T1049,Account Manipulation,The actors gather open source information about their victims for use in targeting and research,6,True,True
+T1059.001,Spearphishing via Service,The actors gather open source information about their victims for use in targeting and research,6,True,True
+T1210,Exploit Public-Facing Application,The actors gather open source information about their victims for use in targeting and research Common Vulnerabilities and Exposures (CVEs) when published to the National Institute of Standards and Technology (NIST) National Vulnerability Database,6,True,True
+T1059.001,Command and Control (C2) Server,The actors leverage custom tools and malware for discovery and execution.,7,True,True
+T1210,Exploit Public-Facing Application,CVE-2022-21882 – Win32k Elevation of Privilege,7,True,True
+T1210,Exploit Public-Facing Application,CVE-2021-44228 – Apache Log4j,7,True,True
+T1210,Exploit Public-Facing Application,CVE-2021-44142 – Samba vfs_fruit module,7,True,True
+T1210,Exploit Public-Facing Application,"CVE-2021-43226, CEV-2021-43207, CVE-2021-36955 – Windows log file vulnerabilities",7,True,True
+T1210,Exploit Public-Facing Application,CVE-2021-41773 – Apache HTTP Server 2.4.49,7,True,True
+T1210,Exploit Public-Facing Application,CVE-2021-40684 – Talend ESB Runtime,7,True,True
+T1210,Exploit Public-Facing Application,CVE-2021-3018 – IPeakCMS 3.5,7,True,True
+T1210,Exploit Public-Facing Application,CVE-2021-20038 – SMA100 Apache httpd server (SonicWall),7,True,True
+T1210,Exploit Public-Facing Application,CVE-2021-20028 – SonicWall Secure Remote Access (SRA),7,True,True
+T1210,Exploit Public-Facing Application,CVE-2019-15637 – Tableau,7,True,True
+T1210,Exploit Public-Facing Application,CVE-2019-7609 – Kibana,7,True,True
+T1059.001,Command and Control: C2 Server,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,8,True,True
+T1059,Command and Control,The tools allow the actors to maintain access to the victim system with each implant having a designated C2 node.,8,True,True
+T1056,Input Capture,"These tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",8,True,True
+T1056.001,Input Capture: Keylogging,"These tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",8,True,True
+T1056.002,Input Capture: Screen Capture,"These tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",8,True,True
+T1056.003,Input Capture: File and Directory Listing,"These tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",8,True,True
+T1056.004,Input Capture: Browser History,"These tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",8,True,True
+T1055,Process Injection,"These tools include functionality for executing arbitrary commands, keylogging, screenshots, listing files and directories, browser history retrieval, process snooping, creating and writing to files, capturing network connections, and uploading content to command and control (C2) , .",8,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,"The actors gain initial access through widespread exploitation of web servers through known vulnerabilities, such as CVE-2021-44228 (“Log4Shell”) in Apache’s Log4j software library and other CVEs listed above, to deploy web shells and gain access to sensitive information and applications for further",9,True,True
+T1059,Command and Control,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.002,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.003,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.004,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.005,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.006,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.007,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.008,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.009,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.010,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.011,Command and Control: Standard Command and Control Protocol,"The actors are well-versed in using native tools and processes on systems, known as living off the land (LOTL). They use Windows command line, PowerShell, Windows Management Instrumentation command line (WMIC),",9,True,True
+T1059.001,Command and Control Server Infrastructure,pvhost.exe -N -R [IP Address]:[Port] -P [Port] -l [username] -pw [password] <Remote_IP>,10,True,True
+T1059.004,Command and Control Server Infrastructure,netstat –naop,10,True,True
+T1059.005,Command and Control Server Infrastructure,netstat –noa,10,True,True
+T1059.006,Command and Control Server Infrastructure,netstat –naop,10,True,True
+T1059.007,Command and Control Server Infrastructure,netstat –noa,10,True,True
+T1059.008,Command and Control Server Infrastructure,netstat –naop,10,True,True
+T1059.009,Command and Control Server Infrastructure,netstat –noa,10,True,True
+T1059.010,Command and Control Server Infrastructure,netstat –naop,10,True,True
+T1059.011,Command and Control Server Infrastructure,netstat –noa,10,True,True
+T1059.012,Command and Control Server Infrastructure,netstat –naop,10,True,True
+T1059.001,Steal or Forge Kerberos Tickets,The authoring agencies assess the actors change settings on compromised systems to force the system to store credentials and then use the aforementioned tools to steal credentials.,11,True,True
+T1059,Steal or Forge Kerberos Tickets,The authoring agencies assess the actors change settings on compromised systems to force the system to store credentials and then use the aforementioned tools to steal credentials.,11,True,True
+T1053,Spearphishing via SMS,The actors used customized file system enumeration tooling written in .NET.,11,True,True
+T1053.002,Spearphishing via SMS,The actors used customized file system enumeration tooling written in .NET.,11,True,True
+T1053.003,Spearphishing via SMS,The actors used customized file system enumeration tooling written in .NET.,11,True,True
+T1053.005,Spearphishing via SMS,The actors used customized file system enumeration tooling written in .NET.,11,True,True
+T1053.006,Spearphishing via SMS,The actors used customized file system enumeration tooling written in .NET.,11,True,True
+T1053.007,Spearphishing via SMS,The actors used customized file system enumeration tooling written in .NET.,11,True,True
+T1059.001,Command and Control Server Infrastructure,The actors leverage techniques and infrastructure positioned around the world to send commands to compromised systems.,12,True,True
+T1059,Command and Control,The actors disguise their malware within HTTP packets to appear as benign network traffic.,12,True,True
+T1059.002,Command and Control Server Software,"They also use tunneling tools such as 3Proxy, PLINK, and Stunnel as well as custom proxy tunneling tools to tunnel traffic over a variety of protocols from inside a network back to a C2 server.",12,True,True
+T1056,Input Capture,"The group logs active window changes, clipboard data, and keystrokes and saves the collected logging information to the %Temp% directory.",12,True,True
+T1041,Command and Control: Use Alternate C2 Channel,"Tunneling enables the actors to perform C2 operations despite network configurations that would typically pose a challenge, such as the use of Network Address Translation (NAT) or traffic funneled through a web proxy",12,True,True
+T1113,Port Knocking,"They also use tunneling tools such as 3Proxy, PLINK, and Stunnel as well as custom proxy tunneling tools to tunnel traffic over a variety of protocols from inside a network back to a C2 server.",12,True,True
+T1053,Scheduled Task/Job,"Malware previously used by the actors permitted placement and access to search through files that could be of interest, including scanning computer files for keywords related to defense and military sectors in English",12,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,The actors typically exfiltrate data to web services such as cloud storage or servers not associated with their primary C2.,13,True,True
+T1041,Command and Control: Data Encrypted,"The actors collect the relevant files into RAR archives, sometimes using a version of WinRAR brought into the victim’s environment with other malicious tooling",13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1041,Command and Control: Data Encrypted,The actors collect the relevant files into RAR archives,13,True,True
+T1059.001,Spear Phishing via Service, 58ad3103295afcc22bde8d81e77c282f,14,True,True
+T1059.002,Spear Phishing via Service, 97f352e2808c78eef9b31c758ca13032,14,True,True
+T1059.003,Spear Phishing via Service, 232586f8cfe82b80fd0dfa6ed8795c56,14,True,True
+T1059.004,Spear Phishing via Service, 49bb2ad67a8c5dfbfe8db2169e6fa46e,14,True,True
+T1059.005,Spear Phishing via Service, 4053ca3e37ed1f8d37b29eed61c2e729,14,True,True
+T1059.006,Spear Phishing via Service, 3a0c8ae783116c1840740417c4fbe678,14,True,True
+T1059.007,Spear Phishing via Service, 0414a2ab718d44bf6f7103cff287b312,14,True,True
+T1059.008,Spear Phishing via Service, ca564428a29faf1a613f35d9fa36313f,14,True,True
+T1059.009,Spear Phishing via Service, ad6d4eb34d29e350f96dc8df6d8a092e,14,True,True
+T1059.010,Spear Phishing via Service, dc70dc9845aa747001ebf2a02467c203,14,True,True
+T1059.011,Spear Phishing via Service, 3d2ec58f37c8176e0dbcc47ff93e5a76,14,True,True
+T1059.012,Spear Phishing via Service, 0a09b7f2317b3d5f057180be6b6d0755,14,True,True
+T1059.001,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.002,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.003,Command and Control (C2) Server,The following include observed SHA-256 hashes:,15,True,True
+T1059.001,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.002,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.003,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.004,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.005,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.006,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.007,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.008,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.009,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.010,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.011,Scheduled Task/Job,rule Andariel_ScheduledTask_Loader {,16,True,True
+T1059.001,Command and Control (C2) Server,48 6B C0 05 B9 8A FF 00 00 66 89 8C 04 60 01 00 00,17,True,True
+T1059.002,Command and Control (C2) Server,48 6B C0 06 33 C9 66 89 8C 04 60 01 00 00,17,True,True
+T1059.003,Command and Control (C2) Server,48 6B C0 02 C6 44 04 20 BA B8 01 00 00 00,17,True,True
+T1059.004,Command and Control (C2) Server,48 6B C0 03 C6 44 04 20 9A B8 01 00 00 00,17,True,True
+T1059.005,Command and Control (C2) Server,48 6B C0 04 C6 44 04 20 8B B8 01 00 00 00,17,True,True
+T1059.006,Command and Control (C2) Server,48 6B C0 05 C6 44 04 20 8A B8 01 00 00 00,17,True,True
+T1059.007,Command and Control (C2) Server,48 6B C0 06 C6 44 04 20 9C B8 01 00 00 00,17,True,True
+T1059.008,Command and Control (C2) Server,48 6B C0 00 C6 44 04 20 A8 B8 01 00 00 00,17,True,True
+T1059.009,Command and Control (C2) Server,48 6B C0 01 C6 44 04 20 9A B8 01 00 00 00,17,True,True
+T1059.010,Command and Control (C2) Server,48 6B C0 02 C6 44 04 20 93 B8 01 00 00 00,17,True,True
+T1059.011,Command and Control (C2) Server,48 6B C0 03 C6 44 04 20 96 B8 01 00 00 00,17,True,True
+T1059.012,Command and Control (C2) Server,48 6B C0 04 C6 44 04 20 B9 B8 01 00 00 00,17,True,True
+T1059.001,Command and Control (C2) Server,condition: uint16(0) == 0x5A4D and $obfuscation1 and $obfuscation2 and $obfuscation3,18,True,True
+T1059.002,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.003,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.004,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.005,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.006,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.007,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.008,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.009,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.010,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.011,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.012,Command and Control (C2) Server,condition: 3 of them,18,True,True
+T1059.001,Command and Control (C2) Server,"strings: $config_os_w = ""os/windows"" ascii wide $config_os_l = ""os/linux"" ascii wide $config_os_m = ""os/mac"" ascii wide",19,True,True
+T1059.006,Command and Control (C2) Server,"B1 14 mov cl, 14h",19,True,True
+T1059.007,Command and Control (C2) Server,"C7 45 F7 14 00 41 00 mov [rbp+57h+Src], 410014h",19,True,True
+T1059.008,Command and Control (C2) Server,"C7 45 FB 7A 00 7F 00 mov [rbp+57h+var_5C], 7F007Ah",19,True,True
+T1059.009,Command and Control (C2) Server,"C7 45 FF 7B 00 63 00 mov [rbp+57h+var_58], 63007Bh",19,True,True
+T1059.001,Command and Control (C2) Server Communication - File,"B9 8D 10 B7 F8 mov ecx, 0F8B7108Dh",20,True,True
+T1059.002,Command and Control (C2) Server Communication - API Call,E8 F1 BA FF FF call sub_140001280,20,True,True
+T1059.003,Command and Control (C2) Server Communication - Library,B? 8D 10 B7 F8 E8,20,True,True
+T1059.004,Command and Control (C2) Server Communication - Unknown,B? 91 B8 F6 88 E8,20,True,True
+T1059.001,Command and Control (C2) Server,Initiate a CMD session first.,21,True,True
+T1059.002,Command and Control (C2) Server,CMD is not open,21,True,True
+T1059.003,Command and Control (C2) Server,Couldn't write command,21,True,True
+T1059.004,Command and Control (C2) Server,Couldn't write to CMD: CMD not open,21,True,True
+T1059.005,Command and Control (C2) Server,ERROR: Unable to open file:,21,True,True
+T1059.006,Command and Control (C2) Server,General error,21,True,True
+T1059.007,Command and Control (C2) Server,CMD error,21,True,True
+T1059.008,Command and Control (C2) Server,killing self,21,True,True
+T1059.001,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.002,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.003,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.004,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.005,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.006,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.007,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.008,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.009,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.010,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.011,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.012,Command and Control (C2) Server,strings: $ = { 66 C7 00 AB CD C6 40 02 EF ?? 03 00 00 00 48 89 C1 ?? 03 00 00 00 },22,True,True
+T1059.001,Command and Control (C2) Server,"fullword ascii $m2 = "".?AVModulePortForwarder@@""",24,True,True
+T1059.003,Command and Control (C2) Server,"fullword ascii $m4 = "".?AVModuleShell@@""",24,True,True
+T1059.006,Command and Control (C2) Server,"fullword ascii $s3 = ""[%02d : %02d-%02d %02d:%02d:%02d]--- %s[Title]""",24,True,True
+T1059.007,Command and Control (C2) Server,"fullword ascii $s4 = ""del \""%s\""%s \""%s\"" goto """,24,True,True
+T1059.009,Command and Control (C2) Server,"fullword ascii $m3 = "".?AVModuleScreenCapture@@""",24,True,True
+T1059.010,Command and Control (C2) Server,"fullword ascii $m4 = "".?AVModuleShell@@""",24,True,True
+T1059.001,Command and Control: Data Encoded in Command,"4881eca0000000 | mov eax, dword ptr [ecx]",25,True,True
+T1059.002,Command and Control: Data Encoded in Command,"488bd9 | mov eax, dword ptr [ecx + 4]",25,True,True
+T1059.003,Command and Control: Data Encoded in Command,"488d4c2432 | mov dword ptr [ebp + 0x4d0], eax",25,True,True
+T1059.004,Command and Control: Data Encoded in Command,"488b01 | mov edx, esi",25,True,True
+T1059.005,Command and Control: Data Encoded in Command,488b01 | dec eax,25,True,True
+T1059.006,Command and Control: Data Encoded in Command,488b01 | inc ecx,25,True,True
+T1059.007,Command and Control: Data Encoded in Command,"488b01 | sub esp, 0x590",25,True,True
+T1059.001,Command and Control (C2) Server,"488b01 | sub esp, 0x30",26,True,True
+T1059.002,Command and Control (C2) Server,8b10 | dec ecx,26,True,True
+T1059.003,Command and Control (C2) Server,"895124 | mov ebx, eax",26,True,True
+T1059.004,Command and Control (C2) Server,448b4124 | dec eax,26,True,True
+T1059.005,Command and Control (C2) Server,"4585c0 | mov ecx, eax",26,True,True
+T1059.006,Command and Control (C2) Server,4c8d0d31eb0000 | jne 0x1e6,26,True,True
+T1059.007,Command and Control (C2) Server,c1e918 | dec eax,26,True,True
+T1059.008,Command and Control (C2) Server,"c1e808 | lea ecx, [0xbda0]",26,True,True
+T1059.009,Command and Control (C2) Server,41bf00000080 | dec esp,26,True,True
+T1059.010,Command and Control (C2) Server,488bd8 | dec eax,26,True,True
+T1059.011,Command and Control (C2) Server,"4885c0 | mov ebx, eax",26,True,True
+T1059.012,Command and Control (C2) Server,752d | dec eax,26,True,True
+T1059.001,Command and Control (C2) Server,"mov ecx, dword ptr [ebx - 8]",27,True,True
+T1059.002,Command and Control (C2) Server,"mov ecx, 0xfffffff4",27,True,True
+T1059.003,Command and Control (C2) Server,"lea eax, [0x61ae]",27,True,True
+T1059.004,Command and Control (C2) Server,"lea ebx, [0x16c7f]",27,True,True
+T1059.005,Command and Control (C2) Server,"lea ebx, [0x16c7f]",27,True,True
+T1059.006,Command and Control (C2) Server,"lea ebx, [0x16c7f]",27,True,True
+T1059.007,Command and Control (C2) Server,"lea ebx, [0x16c7f]",27,True,True
+T1059.008,Command and Control (C2) Server,"lea ebx, [0x16c7f]",27,True,True
+T1059.009,Command and Control (C2) Server,"lea ebx, [0x16c7f]",27,True,True
+T1059.010,Command and Control (C2) Server,"lea ebx, [0x16c7f]",27,True,True
+T1059.011,Command and Control (C2) Server,"lea ebx, [0x16c7f]",27,True,True
+T1059.012,Command and Control (C2) Server,"lea ebx, [0x16c7f]",27,True,True
+T1059.001,Command and Control: Data Encoded in Command,strings: $sequence_0 = { 52 8b4508 50 e8???????? 83c414 8b4d10 51 },28,True,True
+T1059.003,Command and Control: Data Encoded in Command,strings: $sequence_0 = { 52 8b4508 50 e8???????? 83c414 8b4d10 51 },28,True,True
+T1059.004,Command and Control: Data Encoded in Command,strings: $sequence_0 = { 52 8b4508 50 e8???????? 83c414 8b4d10 51 },28,True,True
+T1059.005,Command and Control: Data Encoded in Command,strings: $sequence_0 = { 52 8b4508 50 e8???????? 83c414 8b4d10 51 },28,True,True
+T1059.001,Command and Control (C2) Server,"push eax // ff15???????? | // a3???????? | // 68???????? | // e8???????? | // 83c404 | add esp, 4 // 50",29,True,True
+T1059.002,Command and Control (C2) Server,"push eax $sequence_3 = { 8d8dd4faffff 51 e8???????? 83c408 8b15???????? } // n = 5, score = 300",29,True,True
+T1059.003,Command and Control (C2) Server,"push eax $sequence_3 = { 8d8dd4faffff 51 e8???????? 83c408 8b15???????? } // n = 5, score = 300",29,True,True
+T1059.004,Command and Control (C2) Server,"push eax $sequence_3 = { 8d8dd4faffff 51 e8???????? 83c408 8b15???????? } // n = 5, score = 300",29,True,True
+T1059.001,Command and Control: Data Encoded in Command,"83c001 | add eax, 1 // 8945f4 | mov dword ptr [ebp - 0xc], eax",30,True,True
+T1059.002,Command and Control: Data Encoded in Command,"89856cf6ffff | mov dword ptr [ebp - 0x994], eax",30,True,True
+T1059.003,Command and Control: Data Encoded in Command,"8b8d70f6ffff | mov ecx, dword ptr [ebp - 0x990]",30,True,True
+T1059.004,Command and Control: Data Encoded in Command,"8a11 | mov dl, byte ptr [ecx]",30,True,True
+T1059.005,Command and Control: Data Encoded in Command,"0355f0 | add edx, dword ptr [ebp - 0x10]",30,True,True
+T1059.006,Command and Control: Data Encoded in Command,"0fb602 | movzx eax, byte ptr [edx]",30,True,True
+T1059.007,Command and Control: Data Encoded in Command,"0fb64df7 | movzx ecx, byte ptr [ebp - 9]",30,True,True
+T1059.008,Command and Control: Data Encoded in Command,"33c1 | xor eax, ecx",30,True,True
+T1059.009,Command and Control: Data Encoded in Command,"0fb655fc | movzx edx, byte ptr [ebp - 4]",30,True,True
+T1059.010,Command and Control: Data Encoded in Command,"33c2 | xor eax, edx",30,True,True
+T1059.001,Scheduled Task/Job: Windows,"894df8 | mov dword ptr [ebp - 8], ecx",31,True,True
+T1059.002,Scheduled Task/Job: Unix,0f8d90000000 | jge 0x96,31,True,True
+T1059.003,Scheduled Task/Job: macOS,0f8d90000000 | jge 0x96,31,True,True
+T1059.004,Scheduled Task/Job: Linux,0f8d90000000 | jge 0x96,31,True,True
+T1059.005,Scheduled Task/Job: Other,0f8d90000000 | jge 0x96,31,True,True
+T1059.006,Scheduled Task/Job: Unknown,0f8d90000000 | jge 0x96,31,True,True
+T1059.007,Scheduled Task/Job: Windows,"894d14 | mov dword ptr [ebp + 0x14], ecx",31,True,True
+T1059.008,Scheduled Task/Job: Unix,"894d14 | mov dword ptr [ebp + 0x14], ecx",31,True,True
+T1059.009,Scheduled Task/Job: macOS,"894d14 | mov dword ptr [ebp + 0x14], ecx",31,True,True
+T1059.010,Scheduled Task/Job: Linux,"894d14 | mov dword ptr [ebp + 0x14], ecx",31,True,True
+T1059.011,Scheduled Task/Job: Other,"894d14 | mov dword ptr [ebp + 0x14], ecx",31,True,True
+T1059.012,Scheduled Task/Job: Unknown,"894d14 | mov dword ptr [ebp + 0x14], ecx",31,True,True
+T1059.001,Command and Control: Data Encoded in Command," // 8b5514 | mov edx, dword ptr [ebp + 0x14] ",32,True,True
+T1059.002,Command and Control: Data Encoded in Command," // 8955f8 | mov dword ptr [ebp - 8], edx ",32,True,True
+T1059.003,Command and Control: Data Encoded in Command," // 8b4518 | mov eax, dword ptr [ebp + 0x18] ",32,True,True
+T1059.004,Command and Control: Data Encoded in Command," // 8945fc | mov dword ptr [ebp - 4], eax ",32,True,True
+T1059.005,Command and Control: Data Encoded in Command, // e9???????? | ,32,True,True
+T1059.006,Command and Control: Data Encoded in Command," // 8be5 | mov esp, ebp ",32,True,True
+T1059.001,Command and Control: Web Shell,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,33,True,True
+T1059,Command and Control,"Preventing exploitation of web-facing servers often depends on maintaining an inventory of systems and applications, rapidly applying patches as they are released, putting vulnerable or potentially risky systems behind reverse proxies that require authentication, and deploying and configuring Web",33,True,True
+T1210,Exploit Public-Facing Application,CVE-2021-44228 ‘Log4Shell’ was disclosed in December 2021 and affects the Log4j library prior to version 2.17.0.,33,True,True
+T1071,Application Dissemination Tools,"Preventing exploitation of web-facing servers often depends on maintaining an inventory of systems and applications, rapidly applying patches as they are released,",33,True,True
+T1090,Remote Access Tools,"Endpoint Activity Preventing and detecting further adversary activity should focus on deploying endpoint agents or other monitoring mechanisms, blocking unnecessary outbound connections,",33,True,True
+T1056,Input Validation,"Preventing exploitation of web-facing servers often depends on maintaining an inventory of systems and applications, rapidly applying patches as they are released,",33,True,True
+T1047,Web Server,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,33,True,True
+T1048,User Execution: Web Script,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,33,True,True
+T1071.001,Web Shell,Web shell malware is deployed by adversaries on a victim’s web server to execute arbitrary system commands.,33,True,True
+T1059.001,Stealing Web Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059,Stealing Web Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.002,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.003,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.004,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.005,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.006,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.007,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.008,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.009,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.010,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True
+T1059.011,Stolen Credentials,"Packing Signatures for Themida, VMProtect and a number of other packers are available here;",34,True,True

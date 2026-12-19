@@ -1,0 +1,16 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1098.001,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1090.001,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.002,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.003,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.004,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.005,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1098.006,Data Encrypted for Impact,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1059.002,Command and Scripting Interpreter - WMI,Command and Control Server Domain instance-qqemas-relay[.]screenconnect[.]com,3,True,True
+T1071.001,Remote Services - RDP,SimpleHelp Remote Management tool,3,True,True
+T1021.001,Remote System Accessibility - Remote Desktop Protocol (RDP),SimpleHelp Remote Management tool,3,True,True
+T1021.002,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True
+T1021.003,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True
+T1021.004,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True
+T1021.005,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True
+T1021.006,Remote System Accessibility - Remote Desktop Protocol (RDP) ,SimpleHelp Remote Management tool,3,True,True

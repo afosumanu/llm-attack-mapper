@@ -1,0 +1,3 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1090.003,Impact,Phobos actors then hunt for backups. They use vssadmin.exe and Windows Management Instrumentation command-line utility (WMIC) to discover and delete volume shadow copies in Windows environments.,3,True,True
+T1486,Persistence: Registry,Registry Keys HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\<Phobos exe name>,4,True,True

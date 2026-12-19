@@ -1,0 +1,64 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control (C2) Server,"These attacks use minimally secured, internet-facing virtual network computing (VNC) connections to infiltrate (or gain access to) OT control devices within critical infrastructure systems.",2,True,True
+T1210,Exploit Public-Facing Application,"These attacks use minimally secured, internet-facing virtual network computing (VNC) connections to infiltrate (or gain access to) OT control devices within critical infrastructure systems.",2,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,The authoring organizations assess that the Russian General Staff Main Intelligence Directorate (GRU) Main Center for Special Technologies (GTsST) military unit 74455—tracked in the cybersecurity community under several names (see Appendix B: Additional Designators Used for Cited Groups)—is likely,4,True,True
+T1059,Command and Control,The escalation of the Russia-Ukraine conflict in 2022 significantly increased the number of these pro- Russia groups.,4,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,The group began using a new Telegram channel featuring the name “CyberArmyofRussia_Reborn” to organize and plan group actions.,5,True,True
+T1059.002,Command and Control - Data Encrypted,CARR documented these actions through embellished images and videos shared on their social media channels,5,True,True
+T1059.003,Command and Control - Data Exfiltration,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.004,Command and Control - Data Encrypted,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.005,Command and Control - Data Encrypted,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.006,Command and Control - Data Encrypted,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.007,Command and Control - Data Encrypted,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.008,Command and Control - Data Encrypted,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.009,Command and Control - Data Encrypted,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.010,Command and Control - Data Encrypted,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.011,Command and Control - Data Encrypted,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.012,Command and Control - Data Encrypted,publicizing leaked information from hacks attributed to Russian state threat actors,5,True,True
+T1059.001,Command and Control - Software Component,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",6,True,True
+T1056,Input Capture,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",6,True,True
+T1046,Execution,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",6,True,True
+T1052,Data Encrypted,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",6,True,True
+T1041,Command and Control - Custom,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",6,True,True
+T1057,Boot or Component Objects,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",6,True,True
+T1059,Command and Control - Software Component,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",6,True,True
+T1048,Command and Control - Other,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",6,True,True
+T1053,Service Valuation,"The group operates primarily through Telegram channels and used GitHub, alongside various websites and repositories, to host DDoSia and share materials and TTPs with their followers.",6,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.002,Command and Control - Data Encrypted,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.003,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.004,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.005,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.006,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.007,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.008,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.009,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.010,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.011,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.012,Command and Control - Valid Accounts,The group uses “hack and leak” operations and defacement attacks to draw attention to their pro-Russia messaging.,7,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"Sector16 actively maintains an online presence, including a public Telegram channel where they share videos, statements, and claims of compromising U.S. energy infrastructure.",8,True,True
+T1059,Command and Control,"Sector16 actively maintains an online presence, including a public Telegram channel where they share videos, statements, and claims of compromising U.S. energy infrastructure.",8,True,True
+T1210,Exploit Public-Facing Application,"They frequently misrepresent their capabilities and the impacts of their actions, portraying minor incursions as significant breaches, but such incursions can still lead to lost time and resources for operators remediating systems.",9,True,True
+T1059.001,Command and Control Server,Initiate temporary virtual private server (VPS) to execute password brute force software.,10,True,True
+T1059.002,Domain Name System (DNS) Tunneling,Scan for vulnerable devices on the internet with open VNC ports,10,True,True
+T1059.003,Remote Services,Use VNC software to access hosts,10,True,True
+T1059.004,Remote Services,Confirm connection to the vulnerable device,10,True,True
+T1059.005,Remote Services,"Brute force the password, if required",10,True,True
+T1059.006,Remote Services,Gain access to HMI devices,10,True,True
+T1059.007,Remote Services,"Log the confirmed vulnerable device IP address, port, and password",10,True,True
+T1059.001,Brute Force,use brute force password spraying tools to access devices via known default or otherwise weak credentials,11,True,True
+T1027,Web Shell,"abuse popular internet-scraping tools, such as Nmap or OPENVAS",11,True,True
+T1210,Exploit Public-Facing Application,search for visible VNC services,11,True,True
+T1055,Process Injection,Modify usernames/passwords,11,True,True
+T1055.001,Scheduled Task/Job,Modify parameters,11,True,True
+T1055.002,Scheduled Task/Job,Modify device name,11,True,True
+T1055.003,Scheduled Task/Job,Modify instrument settings,11,True,True
+T1055.004,Scheduled Task/Job,Disable alarms,11,True,True
+T1212,Elevation of Privilege,Create loss of view (a technique that mandates local hands-on operator intervention),11,True,True
+T1071,Application Layer Protocol,"Disconnect from the device, ending the VNC connection",11,True,True
+T1059.001,Scheduled Task/Job,Their goal is to gain remote access to HMI devices connected to live control networks.,12,True,True
+T1210,Exploit Public-Facing Application,these services on the default port 5900 or other nearby ports (5901-5910),12,True,True
+T1212,Exploit Use of Outdated or Unpatched Software,these services on the default port 5900 or other nearby ports (5901-5910),12,True,True
+T1216,Masquerading,manipulate available settings from the graphi cal user interface (GUI) on the HMI devices,12,True,True
+T1216.001,Masquerading as a Legitimate System Component,manipulate available settings from the graphi cal user interface (GUI) on the HMI devices,12,True,True
+T1216.002,Masquerading as a System Process,manipulate available settings from the graphi cal user interface (GUI) on the HMI devices,12,True,True

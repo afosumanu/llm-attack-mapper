@@ -1,0 +1,20 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1011.001,Reconnaissance,"Rhysida has predominately been deployed against the education, healthcare, manufacturing, information technology, and government sectors since May 2023.",0,True,True
+T1071.001,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1071.002,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1071.003,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1071.004,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1071.005,Network Scanning,The information in this advisory is derived from related incident response investigations and malware analysis of samples discovered on,0,True,True
+T1059.001,Create Child Process,Prioritize remediating known exploited vulnerabilities.,1,True,True
+T1071.001,Use Pseudonymous or Anonymized Network Service,"Enable multifactor authentication (MFA) for all services to the extent possible, particularly for webmail, VPN, and accounts that access critical systems.",1,True,True
+T1059.001,Exfiltration over HTTP,Rhysida actors have been observed using this for NTDS dumping in various instances.,4,True,True
+T1071.001,Malicious/Unwanted Software,AnyDesk A common software that can be maliciously used by threat actors to obtain remote access and maintain persistence .,4,True,True
+T1071.002,Malicious/Unwanted Software,AnyDesk also supports remote file transfer.,4,True,True
+T1071.003,Malicious/Unwanted Software,AnyDesk A common software that can be maliciously used by threat actors to obtain remote access and maintain persistence .,4,True,True
+T1071.004,Malicious/Unwanted Software,AnyDesk also supports remote file transfer.,4,True,True
+T1071.005,Malicious/Unwanted Software,AnyDesk A common software that can be maliciously used by threat actors to obtain remote access and maintain persistence .,4,True,True
+T1213.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1216.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1218.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1219.001,Data Steganography,The format of the PDF ransom notes could indicate that Rhysida actors only target systems that are compatible with handling PDF documents.,6,True,True
+T1059.001,Use of PsExec,PsExec64.exe edfae1a69522f87b12c6dac3225d930e4848832e3c551ee1e7d31736bf4525ef,7,True,True

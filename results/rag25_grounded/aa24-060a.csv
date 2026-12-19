@@ -1,0 +1,40 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1596,Search Open Technical Databases,open source reporting,0,True,True
+T1593,Search Open Websites/Domains,open source reporting,0,True,True
+T1592.002,Software,Phobos ransomware variants observed as recently as February 2024,0,True,True
+T1592.003,Firmware,"Phobos ransomware incidents impacting state, local, tribal, and territorial (SLTT) governments",0,True,True
+T1591,Gather Victim Org Information,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities",0,True,True
+T1590,Gather Victim Network Information,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities",0,True,True
+T1590.006,Network Security Appliances,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities",0,True,True
+T1659,Content Injection,Phobos ransomware variants observed as recently as February 2024,0,True,True
+T1588.001,Malware,Phobos ransomware variants observed as recently as February 2024,0,True,True
+T1608.001,Upload Malware,Phobos ransomware variants observed as recently as February 2024,0,True,True
+T1587.001,Malware,Phobos ransomware variants observed as recently as February 2024,0,True,True
+T1518.001,Security Software Discovery,Phobos ransomware variants observed as recently as February 2024,0,True,True
+T1595.002,Vulnerability Scanning,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1650,Acquire Access,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1587.004,Exploits,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1189,Drive-by Compromise,"Following successful payload decryption, the threat actors can begin downloading additional malware.",2,True,True
+T1218.013,Mavinject,Phobos actors can use the previous commands to perform various windows shell functions.,2,True,True
+T1070.010,Relocate Malware,Phobos actors can use the previous commands to perform various windows shell functions.,2,True,True
+T1587.001,Malware,"payloads such as SmokeLoader, a backdoor trojan that is often used in conjunction with Phobos.",2,True,True
+T1588.001,Malware,Phobos actors can use the previous commands to perform various windows shell functions.,2,True,True
+T1588.002,Tool,Phobos actors can use the previous commands to perform various windows shell functions.,2,True,True
+T1592.003,Firmware,Phobos actors can use the previous commands to perform various windows shell functions.,2,True,True
+T1608.001,Upload Malware,"Following successful payload decryption, the threat actors can begin downloading additional malware.",2,True,True
+T1010,Application Window Discovery,Phobos ransomware continues to search for and encrypt additional files.,3,True,True
+T1592.002,Gather Victim Host Information,The system’s backup catalog is also deleted.,4,True,True
+T1114.003,Email Forwarding Rule,"See Figure 2 for a list of email providers used by the following Phobos affiliates: Devos, Eight, Elbie, Eking, and Faust.[6]",4,True,True
+T1592.004,Client Configurations,"The system’s boot status policy is set to boot even when there are errors during the boot process, and automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1070.004,File Deletion,volume shadow copies are deleted,4,True,True
+T1485,Data Destruction,volume shadow copies are deleted,4,True,True
+T1204,User Execution,The Phobos ransom note is displayed to the end user using mshta.exe.,4,True,True
+T1558.003,Kerberoasting,Phobos Ransomware SHA 256 Malicious Trojan Executable File Hashes 518544e56e8ccee401ffa1b0a01a10ce23e49ec21ec441c6c7c3951b01c1b19c,5,True,True
+T1558.004,AS-REP Roasting,Phobos Ransomware SHA 256 Malicious Trojan Executable File Hashes 518544e56e8ccee401ffa1b0a01a10ce23e49ec21ec441c6c7c3951b01c1b19c,5,True,True
+T1204.002,Malicious File,Phobos Ransomware SHA 256 Malicious Trojan Executable File Hashes 518544e56e8ccee401ffa1b0a01a10ce23e49ec21ec441c6c7c3951b01c1b19c,5,True,True
+T1036.003,Rename Legitimate Utilities,Win32.exe Ahpdate.exe,5,True,True
+T1525,Implant Internal Image,Phobos Ransomware SHA 256 Malicious Trojan Executable File Hashes 518544e56e8ccee401ffa1b0a01a10ce23e49ec21ec441c6c7c3951b01c1b19c,5,True,True
+T1114,Email Collection,SaraConor@gmx[.]com fquatela@techie[.]com secdatltd@gmx[.]com fredmoneco@tutanota[.]com skymix@tuta[.]io getdata@gmx[.]com sory@countermail[.]com greenbookBTC@gmx[.]com spacegroup@tuta[.]io greenbookBTC@protonmail[.]com stafordpalin@protonmail[.]com helperfiles@gmx[.]com starcomp@keemail[.]me helper,5,True,True
+T1518.002,Backup Software Discovery,Phobos Ransomware SHA 256 Malicious Trojan Executable File Hashes 518544e56e8ccee401ffa1b0a01a10ce23e49ec21ec441c6c7c3951b01c1b19c,5,True,True
+T1213.005,Messaging Applications,Phobos Ransomware SHA 256 Malicious Trojan Executable File Hashes 518544e56e8ccee401ffa1b0a01a10ce23e49ec21ec441c6c7c3951b01c1b19c,5,True,True
+T1119,Automated Collection,Phobos Ransomware SHA 256 Malicious Trojan Executable File Hashes 518544e56e8ccee401ffa1b0a01a10ce23e49ec21ec441c6c7c3951b01c1b19c,5,True,True

@@ -1,0 +1,11 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1011.001,Reconnaissance,"Prevent initial access by implementing domain name system (DNS) filtering and web access firewalls, and training users to spot social engineering attempts.",0,True,True
+T1071.001,Network Scanning,,0,True,True
+T1059.001,Establishing Persistence via Run Key Value Modification,Interlock actors used a PowerShell command designed to add a run key value named “Chrome Updater” that uses a specific log file as an argument upon user login.,3,True,True
+T1003.001,Use of Legitimate Tools for Malicious Purposes,AnyDesk A common legitimate remote monitoring and management (RMM) tool maliciously used by Interlock actors to obtain remote access and maintain persistence.,5,True,True
+T1003.002,Use of Legitimate Tools for Malicious Purposes,Cobalt Strike A penetration testing tool used by security professionals to test the security of networks and systems.,5,True,True
+T1003.003,Use of Legitimate Tools for Malicious Purposes,"PowerShell A cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",5,True,True
+T1003.004,Use of Legitimate Tools for Malicious Purposes,PSExec A tool designed to run programs and execute commands on remote systems.,5,True,True
+T1003.005,Use of Legitimate Tools for Malicious Purposes,PuTTY.exe An open source file transfer application commonly used to remotely connect to systems via Secure Shell (SSH).,5,True,True
+T1003.006,Use of Legitimate Tools for Malicious Purposes,"ScreenConnect A remote support, access, and meeting software that allows users to control devices remotely over the internet.",5,True,True
+T1003.007,Use of Legitimate Tools for Malicious Purposes,"SystemBC Enables Interlock actors to compromise systems, run commands, download",5,True,True

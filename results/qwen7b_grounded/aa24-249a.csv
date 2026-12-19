@@ -1,0 +1,6 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Scripting Interpreter: PowerShell,"Cyber actors performed lateral movement from compromised web servers to exploit a corporate Microsoft Windows network, commonly using psexec.py from the Impacket framework. The script secretsdump.py from the Impacket framework was used to obtain domain credentials.",6,True,True
+T1552.001,Credential Access,The script secretsdump.py from the Impacket framework was used to obtain domain credentials.,6,True,True
+T1566.001,Credential Dumping,The script secretsdump.py from the Impacket framework was used to obtain domain credentials.,6,True,True
+T1090.004,Proxy,Configuring a proxy within the victim infrastructure and executing commands within the network via ProxyChains.,7,True,True
+T1059.001,Command and Scripting Interpreter,usr/local/www/apache24 /data/-redacted- /plugins/extension/10ooml a/10oomla.php if (isset($ POST [,8,True,True

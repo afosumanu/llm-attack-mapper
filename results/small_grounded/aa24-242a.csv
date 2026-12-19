@@ -1,0 +1,10 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1001.001,Data Exfiltration,"Data exfiltration has been observed through the usage of tools such as PuTTY , Amazon AWS S3 buckets/tools , HTTP POST requests , WinSCP, Rclone, Cobalt Strike, Metasploit, and other methods.",4,True,True
+T1059.001,Exfiltration over HTTP,The ransomware executable does not typically encrypt executable files.,5,True,True
+T1059.002,Exfiltration over HTTP,The ransomware executable does not typically encrypt executable files.,5,True,True
+T1011.001,Lateral Movement,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.001,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.002,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.003,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.004,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True
+T1071.005,Malware Installation,A random file extension is added to file names and a ransom note generally titled How To Restore Your Files.txt is left on the compromised system.,5,True,True

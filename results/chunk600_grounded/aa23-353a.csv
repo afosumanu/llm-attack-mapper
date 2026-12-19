@@ -1,0 +1,19 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Email,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1059,Command and Control,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1210,Exploit Public-Facing Application,"This ALPHV Blackcat update has the capability to encrypt both Windows and Linux devices, and VMWare instances.",0,True,True
+T1204,User Execution,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1056,Input Capture,ALPHV Blackcat affiliates have extensive networks and experience with ransomware and data extortion operations.,0,True,True
+T1056.001,Input Capture - Email,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1056.002,Input Capture - Web,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1056.003,Input Capture - Network,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1056.004,Input Capture - Local,ALPHV Blackcat actors have since employed improvised communication methods by creating victim-specific emails to notify of the initial compromise.,0,True,True
+T1059.001,Command and Control (C2) Server,ALPHV Blackcat affiliates claim to use Brute Ratel C4 [S1063] and Cobalt Strike [S1054] as beacons to command and control servers.,1,True,True
+T1059,Command and Control (C2) Server,ALPHV Blackcat affiliates claim to use Brute Ratel C4 [S1063] and Cobalt Strike [S1054] as beacons to command and control servers.,1,True,True
+T1059.001,Command and Control Server Infrastructure,Domain resources.docusong[.]com Command and Control Server,2,True,True
+T1059.002,Command and Control Server Infrastructure,Domain Fisa99.screenconnect[.]com ScreenConnect Remote Access,2,True,True
+T1059.002,Command and Control Server Infrastructure,Domain pcrendal[.]com Command and Control Server,2,True,True
+T1059.002,Command and Control Server Infrastructure,Domain instance-qqemas-relay[.]screenconnect[.]com ScreenConnect Remote Access,2,True,True
+T1059.002,Command and Control Server Infrastructure,Domain instance-rbjvws-relay.screenconnect[.]com ScreenConnect Remote Access,2,True,True
+T1059.003,Command and Control Server Infrastructure,IP Address 5.199.168.24 Command and Control Server,2,True,True
+T1059.003,Command and Control Server Infrastructure,IP Address 91.92.254.193 SimpleHelp Remote Access,2,True,True

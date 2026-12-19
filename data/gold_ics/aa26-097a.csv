@@ -1,0 +1,3 @@
+technique_id,technique_name,tactic
+T0883,Internet Accessible Device,Initial Access
+T0885,Commonly Used Port,Command and Control

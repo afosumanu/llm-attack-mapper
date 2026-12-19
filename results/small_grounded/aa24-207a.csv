@@ -1,0 +1,40 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1213.001,Use of Privilege Escalation,The actors leverage custom tools and malware for discovery and execution.,4,True,True
+T1216.001,Use of Privilege Escalation,The actors leverage custom tools and malware for discovery and execution.,4,True,True
+T1218.001,Use of Privilege Escalation,The actors leverage custom tools and malware for discovery and execution.,4,True,True
+T1219.001,Use of Privilege Escalation,The actors leverage custom tools and malware for discovery and execution.,4,True,True
+T1001.002,Lateral Movement,"The group logs active window changes, clipboard data, and keystrokes and saves the collected logging information to the %Temp% directory.",6,True,True
+T1059.001,EXFILTRATE,def2f01fbd4be85f48101e5ab7ddd82efb720e67daa6838f30fd8dcda1977563,8,True,True
+T1213.001,CREATE_SERVICE_ACCOUNT,452ca47230afd4bb85c45af54fcacbfa544208ef8b4604c3c5caefe3a64dcc19,8,True,True
+T1216.001,CREATE_USER_IN_SERVICE_ACCOUNT,452ca47230afd4bb85c45af54fcacbfa544208ef8b4604c3c5caefe3a64dcc19,8,True,True
+T1218.001,CREATE_USER_IN_GUEST_SERVICE_ACCOUNT,452ca47230afd4bb85c45af54fcacbfa544208ef8b4604c3c5caefe3a64dcc19,8,True,True
+T1219.001,CREATE_SERVICE_ACCOUNT_IN_GUEST_SERVICE_ACCOUNT,452ca47230afd4bb85c45af54fcacbfa544208ef8b4604c3c5caefe3a64dcc19,8,True,True
+T1059.001,Use of Base64 Encoding,strings: $config_os_w = ,11,True,True
+T1059.001,Initiate a CMD session first,Initiate a CMD session first.,12,True,True
+T1059.002,CMD is not open,CMD is not open,12,True,True
+T1059.003,Couldn't write command,Couldn't write command,12,True,True
+T1059.004,Couldn't write to CMD: CMD not open,Couldn't write to CMD: CMD not open,12,True,True
+T1059.001,Use of Obfuscated Files or Encoded Command and Control Sign,fullword ascii condition: uint16(0) == 0x5a4d and all of them,13,True,True
+T1071.001,Use of Credential Dumping,uint16(0) == 0x5a4d and all of them,13,True,True
+T1074.001,Use of Fileless Malware,uint16(0) == 0x5a4d and all of them,13,True,True
+T1078.001,Use of Command and Control Channel,uint16(0) == 0x5a4d and all of them,13,True,True
+T1059.001,Use of Base64 Encoding,"448bcf 4533c0 } // n = 5, score = 200 // 33c0 | jmp 5 // 89442438 | dec eax // 89442430 | mov eax, ecx // 448bcf | movzx eax, byte ptr [eax] // 4533c0 | dec eax",14,True,True
+T1059.001,Use of Encrypted Channel,"c1e918 | dec eax // c1e808 | lea ecx, [0xbda0] // 41bf00000080 | dec esp",15,True,True
+T1059.003,Use of Encrypted Channel,"75d4 | lea ecx, [0xeb31] // 488d1d7f6c0100 | shr ecx, 0x18 // 488b4bf8 | shr eax, 8 // 4885c9 | inc ecx // 740b | mov edi, 0x80000000",15,True,True
+T1059.008,Use of Encrypted Channel,4883ec30 | jne 0xdf // 498bd8 |,15,True,True
+T1059.001,Create Child Process,"lea edx, [0xc9d0] // 4885c0 | inc ecx",16,True,True
+T1059.003,Use of Encoded Command and Control (C2) Communication,"89856cf6ffff | mov dword ptr [ebp - 0x994], eax // 8b8d70f6ffff | mov ecx, dword ptr [ebp - 0x990] // 8a11 | mov dl, byte ptr [ecx] $sequence_9 = { 0355f0 0fb602 0fb64df7 33c1 0fb655fc 33c2 } // n = 6, score = 200 // 0355f0 | add edx, dword ptr [ebp - 0x10] // 0fb602 | movzx eax, byte ptr [edx] // 0",17,True,True
+T1059.004,Use of Encoded Command and Control (C2) Communication,"0fb64df7 | movzx ecx, byte ptr [ebp - 9] // 33c1 | xor eax, ecx // 0fb655fc | movzx edx, byte ptr [ebp - 4] // 33c2 | xor eax, edx $sequence_10 = { d1e9 894df8 8b5518 8955fc c745f000000000 } // n = 5, score = 200 // d1e9 | shr ecx, 1 // 894df8 | mov dword ptr [ebp - 8], ecx // 8b5518 | mov edx, ",17,True,True
+T1059.005,Use of Encoded Command and Control (C2) Communication,"8b5518 | mov edx, dword ptr [ebp + 0x18] // 8955fc | mov dword ptr [ebp - 4], edx // c745f000000000 | mov dword ptr [ebp - 0x10], 0 $sequence_11 = { 8b4df0 3b4d10 0f8d90000000 8b5508 0355f0 0fb602 } // n = 6, score = 200 // 8b4df0 | mov ecx, dword ptr [ebp - 0x10] // 3b4d10 | cmp ecx, dword ptr [ebp",17,True,True
+T1059.001,Use of Elevation,"mov edx, dword ptr [ebp + 8] // 0355f0",18,True,True
+T1059.002,Use of Privilege Escalation,"mov dword ptr [ebp + 0x14], ecx // 8b45f8",18,True,True
+T1059.003,Use of Privilege Escalation,"mov eax, dword ptr [ebp - 8] // c1e018",18,True,True
+T1059.004,Use of Privilege Escalation,"shr ecx, 8 // 0bc1",18,True,True
+T1059.005,Use of Privilege Escalation,"or eax, ecx // 894518",18,True,True
+T1059.006,Use of Privilege Escalation,"mov dword ptr [ebp + 0x18], eax // 8b5514",18,True,True
+T1059.007,Use of Privilege Escalation,"mov edx, dword ptr [ebp + 0x14] // 8955f8",18,True,True
+T1059.008,Use of Privilege Escalation,"mov dword ptr [ebp - 8], edx // 8b4518",18,True,True
+T1059.009,Use of Privilege Escalation,"mov eax, dword ptr [ebp + 0x18] // 8945fc",18,True,True
+T1059.010,Use of Privilege Escalation,"mov dword ptr [ebp - 4], eax // e9????????",18,True,True
+T1059.001,Command Line Activity and Remote Access Monitoring,"Deploying endpoint agents or other monitoring mechanisms, blocking unnecessary outbound connections, blocking external access to administrator panels and services or turning them off entirely, and segmenting the network to prevent lateral movement from a compromised web server to critical assets.",19,True,True
+T1059.001,Use of Malicious Tool,Page 26,20,True,True

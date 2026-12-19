@@ -1,0 +1,18 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Software Component,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1053,Command and Control - Commonly Used Port,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1056,Command and Control - Additional Software,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1059,Command and Control,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1041,Command and Control - Custom Implementation,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1052,Command and Control - Data Encrypted,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1055,Command and Control - Data Exfiltration,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1057,Command and Control - Data Exfiltration via Web,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1059.002,Command and Control - Data Exfiltration via Web for Data,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1059.003,Command and Control - Data Exfiltration via Web for Data,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1059.004,Command and Control - Data Exfiltration via Web for Data,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1059.001,Command and Control - Custom C2 Protocol,The threat actors quickly established a DLS on the Tor network to list victims and publish exfiltrated data.,1,True,True
+T1056,Exfiltration Over Command and Control,The threat actors quickly established a DLS on the Tor network to list victims and publish exfiltrated data.,1,True,True
+T1056.001,Exfiltration Over Command and Control - Custom Command and C,The threat actors quickly established a DLS on the Tor network to list victims and publish exfiltrated data.,1,True,True
+T1056.002,Exfiltration Over Command and Control - Custom Command and C,The threat actors quickly established a DLS on the Tor network to list victims and publish exfiltrated data.,1,True,True
+T1056.003,Exfiltration Over Command and Control - Custom Command and C,The threat actors quickly established a DLS on the Tor network to list victims and publish exfiltrated data.,1,True,True
+T1056.004,Exfiltration Over Command and Control - Custom Command and C,The threat actors quickly established a DLS on the Tor network to list victims and publish exfiltrated data.,1,True,True

@@ -1,0 +1,27 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Software Component,"These actions disrupted PLCs across several U.S. critical infrastructure sectors through malicious project file interactions and manipulation of data on human machine interface (HMI) and supervisory control and data acquisition (SCADA) displays, resulting in operational disruption and financial loss",0,True,True
+T1047,Web Shell,malicious project file interactions,0,True,True
+T1053,Scheduled Task/Job,place the physical mode switch on the controller into run position,0,True,True
+T1059,Command and Control,traffic originating from foreign hosting providers,0,True,True
+T1046,Execution through API,manipulation of data on human machine interface (HMI) and supervisory control and data acquisition (SCADA) displays,0,True,True
+T1056,Query Registry,Qu ery available logs for the provided indicators of compromise (IOCs),0,True,True
+T1057,Scheduled Task/Job,"F or Rockwell Automation devices, place the physical mode switch on the controller into run position",0,True,True
+T1041,Resource Hijacking,malicious changes in reusable code modules exploited within Rockwell Automation PLC programs,0,True,True
+T1059.001,Command and Control - Software Component,"The group targeted devices spanning multiple U.S. critical infrastructure sectors, including Government Services and Facilities (to include local municipalities), Water and Wastewater Systems (WWS), and Energy Sectors.",1,True,True
+T1059,Command and Control,"In a few cases, this activity caused operational disruption and financial loss.",1,True,True
+T1041,Command and Control - Application,The authoring agencies assess a group of Iranian-affiliated APT actors is conducting this activity to cause disruptive effects within the United States.,1,True,True
+T1056,Input Capture,"The group targeted devices spanning multiple U.S. critical infrastructure sectors, including Government Services and Facilities (to include local municipalities), Water and Wastewater Systems (WWS), and Energy Sectors.",1,True,True
+T1046,Execution,"In a few cases, this activity caused operational disruption and financial loss.",1,True,True
+T1053,Scheduled Task/Job,The authoring agencies assess a group of Iranian-affiliated APT actors is conducting this activity to cause disruptive effects within the United States.,1,True,True
+T1052,Exfiltration Over Command and Control Channel,"The group targeted devices spanning multiple U.S. critical infrastructure sectors, including Government Services and Facilities (to include local municipalities), Water and Wastewater Systems (WWS), and Energy Sectors.",1,True,True
+T1052.001,Exfiltration Over Command and Control Channel - Internal,"In a few cases, this activity caused operational disruption and financial loss.",1,True,True
+T1059.001,Command and Control Server,"The actors used leased, third-party hosted infrastructure and manufacturers’ PLC programming software to connect to misconfigured victim PLCs.",2,True,True
+T1059,Command and Control,"The actors used leased, third-party hosted infrastructure and manufacturers’ PLC programming software to connect to misconfigured victim PLCs.",2,True,True
+T1047,Web Shell,"The actors used leased, third-party hosted infrastructure and manufacturers’ PLC programming software to connect to misconfigured victim PLCs.",2,True,True
+T1210,Exploit Public-Facing Application,"Inbound malicious traffic has been observed targeting PLC devices on the following ports: 44818, 2222, 102, and 502, as well as targeting modems on port 22.",2,True,True
+T1055,Process Injection,Analysis indicated the project file retained ladder logic for downstream function but added logic that overrode specific instruction sets responsible for maintaining safe operating parameters in the victim’s environment.,2,True,True
+T1056,API Hooking,Analysis indicated the project file retained ladder logic for downstream function but added logic that overrode specific instruction sets responsible for maintaining safe operating parameters in the victim’s environment.,2,True,True
+T1057,Scheduled Task/Job,"The actors used leased, third-party hosted infrastructure and manufacturers’ PLC programming software to connect to misconfigured victim PLCs.",2,True,True
+T1059.002,Scheduled Task/Job: Scheduled Task,"The actors used leased, third-party hosted infrastructure and manufacturers’ PLC programming software to connect to misconfigured victim PLCs.",2,True,True
+T1210,Exploit Public-Facing Application,"The authoring agencies observed Iranian-affiliated APT actors using configuration software—such as Rockwell Automation’s Studio 5000 Logix Designer, Schneider Electric’s EcoStruxure Control Expert, and Siemens’ Totally Integrated Automation (TIA) Portal—on leased, third-party hosted infrastructure",3,True,True
+T1212,Server Software Component,"The authoring agencies observed Iranian-affiliated APT actors using configuration software—such as Rockwell Automation’s Studio 5000 Logix Designer, Schneider Electric’s EcoStruxure Control Expert, and Siemens’ Totally Integrated Automation (TIA) Portal—on leased, third-party hosted infrastructure",3,True,True

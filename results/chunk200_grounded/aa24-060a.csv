@@ -1,0 +1,47 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Remote Services,Secure RDP ports to prevent threat actors from abusing and leveraging RDP tools.,1,True,True
+T1059,Remote Services,Secure RDP ports to prevent threat actors from abusing and leveraging RDP tools.,1,True,True
+T1059.001,Command and Control Server Infrastructure,Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools,2,True,True
+T1046,Network Service Scanning,using internet protocol (IP) scanning tools,2,True,True
+T1204,User Execution,leveraging phishing campaigns to drop hidden payloads,2,True,True
+T1210,Exploit Public-Facing Application,to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows environments.,3,True,True
+T1053,Spoofing,"Alternatively, threat actors send spoofed email attachments that are embedded with hidden payloads such as SmokeLoader, a backdoor trojan that is often used in conjunction with Phobos.",3,True,True
+T1204,User Execution,"The Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for",3,True,True
+T1055,Process Injection,"After SmokeLoader’s hidden payload is downloaded onto the victim’s system, threat actors use the malware’s functionality to download the Phobos payload and exfiltrate data from the compromised system.",3,True,True
+T1056,API Call,"The Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for",3,True,True
+T1059,Command and Control,"The Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for",3,True,True
+T1052,Query Registry,"The Windows command shell enables threat actors to control various aspects of a system, with multiple permission levels required for",3,True,True
+T1059.002,Command and Control: Registry Run Keys / Start Folder,Phobos has also been observed using Windows Startup folders and Run Registry Keys such as C:/Users\Admin\AppData\Local\directory to maintain persistence within compromised environments.,5,True,True
+T1059.003,Exfiltration Over Command and Control Channel,Data is typically archived as either a .rar or .zip file to be later exfiltrated.,6,True,True
+T1021,Remote Services,"Most extortion occurs via email; however, some affiliate groups have used voice calls to contact victims.",6,True,True
+T1056.001,Process Injection,Phobos ransomware continues to search for and encrypt additional files.,6,True,True
+T1059.001,Command and Control: Stolen Data via Web Service,The commands above are observed during the execution of a Phobos encryption executable.,7,True,True
+T1059.002,Command and Control: Stolen Data via Web Service,"A Phobos encryption executable spawns a cmd.exe process, which then executes the commands listed in Table 1 with their respective Windows system executables.",7,True,True
+T1059.004,Command and Control: Stolen Data via Web Service,The commands above are observed during the execution of a Phobos encryption executable.,7,True,True
+T1059.005,Command and Control: Stolen Data via Web Service,"A Phobos encryption executable spawns a cmd.exe process, which then executes the commands listed in Table 1 with their respective Windows system executables.",7,True,True
+T1059.007,Command and Control: Stolen Data via Web Service,The commands above are observed during the execution of a Phobos encryption executable.,7,True,True
+T1059.008,Command and Control: Stolen Data via Web Service,"A Phobos encryption executable spawns a cmd.exe process, which then executes the commands listed in Table 1 with their respective Windows system executables.",7,True,True
+T1059.010,Command and Control: Stolen Data via Web Service,The commands above are observed during the execution of a Phobos encryption executable.,7,True,True
+T1059.011,Command and Control: Stolen Data via Web Service,"A Phobos encryption executable spawns a cmd.exe process, which then executes the commands listed in Table 1 with their respective Windows system executables.",7,True,True
+T1059.001,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.002,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.003,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.004,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.005,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.006,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.007,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.008,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.009,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.010,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.011,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.012,Command and Control (C2) Server,The system’s backup catalog is also deleted.,8,True,True
+T1059.001,Command and Control (C2) Server,cobaltstrike_shellcode[.]exe (C2 activity),9,True,True
+T1059.002,Command and Control (C2) Server,185.202.0[.]111 (December 2023) .txt,9,True,True
+T1059.003,Command and Control (C2) Server,185.202.0[.]111 (September 2023) Win32.exe,9,True,True
+T1059.003,Command and Control (C2) Server,194.165.16[.]4 (October 2023) Win32.exe,9,True,True
+T1059.003,Command and Control (C2) Server,147.78.47[.]224 (December 2023) Executable and Linkable Format (ELF),9,True,True
+T1059.003,Command and Control (C2) Server,185.202.0[.]111 (December 2023) .txt,9,True,True
+T1059.003,Command and Control (C2) Server,185.202.0[.]111 (September 2023) Win32.exe,9,True,True
+T1059.003,Command and Control (C2) Server,194.165.16[.]4 (October 2023) Win32.exe,9,True,True
+T1059.003,Command and Control (C2) Server,147.78.47[.]224 (December 2023) Executable and Linkable Format (ELF),9,True,True
+T1059.003,Command and Control (C2) Server,185.202.0[.]111 (December 2023) .txt,9,True,True

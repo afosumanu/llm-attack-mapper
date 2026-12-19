@@ -1,0 +1,3 @@
+level,tp,fp,fn,precision,recall,f1
+parent,38,72,415,0.345,0.084,0.135
+strict,28,191,502,0.128,0.053,0.075

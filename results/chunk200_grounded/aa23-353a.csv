@@ -1,0 +1,31 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control Server Infrastructure,"This ALPHV Blackcat update has the capability to encrypt both Windows and Linux devices, and VMWare instances.",2,True,True
+T1210,Exploit Public-Facing Application,remediation of known exploited vulnerabilities.,2,True,True
+T1021,Remote Services,ALPHV Blackcat affiliates have extensive networks and experience with ransomware and data extortion operations.,2,True,True
+T1056,Input Capture,The actors also obtain passwords from,3,True,True
+T1210,Exploit Public-Facing Application,"ALPHV Blackcat affiliates use the open source adversary-in-the-middle attack framework Evilginx2, which allows them to obtain multifactor authentication (MFA) credentials, login credentials, and session cookies.",3,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"communicate with victims via TOR [S0183], Tox, email, or encrypted applications",4,True,True
+T1059,Command and Control,"communicate with victims via TOR [S0183], Tox, email, or encrypted applications",4,True,True
+T1053,Scheduled Task/Job,The ransomware is then deployed,4,True,True
+T1056,API Hooking,The ransomware is then deployed,4,True,True
+T1057,Boot or System Services: Win32 API,The ransomware is then deployed,4,True,True
+T1059.002,Command and Control - Data Encrypted/Hidden,"Then Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data",4,True,True
+T1059.003,Command and Control - Data Exfiltration,"Then Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data",4,True,True
+T1059.004,Command and Control - Data Exfiltration via Web Service,"Then Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data",4,True,True
+T1059.005,Command and Control - Data Exfiltration via Web Service,"Then Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data",4,True,True
+T1059.006,Command and Control - Data Exfiltration via Web Service,"Then Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data",4,True,True
+T1059.007,Command and Control - Data Exfiltration via Web Service,"Then Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data",4,True,True
+T1059.008,Command and Control - Data Exfiltration via Web Service,"Then Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data",4,True,True
+T1059.001,Command and Control (C2) Server,CobaltStrike BEACON LMtool.exe,5,True,True
+T1059.002,Command and Control (C2) Server,CobaltStrike BEACON Info.exe,5,True,True
+T1059.003,Command and Control (C2) Server,CobaltStrike BEACON ConnectivityDiagnos.exe,5,True,True
+T1059.005,Command and Control (C2) Server,CobaltStrike BEACON af28b78c64a9effe3de0e5ccc778527428953837948d913d64dbd0fa45942021,5,True,True
+T1059.006,Command and Control (C2) Server,CobaltStrike BEACON bbfe7289de6ab1f374d0bcbeecf31cad2333b0928ea883ca13b9e733b58e27b1,5,True,True
+T1059.008,Command and Control (C2) Server,CobaltStrike BEACON 004ba0454feb2c4033ff0bdb2ff67388af0c41b6,5,True,True
+T1059.001,Command and Control Server Infrastructure,Domain resources.docusong[.]com Command and Control Server,6,True,True
+T1059.002,Command and Control Server Infrastructure,Domain Fisa99.screenconnect[.]com ScreenConnect Remote Access,6,True,True
+T1059.002,Command and Control Server Infrastructure,Domain pcrendal[.]com Command and Control Server,6,True,True
+T1059.002,Command and Control Server Infrastructure,Domain instance-qqemas-relay[.]screenconnect[.]com ScreenConnect Remote Access,6,True,True
+T1059.002,Command and Control Server Infrastructure,Domain instance-rbjvws-relay.screenconnect[.]com ScreenConnect Remote Access,6,True,True
+T1059.003,Command and Control Server Infrastructure,IP Address 5.199.168.24 Command and Control Server,6,True,True
+T1059.003,Command and Control Server Infrastructure,IP Address 91.92.254.193 SimpleHelp Remote Access,6,True,True

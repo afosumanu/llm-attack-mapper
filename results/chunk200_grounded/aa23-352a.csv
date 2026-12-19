@@ -1,0 +1,81 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.002,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.003,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.004,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.005,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.006,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.007,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.008,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.009,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.010,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.011,Command and Control (C2) Server,"The advisory was updated to reflect new TTPs employed by Play ransomware group, as well as provide current IOCs/remove outdated IOCs for effective threat hunting.",1,True,True
+T1059.001,Command and Control - Email,Each victim receives a unique @gmx.de or @web[.]de email for communications.,2,True,True
+T1059.002,Command and Control - Telephone,A portion of victims are contacted via telephone and are threatened with the release of the stolen data and encouraged to pay the ransom.,2,True,True
+T1059.003,Command and Control - Other,"Ransom notes do not include an initial ransom demand or payment instructions; rather, victims are instructed to contact the threat actors via email.",2,True,True
+T1040,Network Sniffing,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",2,True,True
+T1059.003,Automated Collection,exploitation of public-facing applications,3,True,True
+T1059.002,Software Deployment Tools,exploitation of public-facing applications,3,True,True
+T1021,Remote Services,Play ransomware actors have been observed using external-facing services such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN),3,True,True
+T1021.001,Remote Desktop Protocol,Play ransomware actors have been observed using external-facing services such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN),3,True,True
+T1021.002,Virtual Private Network,Play ransomware actors have been observed using external-facing services such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN),3,True,True
+T1071,Abuse of Elevation of Privilege,"abuse of valid accounts, likely purchased on the dark web",3,True,True
+T1071.001,Valid Accounts,"abuse of valid accounts, likely purchased on the dark web",3,True,True
+T1059.001,Command and Control,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.002,Command and Control Server,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.003,Command and Control Client,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.004,Command and Control: Commonly Used Port,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.005,Command and Control: Data Encrypted,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.006,Command and Control: Exfiltration Over Command and Control,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.007,Command and Control: Exfiltration Over Command and Control: ,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.008,Command and Control: Exfiltration Over Command and Control: ,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.009,Command and Control: Exfiltration Over Command and Control: ,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.010,Command and Control: Exfiltration Over Command and Control: ,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.011,Command and Control: Exfiltration Over Command and Control: ,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC",4,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,The actors then use WinSCP to transfer data from a compromised network to actor-controlled accounts.,5,True,True
+T1056,Input Capture,tools and a ransom note titled ReadMe[.]txt are placed in C:/Users/Public/Music/,5,True,True
+T1056.001,Input Capture - Local Input,tools and a ransom note titled ReadMe[.]txt are placed in C:/Users/Public/Music/,5,True,True
+T1056.002,Input Capture - Network Input,The actors then use WinSCP to transfer data from a compromised network to actor-controlled accounts.,5,True,True
+T1056.003,Input Capture - Output,The ransom note directs victims to contact the Play ransomware group at an email address ending in @gmx[.]de or @web[.]de.,5,True,True
+T1056.004,Input Capture - Output - Email,The ransom note directs victims to contact the Play ransomware group at an email address ending in @gmx[.]de or @web[.]de.,5,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"The ransomware binary supports command line arguments; however, if no command line arguments are passed, the malware powers off all VMs and encrypts files related to VMs using randomly generated per-file keys.",6,True,True
+T1059.002,Command and Control - Data Encrypted,The ransomware binary employs AES-256 as its encryption algorithm.,6,True,True
+T1059.003,Command and Control - Data Encrypted,"The targeted file extensions include .vmdk, .vmem, .vmsd, .vmsn, .vmx, .vmxf, .vswp, .vmss, .nvram, .vmtx, and .log.",6,True,True
+T1046,Execution,"The ESXi variant of Play ransomware invokes shell commands specific to the ESXi environment to conduct tasks, including powering off all running Virtual Machines (VMs), listing machines names, and setting the welcome message of the ESXi interface to the campaign-specific ransom note.",6,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,"Through command line flags, the binary supports additional functionality likely used for development and debugging, including exempting specific VMs from encryption, targeting only one file for encryption, or skipping the file extension check and attempting to encrypt all files.",7,True,True
+T1059,Command and Control,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.002,Command and Control - Custom Command and Control Server,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.003,Command and Control - Custom Command and Control Client,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.004,Command and Control - Custom Command and Control Protocol,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.005,Command and Control - Custom Command and Control Server,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.006,Command and Control - Custom Command and Control Client,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.007,Command and Control - Custom Command and Control Protocol,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.008,Command and Control - Custom Command and Control Server,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.009,Command and Control - Custom Command and Control Client,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.010,Command and Control - Custom Command and Control Protocol,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.011,Command and Control - Custom Command and Control Server,the ESXi variant must be recompiled for each campaign,7,True,True
+T1059.001,Command and Control: Standard Command and Control Protocol,Play ransomware actors have used it to transfer data from a compromised network to actor-controlled accounts.,8,True,True
+T1059,Command and Control,Play ransomware actors have used it to assist with lateral movement and file execution.,8,True,True
+T1055,Process Injection,PsExec A tool designed to run programs and execute commands on remote systems.,8,True,True
+T1053,Scheduled Task/Job,"PowerTool A Windows utility designed to improve speed, remove bloatware, protect privacy, and eliminate data collection, among other things.",8,True,True
+T1055,Process Injection,"PowerShell A cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework, which runs on Windows, Linux, and macOS.",8,True,True
+T1055,Process Injection,Cobalt Strike A penetration testing tool used by security professionals to test the security of networks and systems. Play ransomware actors have used it to assist with lateral movement and file execution.,8,True,True
+T1003,OS Credential Dumping,Mimikatz Allows users to view and save authentication credentials such as Kerberos tickets. Play ransomware actors have used it to add accounts to domain controllers.,8,True,True
+T1057,Boot or System Services,WinPEAS Used to search for additional privilege escalation paths.,8,True,True
+T1021,Remote Services,"WinSCP Windows Secure Copy is a free and open source Secure Shell (SSH) File Transfer Protocol, File Transfer Protocol, WebDAV, Amazon S3, and secure copy protocol client. Play ransomware actors have used it to transfer data from a compromised network to actor-controlled accounts.",8,True,True
+T1046,Network Service Discovery,Microsoft Nltest Used by Play ransomware actors for network discovery.,8,True,True
+T1059.001,Command and Control - Custom Command and Control Protocol,Plink Used to establish persistent SSH tunnels.,9,True,True
+T1059,Command and Control,Plink Used to establish persistent SSH tunnels.,9,True,True
+T1059.002,Command and Control - Data Encrypted,Usysdiag.exe Associated with HRsword; changes settings of System certificates,9,True,True
+T1059.003,Command and Control - Data Encrypted,Hi.exe Associated with ransomware,9,True,True
+T1059.004,Command and Control - Data Encrypted,SystemBC Malware EXE,9,True,True
+T1059.005,Command and Control - Data Encrypted,SystemBC malware DLL,9,True,True
+T1059.006,Command and Control - Data Encrypted,SHA256 Hash of public ECDSA key,9,True,True
+T1059.007,Command and Control - Data Encrypted,SHA-256 Hash of public ED25519 Key for WinSCP Server,9,True,True
+T1059.008,Command and Control - Data Encrypted,HRsword.exe Disables endpoint protection,9,True,True
+T1059.009,Command and Control - Data Encrypted,GRIXBA Gt_net.exe Custom data gathering tool,9,True,True
+T1059.010,Command and Control - Data Encrypted,PSexesvc.exe Custom Play “psexesvc”,9,True,True
+T1059.011,Command and Control - Data Encrypted,C59F3C8D61D940B56436C14BC148C1FE98862921B8F7BAD97F,9,True,True
+T1212,User Execution: Malware,5CE1321AA3381A SHA-256 Hash of public ED25519 Key WinSCP Server,10,True,True
+T1212,User Execution: Malware,372F7B45A141BB0709D578BC716CBCA03104258822C4290CCB EB600223850158 SHA-256 Hash of public ED25519 Key WinSCP Server,10,True,True

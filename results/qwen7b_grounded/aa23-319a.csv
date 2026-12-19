@@ -1,0 +1,12 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1003.008,Lateral Movement - Living off the Land - Command and Script侃,"In one instance of using compromised credentials, actors leveraged net commands within PowerShell to identify logged-in users and perform reconnaissance on network accounts within the victim environment.",2,True,True
+T1003.001,Exfiltration Over Alternative Protocol,"AZCopy A command-line utility that you can use to copy blobs or files to, from, or between Azure storage accounts.",4,True,True
+T1059.001,Command and Scripting Interpreter: PowerShell,PowerView A PowerShell tool used to gain situational awareness of Windows domains.,4,True,True
+T1132.001,System Network Configuration Discovery,PowerView A PowerShell tool used to gain situational awareness of Windows domains.,4,True,True
+T1136.001,System Information Discovery,PowerView A PowerShell tool used to gain situational awareness of Windows domains.,4,True,True
+T1566.001,Execution of Command-Line Interfaces,"Rhysida actors created two folders in the C:\ drive labeled in and out, which served as a staging directory (central location) for hosting malicious executables.",4,True,True
+T1059.001,Command and Scripting Interpreter: Windows Command Shell,"Registry modification commands are not obfuscated, displayed as plain-text strings and executed via cmd.exe.",5,True,True
+T1112,Impact Analysis,Identifies an extension block list of files to encrypt and not encrypt.,5,True,True
+T1003.003,File and Directory Permissions Modification: Modify File or羹,Identifies an extension block list of files to encrypt and not encrypt.,5,True,True
+T1048,Data Encrypted for Impact: Ransomware,Rhysida’ s encryptor runs a file to encrypt and modify all targeted files to display a .rhysida extension.[4],5,True,True
+T1098.004,Data Encrypted for Impact: Ransomware - Double Extortion,Data Extortion Rhysida actors reportedly engage in “double extortion” —demanding a ransom payment to decrypt victim data and threatening to publish the,5,True,True

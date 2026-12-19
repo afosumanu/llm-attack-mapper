@@ -1,0 +1,10 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1011.001,Reconnaissance,The Gunra ransomware variant first appeared in 2025 and expanded to RaaS operations in 2026.,0,True,True
+T1071.001,Network Scanning,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1074.001,Network System Scanning,"The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid.",0,True,True
+T1059,Segment networks to restrict lateral movement from an,Segment networks to restrict lateral movement from an initially compromised device to other systems in the organization.,1,True,True
+T1059.001,Bypass Software Restriction Policies,Authentication bypass vulnerability affecting specific FortiOS and FortiProxy versions (see CVE record for more details).,4,True,True
+T1071.001,Password-Hashing,observed multiple instances of Gunra actors using secretsdump.py (another Impacket library) to conduct OS credential dumping against compromised domain controllers to extract password hashes of user accounts from the NT Directory Services (NTDS) file.,5,True,True
+T1071.001,Reconnaissance,"filtering logic to exclude common system directories (e.g., C:\Windows, C:\Program Files, C:\Program Files (x86)) from the file system reconnaissance",6,True,True
+T1003.001,Data Exfiltration,"Collection and Exfiltration Prior to data encryption, Gunra actors collect sensitive victim data as part of their double-extortion strategy.",6,True,True
+T1003.006,Data Exfiltration,The volume of exfiltrated data ranged up to tens of terabytes.,6,True,True

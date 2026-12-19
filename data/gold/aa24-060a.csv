@@ -32,7 +32,7 @@ T1555.005,Credentials from Password Stores: Password Managers,Credential Access
 T1057,Process Discovery,Discovery
 T1082,System Information Discovery,Discovery
 T1083,File and Directory Discovery,Discovery
-T1087.002,Domain Account,Discovery,
+T1087.002,Domain Account,Discovery
 T1560,Archive Collected Data,Collection
 T1001.003,Data Obfuscation: Protocol Impersonation,Command and Control
 T1071.002,File Transfer Protocols,Command and Control

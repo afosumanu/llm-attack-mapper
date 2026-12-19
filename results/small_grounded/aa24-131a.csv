@@ -1,0 +1,6 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1071.001,Data Exfiltration,This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1071.002,Data Exfiltration,This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1074.001,Data Exfiltration,This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1074.002,Data Exfiltration,This joint Cybersecurity Advisory (CSA) is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors.,0,True,True
+T1003.001,Email Bombing,"Update November 8, 2024: Recent techniques include email bombing—a tactic used to send a large volume of spam emails—to aid social engineering over Microsoft Teams and trick victim end users into providing initial access via remote monitoring and management (RMM) tools.",1,True,True

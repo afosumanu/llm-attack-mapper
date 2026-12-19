@@ -1,0 +1,55 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1596.005,Scan Databases,"These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",0,True,True
+T1595.002,Vulnerability Scanning,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1592.003,Firmware,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1189,Drive-by Compromise,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1027.009,Embedded Payloads,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1027.007,Dynamic API Resolution,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1592.002,Software,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1496.002,Bandwidth Hijacking,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1496.001,Compute Hijacking,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1496.004,Cloud Service Hijacking,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1027.007,Dynamic API Resolution,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",1,True,True
+T1027.009,Embedded Payloads,"After SmokeLoader’s hidden payload is downloaded onto the victim’s system, threat actors use the malware’s functionality to download the Phobos payload",2,True,True
+T1027.009,Embedded Payloads,"Following successful payload decryption, the threat actors can begin downloading additional malware.",2,True,True
+T1027.009,Embedded Payloads,Phobos actors run executables like 1saas.exe or cmd.exe to deploy additional Phobos payloads that have elevated privileges enabled,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos operations feature a standard three phase process to decrypt a payload that allows the threat actors to deploy additional destructive malware.,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1027.009,Embedded Payloads,Phobos actors can use the previous commands to perform various windows shell functions,2,True,True
+T1592.002,Gather Victim Host Information,The system’s backup catalog is also deleted.,4,True,True
+T1592.002,Gather Victim Host Information,"The system’s boot status policy is set to boot even when there are errors during the boot process,",4,True,True
+T1592.002,Gather Victim Host Information,"automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1592.002,Gather Victim Host Information,The system’s backup catalog is also deleted.,4,True,True
+T1592.002,Gather Victim Host Information,"The system’s boot status policy is set to boot even when there are errors during the boot process,",4,True,True
+T1592.002,Gather Victim Host Information,"automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1592.002,Gather Victim Host Information,The system’s backup catalog is also deleted.,4,True,True
+T1592.002,Gather Victim Host Information,"The system’s boot status policy is set to boot even when there are errors during the boot process,",4,True,True
+T1592.002,Gather Victim Host Information,"automatic recovery options, like Windows Recovery Environment (WinRE), are disabled for the given boot entry.",4,True,True
+T1558.003,Kerberoasting,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1558.004,AS-REP Roasting,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1204.002,Malicious File,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1558,Steal or Forge Kerberos Tickets,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1552,Unsecured Credentials,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1218.008,Odbcconf,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1218.007,Msiexec,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1218.012,Verclsid,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1218.005,Mshta,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1546.004,Unix Shell Configuration Modification,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1213.005,Messaging Applications,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True
+T1518.002,Backup Software Discovery,Win32.exe [15] cobaltstrike_shellcode[.]exe (C2 activity),5,True,True

@@ -1,0 +1,16 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1213.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,True,True
+T1216.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,True,True
+T1218.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,True,True
+T1219.001,Data Exfiltration,"Play ransomware actors employ a double extortion model, encrypting systems after exfiltrating data.",1,True,True
+T1001.001,Lateral Movement,"Play ransomware actors use command and control (C2) applications, including Cobalt Strike and SystemBC, and tools like PsExec to assist with lateral movement and file execution.",2,True,True
+T1001.001,Use of encryption,A .PLAY extension is added to file names once encrypted.,3,True,True
+T1059.001,Establishing a persistent SSH tunnel,Plink Used to establish persistent SSH tunnels.,5,True,True
+T1003.001,Process enumeration,Process Hacker Used to enumerate running processes on a system.,5,True,True
+T1003.002,Custom data gathering tool,GRIXBA Gt_net.exe Custom data gathering tool,5,True,True
+T1003.003,Custom tool,Play “psexesvc”,5,True,True
+T1003.004,Disabling endpoint protection,HRsword.exe Disables endpoint protection,5,True,True
+T1003.005,System certificate manipulation,Usysdiag.exe Associated with HRsword; changes settings of System certificates,5,True,True
+T1003.006,Malware EXE,SystemBC Malware EXE,5,True,True
+T1003.007,Malware DLL,SystemBC malware DLL,5,True,True
+T1003.008,Public ECDSA key,SHA256 Hash of public ECDSA key,5,True,True

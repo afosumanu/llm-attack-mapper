@@ -1,0 +1,14 @@
+technique_id,technique_name,tactic
+T0883,Internet Accessible Device,Initial Access
+T0859,Valid Accounts,Persistence
+T0812,Default Credentials,Lateral Movement
+T0886,Remote Services,Lateral Movement
+T0823,Graphical User Interface,Execution
+T0816,Device Restart/Shutdown,Inhibit Response Function
+T0878,Alarm Suppression,Inhibit Response Function
+T0892,Change Credential,Inhibit Response Function
+T08839,Modify Parameter,Impair Process Control
+T0855,Unauthorized Command Message,Impair Process Control
+T0828,Loss of Productivity and Revenue,Impact
+T0829,Loss of View,Impact
+T0831,Manipulation of Control,Impact

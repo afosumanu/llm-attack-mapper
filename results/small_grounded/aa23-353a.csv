@@ -1,0 +1,9 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1003.001,Use of Remote Access Software,"After gaining access to a victim network, ALPHV Blackcat affiliates deploy remote access software",1,True,True
+T1003.001,Use of Malware,ALPHV Blackcat affiliates claim to use Brute Ratel C4 [S1063] and Cobalt Strike [S1054] as beacons to command and control servers.,2,True,True
+T1003.003,Use of Malware,"The ransomware is then deployed, and the ransom note is embedded as a file.txt.",2,True,True
+T1003.004,Use of Malware,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1003.005,Use of Malware,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1003.006,Use of Malware,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1003.007,Use of Malware,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True
+T1003.008,Use of Malware,The ALPHV Blackcat encryptor results in a file with the following naming convention: RECOVER-(seven-digit extension) FILES.txt.,2,True,True

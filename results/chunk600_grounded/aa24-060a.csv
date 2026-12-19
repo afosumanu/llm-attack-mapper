@@ -1,0 +1,26 @@
+technique_id,technique_name,evidence,chunk,valid_id,evidence_found
+T1059.001,Command and Control - Custom Command and Control Protocol,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner,",0,True,True
+T1059,Command and Control,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner,",0,True,True
+T1046,Network Service Scanning,"using internet protocol (IP) scanning tools, such as Angry IP Scanner,",0,True,True
+T1204,User Execution,leveraging phishing campaigns to drop hidden payloads,0,True,True
+T1052,Input Validation,Phobos actors typically gain initial access to vulnerable networks,0,True,True
+T1059,Command and Control (C2),"Following successful payload decryption, the threat actors can begin downloading additional malware.",1,True,True
+T1059.003,Command and Control (C2) - Data Encrypted,"Following successful payload decryption, the threat actors can begin downloading additional malware.",1,True,True
+T1059.004,Command and Control (C2) - Data Exfiltration,Phobos actors have been observed using WinSCP and Mega.io for,1,True,True
+T1059.005,Command and Control (C2) - Data Exfiltration via Alternative,Phobos actors have been observed using WinSCP and Mega.io for,1,True,True
+T1059.006,Command and Control (C2) - Data Exfiltration via Alternative,Phobos actors have been observed using WinSCP and Mega.io for,1,True,True
+T1059.007,Command and Control (C2) - Data Exfiltration via Alternative,Phobos actors have been observed using WinSCP and Mega.io for,1,True,True
+T1059.008,Command and Control (C2) - Data Exfiltration via Alternative,Phobos actors have been observed using WinSCP and Mega.io for,1,True,True
+T1059.009,Command and Control (C2) - Data Exfiltration via Alternative,Phobos actors have been observed using WinSCP and Mega.io for,1,True,True
+T1059.010,Command and Control (C2) - Data Exfiltration via Alternative,Phobos actors have been observed using WinSCP and Mega.io for,1,True,True
+T1059.011,Command and Control (C2) - Data Exfiltration via Alternative,Phobos actors have been observed using WinSCP and Mega.io for,1,True,True
+T1059.001,Command and Control (C2) Server,cobaltstrike_shellcode[.]exe (C2 activity),3,True,True
+T1059.002,Command and Control (C2) Server,185.202.0[.]111 (December 2023) .txt,3,True,True
+T1059.003,Command and Control (C2) Server,185.202.0[.]111 (September 2023) Win32.exe,3,True,True
+T1059.003,Command and Control (C2) Server,194.165.16[.]4 (October 2023) Win32.exe,3,True,True
+T1059.003,Command and Control (C2) Server,147.78.47[.]224 (December 2023) Executable and Linkable Format (ELF),3,True,True
+T1059.003,Command and Control (C2) Server,185.202.0[.]111 (December 2023) .txt,3,True,True
+T1059.003,Command and Control (C2) Server,185.202.0[.]111 (September 2023) Win32.exe,3,True,True
+T1059.003,Command and Control (C2) Server,194.165.16[.]4 (October 2023) Win32.exe,3,True,True
+T1059.003,Command and Control (C2) Server,147.78.47[.]224 (December 2023) Executable and Linkable Format (ELF),3,True,True
+T1059.003,Command and Control (C2) Server,185.202.0[.]111 (December 2023) .txt,3,True,True

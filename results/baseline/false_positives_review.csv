@@ -1,13 +1,13 @@
 report_id,technique_id,technique_name,evidence,verdict
-aa23-319a,T1059,Command and Control,Rhysida actors have also used Gootloader malware at times for initial access.,wrong
-aa23-319a,T1021,Remote Services,"Remote services, such as virtual private networks (VPNs), allow users to connect to internal enterprise network resources from external locations.",missed
+aa23-319a,T1059,Command and Control,Rhysida actors have also used Gootloader malware at times for initial access.,
+aa23-319a,T1021,Remote Services,"Remote services, such as virtual private networks (VPNs), allow users to connect to internal enterprise network resources from external locations.",
 aa23-319a,T1071,Application Layer Protocol: Web Protocols,This allows the actors to evade detection by blending in with normal Windows systems and network activities.,
 aa23-319a,T1055,Process Injection,Living off the land techniques include using native (built into the operating system) network administration tools to perform operations.,
 aa23-319a,T1055.003,Process Injection: DLL Injection,This allows the actors to evade detection by blending in with normal Windows systems and network activities.,
 aa23-319a,T1055.001,Process Injection: DLL Search Order Hijacking,This allows the actors to evade detection by blending in with normal Windows systems and network activities.,
 aa23-319a,T1055.004,Process Injection: Dynamic-Link Library (DLL) Injection,This allows the actors to evade detection by blending in with normal Windows systems and network activities.,
 aa23-319a,T1055.005,Process Injection: Dynamic-Link Library (DLL) Side-Loading,This allows the actors to evade detection by blending in with normal Windows systems and network activities.,
-aa23-319a,T1055.006,Process Injection: Dynamic-Link Library (DLL) Search Order,This allows the actors to evade detection by blending in with normal Windows systems and network activities.,missed
+aa23-319a,T1055.006,Process Injection: Dynamic-Link Library (DLL) Search Order,This allows the actors to evade detection by blending in with normal Windows systems and network activities.,
 aa23-319a,T1055.007,Process Injection: Dynamic-Link Library (DLL) Hijacking,This allows the actors to evade detection by blending in with normal Windows systems and network activities.,
 aa23-319a,T1056,Input Capture,powershell_ise.exe Rhysida actors have been observed launching Windows PowerShell Integrated Scripting Environment (ISE) prior to executing a malicious script (1.ps1 from a folder in %AppData%\\,
 aa23-319a,T1056.001,Input Capture: Keylogging,powershell_ise.exe Rhysida actors have been observed launching Windows PowerShell Integrated Scripting Environment (ISE) prior to executing a malicious script (1.ps1 from a folder in %AppData%\\,
@@ -39,7 +39,7 @@ aa23-352a,T1057.001,Scheduled Task/Job,Actors then distribute executables via Gr
 aa23-352a,T1057.002,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,
 aa23-352a,T1057.003,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,
 aa23-352a,T1057.004,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,
-aa23-352a,T1057.005,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,wrong
+aa23-352a,T1057.005,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,
 aa23-352a,T1057.006,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,
 aa23-352a,T1057.007,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,
 aa23-352a,T1057.008,Scheduled Task/Job,Actors then distribute executables via Group Policy Objects.,
@@ -63,7 +63,7 @@ aa23-353a,T1059.002,Domain Policy Modification,"ALPHV Blackcat affiliates obtain
 aa23-353a,T1059.003,Domain Trust Modification,"ALPHV Blackcat affiliates obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",
 aa23-353a,T1059.004,Domain Account Creation,"ALPHV Blackcat affiliates create a user account, “aadmin,” and use Kerberos token generation for domain access.",
 aa23-353a,T1059.005,Domain Account Modification,"ALPHV Blackcat affiliates create a user account, “aadmin,” and use Kerberos token generation for domain access.",
-aa23-353a,T1059.006,Domain Account Deletion,"ALPHV Blackcat affiliates create a user account, “aadmin,” and use Kerberos token generation for domain access.",wrong
+aa23-353a,T1059.006,Domain Account Deletion,"ALPHV Blackcat affiliates create a user account, “aadmin,” and use Kerberos token generation for domain access.",
 aa23-353a,T1059.007,Domain Policy Deletion,"ALPHV Blackcat affiliates obtain passwords from the domain controller, local network, and deleted backup servers to move laterally throughout the network.",
 aa24-038a,T1210,Exploit Public-Facing Application,"Volt Typhoon has compromised the IT environments of multiple critical infrastructure organizations—primarily in Communications, Energy, Transportation Systems, and Water and Wastewater Systems Sectors—in the continental and non-continental United States and its territories, including Guam.",
 aa24-038a,T1071,Application Layer Protocol,"Volt Typhoon’s choice of targets and pattern of behavior is not consistent with traditional cyber espionage or intelligence gathering operations,",
@@ -89,7 +89,7 @@ aa24-038a,T1216.007,Masquerading as a System Module,"The group also relies on va
 aa24-038a,T1216.008,Masquerading as a System Interface,"The group also relies on valid accounts and leverage strong operational security, which combined, allows for long-term undiscovered persistence.",
 aa24-038a,T1056,Input Capture,Collection and Exfiltration,
 aa24-038a,T1053,Spoofing,Defense Evasion,
-aa24-038a,T1052,Data Encrypted,Defense Evasion,wrong
+aa24-038a,T1052,Data Encrypted,Defense Evasion,
 aa24-038a,T1051,Data Encrypted,Defense Evasion,
 aa24-038a,T1050,Data Encrypted,Defense Evasion,
 aa24-038a,T1041,Resource Hijacking,Defense Evasion,
@@ -106,7 +106,7 @@ aa24-038a,T1210.003,Exploit Public-Facing Application: Database,"Volt Typhoon ty
 aa24-038a,T1210.004,Exploit Public-Facing Application: VPN,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",
 aa24-038a,T1210.005,Exploit Public-Facing Application: Firewall,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",
 aa24-038a,T1210.006,Exploit Public-Facing Application: RDP,Volt Typhoon uses valid administrator credentials to move laterally to the domain controller (DC) and other devices via remote access services such as Remote Desktop Protocol (RDP),
-aa24-038a,T1210.007,Exploit Public-Facing Application: SSH,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",missed
+aa24-038a,T1210.007,Exploit Public-Facing Application: SSH,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",
 aa24-038a,T1210.008,Exploit Public-Facing Application: Other,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",
 aa24-038a,T1210.009,Exploit Public-Facing Application: Router,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",
 aa24-038a,T1210.010,Exploit Public-Facing Application: Switch,"Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",
@@ -162,12 +162,12 @@ aa24-038a,T1134.010,ClearText or TLS Insecure Renegotiation,Configure Group Poli
 aa24-038a,T1134.011,ClearText or TLS Insecure Renegotiation,Configure Group Policy settings to prevent web browsers from saving passwords and disable autofill functions.,
 aa24-038a,T1134.012,ClearText or TLS Insecure Renegotiation,Configure Group Policy settings to prevent web browsers from saving passwords and disable autofill functions.,
 aa24-038a,T1135,Credential Dumping,"Regularly audit all user, admin, and service accounts and remove or disable unused or unneeded accounts as applicable.",
-aa24-038a,T1069.001,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,wrong
-aa24-038a,T1069.002,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,wrong
-aa24-038a,T1069.003,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,wrong
-aa24-038a,T1069.004,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,wrong
-aa24-038a,T1069.005,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,wrong
-aa24-038a,T1069.006,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,wrong
+aa24-038a,T1069.001,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,
+aa24-038a,T1069.002,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,
+aa24-038a,T1069.003,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,
+aa24-038a,T1069.004,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,
+aa24-038a,T1069.005,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,
+aa24-038a,T1069.006,Hidden Files and Directories,Implement file integrity monitoring (FIM) tools to detect unauthorized changes.,
 aa24-038a,T1204,User Execution,Be prepared by: o Determining your critical operational processes’ reliance on key IT infrastructure:  Maintain and regularly update an inventory of all organizational OT assets.,
 aa24-038a,T1211,Exploit Public-Facing Application,Be prepared by: o Identifying a resilience plan that addresses how to operate if you lose access to or control of the IT and/or OT environment.,
 aa24-038a,T1214,User Execution,Be prepared by: o Create an accurate “as-operated” OT network map and identify OT and IT network inter-dependencies.,
@@ -187,9 +187,9 @@ aa24-060a,T1046,Network Service Scanning,"using internet protocol (IP) scanning 
 aa24-060a,T1204,User Execution,Threat actors send spoofed email attachments that are embedded with hidden payloads,
 aa24-060a,T1040,Network Sniffing,Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads,
 aa24-060a,T1021,Remote Services,"Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",
-aa24-060a,T1059.002,Command and Control Server: Web Shell,Threat actors leveraging Phobos have notably deployed remote access tools to establish a remote connection within the compromised network,wrong
-aa24-060a,T1059.004,Command and Control (C2) - Data Exfiltration,"After SmokeLoader’s hidden payload is downloaded onto the victim’s system, threat actors use the malware’s functionality to download the Phobos payload and exfiltrate data from the compromised system",wrong
-aa24-060a,T1059.005,Command and Control (C2) - Data Encrypted,Phobos operations feature a standard three phase process to decrypt a payload that allows the threat actors to deploy additional destructive malware,missed
+aa24-060a,T1059.002,Command and Control Server: Web Shell,Threat actors leveraging Phobos have notably deployed remote access tools to establish a remote connection within the compromised network,
+aa24-060a,T1059.004,Command and Control (C2) - Data Exfiltration,"After SmokeLoader’s hidden payload is downloaded onto the victim’s system, threat actors use the malware’s functionality to download the Phobos payload and exfiltrate data from the compromised system",
+aa24-060a,T1059.005,Command and Control (C2) - Data Encrypted,Phobos operations feature a standard three phase process to decrypt a payload that allows the threat actors to deploy additional destructive malware,
 aa24-060a,T1059.006,Command and Control (C2) - Data Exfiltration,Phobos actors can use the previous commands to perform various windows shell functions,
 aa24-060a,T1059.007,Command and Control (C2) - Data Encrypted,Phobos actors can use the previous commands to perform various windows shell functions,
 aa24-060a,T1059.008,Command and Control (C2) - Data Exfiltration,Phobos actors can use the previous commands to perform various windows shell functions,
@@ -644,14 +644,14 @@ aa25-343a,T1212.005,Brute Force: Multi-Password,use brute force password sprayin
 aa25-343a,T1216,Use Alternate Authentication Material,"physical parameter and setpoint changes, or conduct defacement activities.",
 aa25-343a,T1218,Lateral Movement,"physical parameter and setpoint changes, or conduct defacement activities.",
 aa25-343a,T1219,Lateral Movement - Remote Services,"physical parameter and setpoint changes, or conduct defacement activities.",
-aa25-343a,T1220,Lateral Movement - Remote Services - RDP,"physical parameter and setpoint changes, or conduct defacement activities.",wrong
-aa25-343a,T1221,Lateral Movement - Remote Services - SSH,"physical parameter and setpoint changes, or conduct defacement activities.",wrong
-aa25-343a,T1222,Lateral Movement - Remote Services - Web Services,"physical parameter and setpoint changes, or conduct defacement activities.",missed
-aa25-343a,T1223,Lateral Movement - Remote Services - VPN,"physical parameter and setpoint changes, or conduct defacement activities.",wrong
-aa25-343a,T1224,Lateral Movement - Remote Services - RDP - Unsecured,"physical parameter and setpoint changes, or conduct defacement activities.",wrong
+aa25-343a,T1220,Lateral Movement - Remote Services - RDP,"physical parameter and setpoint changes, or conduct defacement activities.",
+aa25-343a,T1221,Lateral Movement - Remote Services - SSH,"physical parameter and setpoint changes, or conduct defacement activities.",
+aa25-343a,T1222,Lateral Movement - Remote Services - Web Services,"physical parameter and setpoint changes, or conduct defacement activities.",
+aa25-343a,T1223,Lateral Movement - Remote Services - VPN,"physical parameter and setpoint changes, or conduct defacement activities.",
+aa25-343a,T1224,Lateral Movement - Remote Services - RDP - Unsecured,"physical parameter and setpoint changes, or conduct defacement activities.",
 aa26-097a,T1059.001,Command and Control - Software Component,These actions disrupted PLCs across several U.S. critical infrastructure sectors through malicious project file interactions,
 aa26-097a,T1059,Command and Control,These actions disrupted PLCs across several U.S. critical infrastructure sectors through malicious project file interactions and manipulation of data on human machine interface (HMI) and supervisory control and data acquisition (SCADA) displays,
-aa26-097a,T1047,Web Shell,manipulation of data on human machine interface (HMI) and supervisory control and data acquisition (SCADA) displays,wrong
+aa26-097a,T1047,Web Shell,manipulation of data on human machine interface (HMI) and supervisory control and data acquisition (SCADA) displays,
 aa26-097a,T1053,Scheduled Task/Job,malicious project file interactions,
 aa26-097a,T1021,Remote Services,"quer[y available logs for the provided indicators of compromise (IOCs) and check available logs for suspicious traffic on the ports associated with OT devices, including 44818, 2222, 102, and 502, especially traffic originating from foreign hosting providers.",
 aa26-097a,T1049,Exfiltration Over Command and Control Channel,"quer[y available logs for the provided indicators of compromise (IOCs) and check available logs for suspicious traffic on the ports associated with OT devices, including 44818, 2222, 102, and 502, especially traffic originating from foreign hosting providers.",
@@ -797,11 +797,11 @@ aa26-281a,T1059.002,Command and Control - Server Software,EBurst,
 aa26-281a,T1059.003,Command and Control - C2 Server,DC.exe,
 aa26-281a,T1059.005,Command and Control - C2 Server,Curlc4.txt,
 aa26-281a,T1047,Web Shell,Office-cli Program,
-aa26-281a,T1056.001,Input Capture - Web Form,Office-cli Program,missed
-aa26-281a,T1056.002,Input Capture - Web Form,Office-cli Program,missed
-aa26-281a,T1056.003,Input Capture - Web Form,Office-cli Program,missed
-aa26-281a,T1056.004,Input Capture - Web Form,Office-cli Program,missed
-aa26-281a,T1056.005,Input Capture - Web Form,Office-cli Program,missed
+aa26-281a,T1056.001,Input Capture - Web Form,Office-cli Program,
+aa26-281a,T1056.002,Input Capture - Web Form,Office-cli Program,
+aa26-281a,T1056.003,Input Capture - Web Form,Office-cli Program,
+aa26-281a,T1056.004,Input Capture - Web Form,Office-cli Program,
+aa26-281a,T1056.005,Input Capture - Web Form,Office-cli Program,
 aa26-281a,T1102,Web Service,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",
 aa26-281a,T1105,Ingress Tool Transfer,"The threat actors use a unique combination of large-scale botnets, virtual private network (VPN) infrastructure, living-off-the-land (LOTL) techniques, and repositories of computer network exploitation (CNE) tools.",
 aa26-281a,T1210,Exploit Public-Facing Application,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",
@@ -812,12 +812,12 @@ aa26-281a,T1057,Boot or System Services,"The threat actors targeted victims acro
 aa26-281a,T1058,Valid Accounts,"The threat actors targeted victims across multiple US critical infrastructure sectors, including: Government Services and Facilities, Critical Manufacturing, Healthcare and Public Health, and Information Technology.",
 aa26-281a,T1046,Execution,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications, including: BBScan, dirsearch, Fscan, ksubdomain, masscan, NMAP, OneForAll, ShuiZe, and wpscan.",
 aa26-281a,T1043,Transient Web Scripting,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications, including: BBScan, dirsearch, Fscan, ksubdomain, masscan, NMAP, OneForAll, ShuiZe, and wpscan.",
-aa26-281a,T1046.001,Scripting,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications, including: BBScan, dirsearch, Fscan, ksubdomain, masscan, NMAP, OneForAll, ShuiZe, and wpscan.",missed
+aa26-281a,T1046.001,Scripting,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications, including: BBScan, dirsearch, Fscan, ksubdomain, masscan, NMAP, OneForAll, ShuiZe, and wpscan.",
 aa26-281a,T1047.001,Web Shell Maintenance,"The threat actors use a variety of open source scanning tools to find vulnerabilities in networks and web-based applications, including: BBScan, dirsearch, Fscan, ksubdomain, masscan, NMAP, OneForAll, ShuiZe, and wpscan.",
 aa26-281a,T1190,Exfiltration Over Command and Control Channel,"When executed on a vulnerable website running JavaScript, this payload modifies webpage content to display username and password fields, facilitating user credential harvesting",
 aa26-281a,T1057.001,Process Discovery: Windows API,The use of open source tools typically found on GitHub suggests the threat actors tend to look for more vulnerable targets.,
 aa26-281a,T1059.008,Command and Control (C2) - Data Exfiltration via Web,"The threat actors use EBurst, an open source Python-based tool, to target accounts in the Microsoft Office365 Cloud environment.",
 aa26-281a,T1059.009,Command and Control (C2) - Data Exfiltration via Web,The tool compromises email accounts on Microsoft Exchange servers using multiple interfaces for password spraying and password guessing against each supplied email address.,
 aa26-281a,T1059.010,Command and Control (C2) - Data Exfiltration via Web,"Based on the open source EBurst ReadMe file, these interfaces include:  E xchange Control Panel (ECP);  Exchange Web Services (EWS);  Offline Address Book (OAB);  Outlook Web Access (OWA);  Remote Procedure Call (RPC);  Application Programming Interface (API);  Messaging Application Programm",
-aa26-281a,T1059.011,Command and Control (C2) - Data Exfiltration via Web,The threat actors typically download SoftEther installers onto victim devices from threat actor-controlled infrastructure using PowerShell or LOTL binaries for Windows Systems.,missed
-aa26-281a,T1059.012,Command and Control (C2) - Data Exfiltration via Web,"For Linux/Unix distributions, the threat actors download SoftEther installers via curl or wget.",missed
+aa26-281a,T1059.011,Command and Control (C2) - Data Exfiltration via Web,The threat actors typically download SoftEther installers onto victim devices from threat actor-controlled infrastructure using PowerShell or LOTL binaries for Windows Systems.,
+aa26-281a,T1059.012,Command and Control (C2) - Data Exfiltration via Web,"For Linux/Unix distributions, the threat actors download SoftEther installers via curl or wget.",
