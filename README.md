@@ -2,9 +2,11 @@
  
 **Question:** Can a free, local large language model (LLM) map public threat reports to MITRE ATT&CK techniques accurately?
  
-**Answer:** Not reliably yet. On 20 CISA cybersecurity advisories (530 expert-labeled techniques), the best setup (Llama 3.1 8B plus a grounding filter) reached a **strict F1 of 0.163**: about 1 in 6 techniques it named was correct, and it found about 1 in 6 of the real ones. Two fixes each helped in a different way. A **grounding filter raised precision 45%**, and a **candidate shortlist (RAG) raised recall 55%**. Combining them made results worse, not better.
+**Answer:** Not a small one. On 20 CISA cybersecurity advisories (530 expert-labeled techniques), the best setup (Llama 3.1 8B plus a grounding filter) reached a **strict F1 of 0.163**: about 1 in 6 techniques it named was correct, and it found about 1 in 6 of the real ones. Two fixes each helped in a different way. A **grounding filter raised precision 45%**, and a **candidate shortlist (RAG) raised recall 55%**. Combining them made results worse, not better.
  
 Everything runs locally on a laptop with Ollama. No data leaves the machine, and the project costs $0.
+ 
+**Scope:** this tests small (3–8B) models that anyone can run on a laptop, not the large cloud models (such as Claude or GPT) that many companies use. Those are far larger and likely more accurate. Measuring that gap is the planned next step.
  
 ---
  
@@ -45,7 +47,7 @@ Everything runs locally on a laptop with Ollama. No data leaves the machine, and
  
 5. **Model size has a floor.** The 3B model scored less than half of the 8B (strict F1 0.060 vs 0.137). Qwen 2.5 7B was more cautious than Llama: it gave fewer answers, and after filtering nearly half were in the right technique family (parent precision 0.476), but it found very few techniques.
  
-6. **Bottom line for a CTI team:** a small local model can help an analyst by flagging candidate passages with supporting quotes, but every tag needs human review. It cannot replace manual ATT&CK mapping.
+6. **Bottom line for a CTI team:** a small, free local model can help an analyst by flagging candidate passages with supporting quotes, but every tag needs human review. It cannot replace manual ATT&CK mapping.
  
 ---
  
@@ -83,6 +85,7 @@ Green = found by both the model and CISA · Orange = model only · Gray = in CIS
  
 ## Limitations
  
+- **Small models only.** Large cloud models (Claude, GPT and others) weren't tested and would likely score higher. These results describe what a free, local model can do, not AI in general.
 - **CISA's tables aren't exhaustive.** Some "wrong" answers describe real behavior CISA didn't list, so strict precision understates the model somewhat.
 - **Small test set.** 20 reports and one annotator; the answer keys were typed by hand.
 - **The exact-match quote check is strict.** It throws out correct answers with paraphrased evidence, which affects some models (Qwen) more than others.
