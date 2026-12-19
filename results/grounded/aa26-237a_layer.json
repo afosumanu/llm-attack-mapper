@@ -1,0 +1,486 @@
+{
+  "name": "aa26-237a: AI vs CISA (grounded)",
+  "versions": {
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Green = both, orange = AI only, gray = missed by AI",
+  "techniques": [
+    {
+      "techniqueID": "T1003",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: 1. Used DCSync to acquire the user\u2019s AES256 password hash.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003.006",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1018",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Move laterally from the SCCM server to the target users\u2019 workstations.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team used the open source tool ADConnectDump4 to obtain cleartext credentials for the on-prem Microsoft Online (MSOL) account and the Entra ID account Sync_[redacted] . ",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team used this account to obtain access tokens for use with AzureHound and ROADrecon to gather Entra ID data for Organization B\u2019s tenant.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021.004",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1027",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team imported the service tickets to their workstation and proxied their traffic through Organization B\u2019s network using a SOCKS proxy.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1027.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team imported the service tickets to their workstation and proxied their traffic through Organization B\u2019s network using a SOCKS proxy.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1033",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1046",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Before staff isolated one workstation, the red team enumerated Organization B\u2019s domain\u2019s AD structure by executing various Lightweight Directory Access Protocol (LDAP) queries through the callback.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: For SBS 2, also a database, the red team searched the targeted user\u2019s workstations for connections.json and product-preferences.xml files for a Structured Query Language (SQL) developer tool.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team believes this was because the SOC staff lacked standard operating procedures for escalating alerts and had limited personnel authority.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053.003",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team believes this was because the SOC staff lacked standard operating procedures for escalating alerts and had limited personnel authority.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053.005",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team believes this was because the SOC staff lacked standard operating procedures for escalating alerts and had limited personnel authority.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053.006",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team believes this was because the SOC staff lacked standard operating procedures for escalating alerts and had limited personnel authority.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053.007",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team believes this was because the SOC staff lacked standard operating procedures for escalating alerts and had limited personnel authority.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1056",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In contrast, Organization B empowered its defenders to act decisively. Staff quickly triaged alerts, investigated root causes, identified misconfigurations, and coordinated remediation with engineering.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1056.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Use of Long-Lived User Identity and Access Management Credentials",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.003",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In one organization (Organization A), the team gained initial access to multiple workstations, gained elevated privileges over the domain, and moved laterally to SBSs and cloud resources undetected.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.004",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.005",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.006",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.007",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.008",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.009",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.010",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.011",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.012",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The team found that one compromised workstation had the default Machine Account Quota (MAQ) of 10, allowing unprivileged users to add up to 10 computer accounts to the domain.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1069",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1069.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1071",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1083",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1087",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1087.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1090",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1090.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1092",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1098",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1102",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1105",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1106",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1110",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: These credentials do not expire because the organization had not configured credential expiration or rotation.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1113",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1114",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1133",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Use of Long-Lived User Identity and Access Management Credentials",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1134",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Lack of Mature Remediation Processes for Tokens",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1135",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Excessive Permissions",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1136",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Excessive Permissions",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1136.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1204",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1204.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The payload execution triggered an alert that led SOC staff to quarantine the host.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1210",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team configured their VM to proxy any traffic to Organization B\u2019s network through a SOCKS proxy that tunneled traffic through a compromised host.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1213.005",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1526",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1547.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Organization B had excessive permissions and misconfigurations in AD and service accounts, which the red team leveraged for privilege escalation.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1550.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552",
+      "color": "#66bb6a",
+      "comment": "AI and CISA. Evidence: Organization B could improve credential hygiene, as the red team found credentials for OT systems stored in plaintext on jump servers.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Because the red team had already compromised the on-premises (on-prem) AD environment, they could impersonate this user to access the server.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552.003",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The interactive login from Sync_[redacted] triggered an automated alert from Microsoft, which sent the information to Organization B\u2019s SOC staff, who then blocked the suspicious activity.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1552.004",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: AllExtendedRights enables malicious cyber actors to perform DCsync attacks and potentially impersonate any account in the domain, leading to full domain compromise.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1555",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Organization B could improve credential hygiene, as the red team found credentials for OT systems stored in plaintext on jump servers.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1556",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The red team acquired encrypted credentials of a target user via DCSync and then used the Rubeus \u201casktgs\u201d module to request service tickets used for SSO.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1558",
+      "color": "#66bb6a",
+      "comment": "AI and CISA. Evidence: AllExtendedRights enables malicious cyber actors to perform DCsync attacks and potentially impersonate any account in the domain, leading to full domain compromise.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1559",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: In Organization B, the red team discovered that standard user accounts were improperly assigned to privileged administrative groups within the AD.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1566",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1568.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The same red team activity that triggered alerts and action for Organization B led to no response for Organization A because SOC staff did not identify the activity as potentially malicious amid the overwhelming volume of alerts.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1588.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1589.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1589.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1615",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1649",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    }
+  ],
+  "legendItems": [
+    {
+      "label": "AI and CISA",
+      "color": "#66bb6a"
+    },
+    {
+      "label": "AI only",
+      "color": "#ffa726"
+    },
+    {
+      "label": "Missed by AI",
+      "color": "#bdbdbd"
+    }
+  ]
+}

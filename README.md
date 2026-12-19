@@ -51,10 +51,12 @@ Everything runs locally on a laptop with Ollama. No data leaves the machine, and
  
 ## Where it works and where it fails
  
-| Best report: AA24-038A (Volt Typhoon) | Worst report: AA24-060A (Phobos ransomware) |
+| Best report: AA24-038A (Volt Typhoon) | Worst report: AA26-237A ([title from reports.csv]) |
 | --- | --- |
-| ![AA24-038A heatmap](docs/navigator_aa24-038a.svg) | ![AA24-060A heatmap](docs/navigator_aa24-060a.svg) |
-| Strict F1 0.288: found 20 of 66 techniques | Strict F1 0.062: found 2 of 45 techniques |
+| ![AA24-038A heatmap](docs/navigator_aa24-038a.svg) | ![AA26-237A heatmap](docs/navigator_aa26-237a.svg) |
+| Strict F1 0.288: found 20 of 66 techniques | Strict F1 0.051: found 2 of 25 techniques, with 52 wrong answers |
+ 
+Best and worst are ranked within the `grounded` run, among reports whose answer key holds at least 10 techniques.
  
 Green = found by both the model and CISA · Orange = model only · Gray = in CISA's list, missed by the model. Heatmaps are from the `grounded` run, built with [MITRE ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/).
  

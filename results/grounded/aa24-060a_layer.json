@@ -1,0 +1,402 @@
+{
+  "name": "aa24-060a: AI vs CISA (grounded)",
+  "versions": {
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Green = both, orange = AI only, gray = missed by AI",
+  "techniques": [
+    {
+      "techniqueID": "T1001.003",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003.005",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads or using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports or by leveraging RDP on Microsoft Windows",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1027.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1027.009",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1040",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos actors typically gain initial access to vulnerable networks by leveraging phishing campaigns to drop hidden payloads",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1046",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: using internet protocol (IP) scanning tools, such as Angry IP Scanner, to search for vulnerable Remote Desktop Protocol (RDP) ports",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1047",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1048",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1052",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos is structured as a ransomware-as-a-service (RaaS) model.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1055.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1055.004",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1056",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1057",
+      "color": "#66bb6a",
+      "comment": "AI and CISA. Evidence: These incidents targeted municipal and county governments, emergency services, education, public healthcare, and other critical infrastructure entities to successfully ransom several million U.S. dollars.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos is structured as a ransomware-as-a-service (RaaS) model.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos is structured as a ransomware-as-a-service (RaaS) model.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.002",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Threat actors leveraging Phobos have notably deployed remote access tools to establish a remote connection within the compromised network",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.003",
+      "color": "#66bb6a",
+      "comment": "AI and CISA. Evidence: Following successful payload decryption, the threat actors can begin downloading additional malware",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.004",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: After SmokeLoader\u2019s hidden payload is downloaded onto the victim\u2019s system, threat actors use the malware\u2019s functionality to download the Phobos payload and exfiltrate data from the compromised system",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.005",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos operations feature a standard three phase process to decrypt a payload that allows the threat actors to deploy additional destructive malware",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.006",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos actors can use the previous commands to perform various windows shell functions",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.007",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos actors can use the previous commands to perform various windows shell functions",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.008",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos actors can use the previous commands to perform various windows shell functions",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.009",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos actors can use the previous commands to perform various windows shell functions",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.010",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos actors can use the previous commands to perform various windows shell functions",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.011",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: Phobos actors can use the previous commands to perform various windows shell functions",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.012",
+      "color": "#ffa726",
+      "comment": "AI only. Evidence: The Phobos ransom note is displayed to the end user using mshta.exe.",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1071.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1078",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1082",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1083",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1087.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1105",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1106",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1110",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1133",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1134.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1134.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1140",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1204.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1218.005",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1219",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1486",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1490",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1547.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1555",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1555.003",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1555.005",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1560",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1562",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1562.004",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1566.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1567.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1585",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1588.002",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1593",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1595.001",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1598",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1657",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "TA0004",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "TA0010",
+      "color": "#bdbdbd",
+      "comment": "In CISA's key; AI missed it",
+      "showSubtechniques": true
+    }
+  ],
+  "legendItems": [
+    {
+      "label": "AI and CISA",
+      "color": "#66bb6a"
+    },
+    {
+      "label": "AI only",
+      "color": "#ffa726"
+    },
+    {
+      "label": "Missed by AI",
+      "color": "#bdbdbd"
+    }
+  ]
+}
