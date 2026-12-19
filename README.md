@@ -51,7 +51,7 @@ Everything runs locally on a laptop with Ollama. No data leaves the machine, and
  
 ## Where it works and where it fails
  
-| Best report: AA24-038A (Volt Typhoon) | Worst report: AA26-237A (A Tale of Two SOCs) |
+| Best report: AA24-038A (Volt Typhoon) | Worst report: AA26-237A ([title from reports.csv]) |
 | --- | --- |
 | ![AA24-038A heatmap](docs/navigator_aa24-038a.svg) | ![AA26-237A heatmap](docs/navigator_aa26-237a.svg) |
 | Strict F1 0.288: found 20 of 66 techniques | Strict F1 0.051: found 2 of 25 techniques, with 52 wrong answers |
@@ -107,7 +107,11 @@ llm-attack-mapper/
 │   ├── candidates.py    # builds the RAG shortlist
 │   ├── filter_run.py    # grounding filter
 │   ├── evaluate.py      # precision, recall, F1
-│   └── navigator_layer.py # ATT&CK Navigator heatmaps
+│   ├── compare_runs.py  # ranks all runs (source of the results table)
+│   ├── rank_reports.py  # ranks reports within a run (best/worst)
+│   ├── navigator_layer.py # ATT&CK Navigator heatmaps
+│   ├── check_headings.py  # diagnostic: where ATT&CK headings sit in each PDF
+│   └── debug_chunk.py     # diagnostic: raw model output for one chunk
 ├── reports.csv          # the 20 advisories and their links
 └── requirements.txt
 ```
@@ -136,6 +140,11 @@ python3 src/evaluate.py --run grounded
  
 # Optional: candidate shortlist
 python3 src/map_report.py --run rag25 --candidates 25
+ 
+# Compare all runs, then pick best/worst reports and build heatmaps
+python3 src/compare_runs.py
+python3 src/rank_reports.py --run grounded
+python3 src/navigator_layer.py --run grounded --report aa24-038a
 ```
  
 A full run of 20 reports takes about 1.5–3 hours on a MacBook Air.
